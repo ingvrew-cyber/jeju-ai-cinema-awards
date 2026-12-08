@@ -7,7 +7,7 @@
 var CONFIG = {
   opensAt:  '2026-12-10T00:00:00+09:00',   // 접수 시작 (KST)
   deadline: '2027-01-15T23:59:00+09:00',   // 접수 마감 (KST)
-  email: '',            // 접수 이메일 주소
+  email: 'jejuaicinemaawards@gmail.com',   // 접수 이메일 주소
   formUrl: '',          // 외부 접수 양식 주소 (https://…)
   filmfreewayUrl: ''    // FilmFreeway 출품 페이지 주소 (https://…)
 };
@@ -131,7 +131,7 @@ function renderDesks(){
     if (CONFIG.email) {
       n.appendChild(el('p', '', t('신청서를 아래 주소로 이메일로 보내 주세요.', 'Email your entry sheet to this address.')));
       n.appendChild(el('p', 'addr', CONFIG.email));
-      n.appendChild(el('p', '', t('제목: [출품] 영문 제목 / 감독 이름', 'Subject: [ENTRY] English title / Director')));
+      n.appendChild(el('p', '', t('제목: [ENTRY] 영문 제목 / 감독 이름', 'Subject: [ENTRY] English title / Director')));
       var m = el('a', 'btn btn--sun btn--sm', t('메일 쓰기', 'Write the email'));
       m.href = 'mailto:' + CONFIG.email + '?subject=' + encodeURIComponent('[ENTRY] ');
       n.appendChild(m);

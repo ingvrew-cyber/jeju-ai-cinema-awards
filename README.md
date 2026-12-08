@@ -46,13 +46,13 @@ Python 3만 있으면 됩니다. 추가로 설치할 것은 없습니다.
 
 ## 접수처 설정
 
-`src/90_script.html`의 `CONFIG`에 넣습니다. 비어 있으면 홈페이지에 "접수처 준비 중" 안내가 나옵니다.
+`src/90_script.html`의 `CONFIG`에 넣습니다. 지금은 이메일 접수이고, 세 칸이 모두 비어 있으면 홈페이지에 "접수처 준비 중" 안내가 나옵니다.
 
 ```js
 var CONFIG = {
   opensAt: '2026-12-10T00:00:00+09:00',   // 접수 시작
   deadline: '2027-01-15T23:59:00+09:00',  // 접수 마감
-  email: '',            // 신청서를 받을 이메일
+  email: 'jejuaicinemaawards@gmail.com',   // 신청서를 받을 이메일
   formUrl: '',          // 온라인 접수 양식 주소
   filmfreewayUrl: ''    // FilmFreeway 페이지 주소
 };
