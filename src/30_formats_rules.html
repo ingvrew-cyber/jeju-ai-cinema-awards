@@ -1,0 +1,186 @@
+
+<style>
+.fm{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
+/* 어떤 화면비든 받는다는 뜻으로 여러 비율의 틀을 겹쳐 놓고, 가운데에 '자유'를 둔다 */
+.fm__gfx{position:relative;max-width:400px;margin:0 0 .5em -6px}
+.fm__gfx svg{display:block;width:100%;height:auto}
+.fm__free{position:absolute;inset:0;display:grid;place-items:center;margin:0;font-family:var(--disp);font-weight:900;font-size:clamp(2.5rem,5vw,3.5rem);line-height:1;letter-spacing:-.03em;color:var(--sun)}
+.fm__free .en{font-family:var(--cond);font-weight:400;letter-spacing:.05em}
+.fm__cap{font:500 .82rem/1.5 var(--mono);color:var(--ink-2);margin:0 0 1.7em}
+.tbl{overflow-x:auto;border-top:1px solid var(--ink)}
+.spec{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.65}
+.spec th,.spec td{text-align:start;vertical-align:top;padding:.85em 0;padding-inline-end:1em;border-bottom:1px solid var(--rule)}
+.spec tbody th{font-weight:700;width:8.5em;white-space:nowrap}
+.spec td{color:var(--ink)}
+.spec td .n{display:block;color:var(--ink-2);font-size:.92rem}
+@media (max-width:820px){.fm{grid-template-columns:1fr}}
+@media (max-width:520px){.spec tbody th{width:6em;white-space:normal}}
+</style>
+<section class="sec sec--white" id="formats">
+  <div class="wrap fm">
+    <div>
+      <div class="fm__gfx" aria-hidden="true">
+        <svg viewBox="0 0 400 300" fill="none" focusable="false">
+          <rect x="14" y="72" width="372" height="156" stroke="#0B1535" stroke-width="1.6"/>
+          <rect x="40" y="60" width="320" height="180" stroke="#0B1535" stroke-opacity=".5" stroke-width="1.4" stroke-dasharray="7 5"/>
+          <rect x="72" y="54" width="256" height="192" stroke="#0B1535" stroke-opacity=".32" stroke-width="1.4"/>
+          <rect x="95" y="45" width="210" height="210" stroke="#FF7A2F" stroke-width="1.8"/>
+          <rect x="129.5" y="25" width="141" height="250" stroke="#0E8FA6" stroke-width="1.8"/>
+        </svg>
+        <p class="fm__free"><span class="ko">자유</span><span class="en">FREE</span></p>
+      </div>
+      <p class="fm__cap" aria-hidden="true">2.39:1 · 16:9 · 4:3 · 1:1 · 9:16</p>
+      <h2 class="h2"><span class="ko">형식도 길이도 자유입니다</span><span class="en">Any form, any length</span></h2>
+      <p class="lead"><span class="ko">정해진 규격이 없습니다. 온라인에서 재생되는 링크 하나만 내면 됩니다.</span><span class="en">There is no required specification. One link that plays online is all you send.</span></p>
+    </div>
+    <div class="tbl"><table class="spec">
+      <tbody>
+        <tr><th scope="row"><span class="ko">형식</span><span class="en">Form</span></th><td><span class="ko">자유. 극영화, 다큐멘터리, 실험영화, 애니메이션 등 무엇이든 됩니다.</span><span class="en">Free. Fiction, documentary, experimental, animation, or anything else.</span></td></tr>
+        <tr><th scope="row"><span class="ko">길이</span><span class="en">Length</span></th><td><span class="ko">자유. 러닝타임 제한이 없습니다.</span><span class="en">Free. There is no runtime limit.</span></td></tr>
+        <tr><th scope="row"><span class="ko">화면과 파일</span><span class="en">Picture and file</span></th><td><span class="ko">화면비, 해상도, 프레임레이트, 파일 형식 모두 자유입니다. 세로형 영상도 됩니다.</span><span class="en">Aspect ratio, resolution, frame rate and file type are all free. Vertical films are welcome.</span></td></tr>
+        <tr><th scope="row"><span class="ko">내는 것</span><span class="en">What to send</span></th><td><span class="ko">내려받지 않고 바로 재생되는 스크리너 링크 하나.</span><span class="en">One screener link that plays without download.</span><span class="n"><span class="ko">YouTube 일부 공개, Vimeo, Google Drive 등. 비밀번호를 걸어도 되고, 2027. 1. 19.까지 열어 둡니다.</span><span class="en">YouTube (unlisted), Vimeo, Google Drive and similar. A password is fine. Keep it live until 19 January 2027.</span></span></td></tr>
+        <tr><th scope="row"><span class="ko">AI 사용 내역</span><span class="en">AI usage</span></th><td><span class="ko">출품 신청서에 사용한 AI 도구와 적용 장면을 적습니다.</span><span class="en">State the AI tools you used, and where, on the entry sheet.</span></td></tr>
+        <tr><th scope="row"><span class="ko">자막</span><span class="en">Subtitles</span><span class="tbc"><span class="ko">안</span><span class="en">TBC</span></span></th><td><span class="ko">대사가 한국어나 영어가 아니면 영어 또는 한국어 자막을 넣습니다.</span><span class="en">If the dialogue is not in Korean or English, add English or Korean subtitles.</span></td></tr>
+        <tr><th scope="row"><span class="ko">시상식 상영</span><span class="en">Ceremony screening</span><span class="tbc"><span class="ko">안</span><span class="en">TBC</span></span></th><td><span class="ko">수상 후보작에는 시상식 상영에 쓸 원본 파일을 따로 요청할 수 있습니다. 파일 형식은 자유입니다.</span><span class="en">Nominees may be asked for a master file for screening at the ceremony. Any file type is accepted.</span></td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<style>
+.rules__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4em 1.2em;margin-bottom:clamp(26px,3.5vw,44px)}
+.rules__head .h2{margin:0}
+.rules__ver{font-size:.88rem;color:var(--ink-2)}
+.arts{columns:2;column-gap:clamp(36px,5vw,72px);margin:0;padding:0;list-style:none;border-top:1px solid var(--ink);padding-top:26px}
+.art{break-inside:avoid;margin:0 0 1.7em;font-size:.96rem;line-height:1.75}
+.art h3{font:700 1rem/1.5 var(--sans);margin:0 0 .35em}
+.art h3 b{font-family:var(--disp);font-weight:900;margin-inline-end:.5em;color:#C4500F}
+.rules__note{display:none}
+html[data-tr] .rules__note{display:block;margin:0 0 1.6em;padding:.8em 1em;background:var(--white);border:1px solid var(--rule);border-radius:10px;font-size:.96rem;line-height:1.7;max-width:46em}
+.art ol{margin:0;padding-inline-start:1.35em;color:var(--ink)}
+.art ol li{margin:.2em 0;padding-left:.15em}
+.art p{margin:0}
+@media (max-width:820px){.arts{columns:1}}
+</style>
+<section class="sec sec--paper" id="rules">
+  <div class="wrap">
+    <div class="rules__head">
+      <h2 class="h2"><span class="ko">출품 규정</span><span class="en">Rules and terms</span></h2>
+      <span class="rules__ver"><span class="ko">2026. 12. 7. 확정</span><span class="en">Confirmed 7 December 2026</span><span class="tbc"><span class="ko">안 · 조직위원회 확정 전</span><span class="en">TBC · pending confirmation</span></span></span>
+    </div>
+
+    <p class="rules__note"><span class="loc" data-en="The rules are published in Korean and English, and are shown here in English. If the two differ, the Korean text prevails."></span></p>
+
+    <ol class="arts ko">
+      <li class="art"><h3><b>제1조</b>목적</h3><p>이 규정은 제1회 제주AI국제시네마어워즈(2027, 이하 ‘어워즈’)가 여는 국내외 AI 영화 공모의 출품, 심사, 시상에 필요한 사항을 정합니다.</p></li>
+      <li class="art"><h3><b>제2조</b>주최와 주관</h3><p>어워즈는 2027 제주AI국제시네마어워즈 조직위원회(이하 ‘조직위원회’)가 주최하고 주관합니다.</p></li>
+      <li class="art"><h3><b>제3조</b>출품 자격</h3><ol>
+        <li>생성형 AI를 창작 과정에 쓴 영화로, 2026년 1월 1일 이후 완성한 작품이어야 합니다.</li>
+        <li>작품의 형식과 길이는 자유입니다.</li>
+        <li>출품자는 작품의 감독이나 제작자, 또는 이들에게서 출품 권한을 위임받은 사람이어야 합니다.</li>
+        <li>국적, 나이, 경력의 제한은 없으며 1인(팀)당 2편까지 출품할 수 있습니다.</li></ol></li>
+      <li class="art"><h3><b>제4조</b>출품 방법</h3><ol>
+        <li>출품자는 접수 기간 안에 출품 신청서와 심사용 스크리너 링크를 냅니다.</li>
+        <li>출품료는 없습니다.</li>
+        <li>접수 마감 뒤에는 출품작을 바꾸거나 고칠 수 없습니다.</li></ol></li>
+      <li class="art"><h3><b>제5조</b>AI 사용 고지</h3><ol>
+        <li>출품자는 사용한 AI 도구와 적용 범위를 출품 신청서에 적습니다.</li>
+        <li>작품의 엔딩 크레딧에도 AI 사용 도구와 적용 장면을 밝히기를 권장합니다.</li>
+        <li>사용한 AI 도구의 이용 약관이 공개 상영을 허용하는지는 출품자가 확인합니다.</li></ol></li>
+      <li class="art"><h3><b>제6조</b>권리 확인</h3><ol>
+        <li>출품자는 작품에 쓰인 영상, 음악, 음성, 이미지, 각본 등 모든 소재의 권리를 확보했음을 보증합니다.</li>
+        <li>실존 인물의 얼굴이나 목소리를 합성하거나 흉내 낸 경우 당사자의 동의를 받아야 합니다.</li>
+        <li>타인의 저작물, 상표, 캐릭터를 허락 없이 재현한 작품은 출품할 수 없습니다.</li>
+        <li>권리 분쟁이 생기면 책임은 출품자에게 있습니다.</li></ol></li>
+      <li class="art"><h3><b>제7조</b>심사</h3><ol>
+        <li>심사위원단이 출품작을 심사해 수상 후보작과 수상작을 정합니다.</li>
+        <li>공모작은 「2027 AI 영화 창작 통합 프로그램」 참가팀의 완성작과 함께 심사합니다.</li>
+        <li>심사 기준은 작품성, AI 활용의 창의성과 완성도, 기술적 완성도, 독창성입니다.</li>
+        <li>수상 후보작은 시상식 전에 출품자에게 알립니다.</li>
+        <li>심사위원단의 결정은 최종적입니다.</li></ol></li>
+      <li class="art"><h3><b>제8조</b>시상</h3><ol>
+        <li>대상, 심사위원 특별상, 감독상, 각본상, 연기상, AI 시각효과상, AI 혁신상, 제주상, 학생 작품상을 시상합니다.</li>
+        <li>수상작에는 트로피와 상장을 드립니다.</li>
+        <li>연기상은 실제로 연기한 배우에게 드립니다.</li>
+        <li>학생 작품상은 감독이 출품할 때 학생인 작품을 대상으로 합니다.</li>
+        <li>알맞은 작품이 없으면 일부 상을 시상하지 않을 수 있습니다.</li></ol></li>
+      <li class="art"><h3><b>제9조</b>시상식 상영</h3><ol>
+        <li>시상식에서는 대상작을 상영합니다.</li>
+        <li>조직위원회는 이를 위해 수상 후보작 출품자에게 상영에 쓸 원본 파일을 따로 요청할 수 있으며, 파일 형식은 자유입니다.</li>
+        <li>조직위원회는 상영을 위해 파일을 변환할 수 있으며, 작품의 내용은 바꾸지 않습니다.</li></ol></li>
+      <li class="art"><h3><b>제10조</b>저작권과 이용</h3><ol>
+        <li>작품의 저작권은 출품자에게 있습니다.</li>
+        <li>출품자는 수상 후보작에 한해, 조직위원회가 시상식에서 작품을 상영하고 스틸, 예고편, 작품 길이의 10% 이내 발췌본을 비영리 홍보와 성과 공유에 쓰는 것을 허락합니다.</li>
+        <li>그 밖의 이용은 출품자와 따로 협의합니다.</li></ol></li>
+      <li class="art"><h3><b>제11조</b>철회와 결격</h3><ol>
+        <li>출품자는 수상 후보작 발표 전까지 출품을 철회할 수 있습니다.</li>
+        <li>신청 내용이 사실과 다르거나 이 규정을 어긴 작품은 선정과 수상을 취소할 수 있습니다.</li>
+        <li>혐오와 차별을 부추기거나 타인의 권리를 침해하는 작품, 법령에 어긋나는 작품은 심사에서 제외합니다.</li></ol></li>
+      <li class="art"><h3><b>제12조</b>개인정보</h3><ol>
+        <li>수집 항목: 이름, 이메일, 전화번호(선택), 거주 국가, 소속(선택)</li>
+        <li>이용 목적: 접수 확인, 심사, 결과 통보, 시상식 운영</li>
+        <li>보유 기간: 어워즈가 끝난 뒤 1년</li>
+        <li>동의를 거부할 수 있으나, 거부하면 출품할 수 없습니다.</li></ol></li>
+      <li class="art"><h3><b>제13조</b>기타</h3><ol>
+        <li>세부 일정과 내용은 운영 여건에 따라 일부 조정될 수 있으며, 바뀐 내용은 이 홈페이지에 알립니다.</li>
+        <li>이 규정에 없는 사항은 조직위원회가 정합니다.</li>
+        <li>이 규정은 국문과 영문으로 작성하며, 해석이 다르면 국문을 따릅니다.</li></ol></li>
+    </ol>
+
+    <ol class="arts en" dir="ltr" lang="en">
+      <li class="art"><h3><b>Art. 1</b>Purpose</h3><p>These rules govern entry, judging and awards for the open call for AI films held by the 1st Jeju AI International Cinema Awards (2027, “the Awards”).</p></li>
+      <li class="art"><h3><b>Art. 2</b>Organizer</h3><p>The Awards are organized and run by the Jeju AI International Cinema Awards Organizing Committee (“the Committee”).</p></li>
+      <li class="art"><h3><b>Art. 3</b>Eligibility</h3><ol>
+        <li>Films must use generative AI in their making and have been completed on or after 1 January 2026.</li>
+        <li>Films may take any form and be of any length.</li>
+        <li>The entrant must be the film’s director or producer, or a person they have authorized to enter it.</li>
+        <li>There are no limits on nationality, age or experience. Each entrant, individual or team, may enter up to 2 films.</li></ol></li>
+      <li class="art"><h3><b>Art. 4</b>How to enter</h3><ol>
+        <li>Entrants send an entry sheet and a preview screener link within the entry period.</li>
+        <li>There is no entry fee.</li>
+        <li>After the deadline, an entered film cannot be replaced or revised.</li></ol></li>
+      <li class="art"><h3><b>Art. 5</b>AI disclosure</h3><ol>
+        <li>Entrants state the AI tools used and where they were applied on the entry sheet.</li>
+        <li>Naming the AI tools and the scenes they were applied to in the end credits is also recommended.</li>
+        <li>Entrants are responsible for checking that the terms of each AI tool allow public screening.</li></ol></li>
+      <li class="art"><h3><b>Art. 6</b>Rights</h3><ol>
+        <li>Entrants warrant that they hold the rights to everything in the film: footage, music, voices, images, script and other material.</li>
+        <li>Where a real person’s face or voice is synthesized or imitated, that person’s consent is required.</li>
+        <li>Films that reproduce another party’s copyrighted work, trademark or character without permission cannot be entered.</li>
+        <li>The entrant is responsible for any rights dispute.</li></ol></li>
+      <li class="art"><h3><b>Art. 7</b>Judging</h3><ol>
+        <li>The jury judges the entries and decides the nominees and the winners.</li>
+        <li>Open-call entries are judged together with the films made by the teams of the 2027 AI Film Creation Program.</li>
+        <li>Films are judged on storytelling and direction, creative and accomplished use of AI, technical quality, and originality.</li>
+        <li>Nominees are notified before the ceremony.</li>
+        <li>The jury’s decisions are final.</li></ol></li>
+      <li class="art"><h3><b>Art. 8</b>Awards</h3><ol>
+        <li>The awards are: Grand Prix, Special Jury Prize, Best Director, Best Screenplay, Best Performance, Best AI Visual Effects, AI Innovation Award, Jeju Award, and Best Student Film.</li>
+        <li>Each award comes with a trophy and a certificate.</li>
+        <li>Best Performance goes to an actor who performed in person.</li>
+        <li>Best Student Film is open to films whose director is a student at the time of entry.</li>
+        <li>An award may be withheld if no film is found suitable.</li></ol></li>
+      <li class="art"><h3><b>Art. 9</b>Screening at the ceremony</h3><ol>
+        <li>The Grand Prix film is screened at the ceremony.</li>
+        <li>For this purpose the Committee may ask nominees for a master file. Any file type is accepted.</li>
+        <li>The Committee may convert the file for playback and will not alter the film’s content.</li></ol></li>
+      <li class="art"><h3><b>Art. 10</b>Copyright and use</h3><ol>
+        <li>Copyright in each film remains with the entrant.</li>
+        <li>For nominees only, the entrant permits the Committee to screen the film at the ceremony, and to use stills, the trailer and excerpts of up to 10% of the film’s length for non-commercial promotion and reporting.</li>
+        <li>Any other use is agreed separately with the entrant.</li></ol></li>
+      <li class="art"><h3><b>Art. 11</b>Withdrawal and disqualification</h3><ol>
+        <li>An entry may be withdrawn until the nominees are announced.</li>
+        <li>Selection or an award may be cancelled if the entry sheet is untrue or these rules are broken.</li>
+        <li>Films that promote hatred or discrimination, infringe others’ rights or break the law are excluded from judging.</li></ol></li>
+      <li class="art"><h3><b>Art. 12</b>Personal data</h3><ol>
+        <li>Collected: name, email, phone number (optional), country of residence, affiliation (optional).</li>
+        <li>Used for: confirming entries, judging, notifying results, and running the ceremony.</li>
+        <li>Kept for: one year after the Awards end.</li>
+        <li>You may decline to give consent, but you then cannot enter.</li></ol></li>
+      <li class="art"><h3><b>Art. 13</b>General</h3><ol>
+        <li>Dates and details may change with operating conditions. Changes are posted on this site.</li>
+        <li>Matters not covered here are decided by the Committee.</li>
+        <li>These rules are written in Korean and English. If the two differ, the Korean text prevails.</li></ol></li>
+    </ol>
+  </div>
+</section>

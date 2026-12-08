@@ -1,0 +1,214 @@
+0|Film einreichen
+1|Überblick
+2|Preise
+3|Ausschreibung
+4|Format
+5|Regeln
+6|1. AUSGABE
+7|Internationale KI-Filmpreise Jeju 2027
+8|Ein Preis für Filme, die mit generativer KI entstanden sind, verliehen auf der Insel Jeju in Korea. Form und Länge sind frei, die Einreichung ist kostenlos.
+9|Zur Ausschreibung
+10|Preisverleihung
+11|Di., 19. Jan. 2027, 10–13 Uhr KST
+12|<span class="nw">Saal 5</span><span class="sep">, </span><span class="nw">Lotte Cinema Yeon-dong</span><span class="sep">, </span><span class="nw">Jeju</span>
+13|Einreichfrist
+14|Einreichung: 10. Dez. 2026 – 15. Jan. 2027
+15|<span class="nw">Form und Länge frei</span><span class="sep"> · </span><span class="nw">Keine Gebühr</span>
+16|Ein Preis für Filme, die mit generativer <em>KI</em> entstehen
+17|Die 1. Ausgabe der Jeju AI International Cinema Awards bewertet und ehrt Filme, die generative KI als kreatives Werkzeug nutzen. Hybridfilme, die Realaufnahmen um visuelle KI-Effekte ergänzen, und vollständig KI-generierte Filme treten in einem gemeinsamen Wettbewerb an. Form und Länge sind frei.
+18|Die Filme dieser offenen Ausschreibung werden gemeinsam mit den Filmen bewertet, die zwölf hochschulübergreifende Teams während des AI Film Creation Program 2027 auf der Insel Jeju drehen. Die Preisverleihung findet am 19. Januar 2027 in Saal 5 des Lotte Cinema Yeon-dong in Jeju-Stadt, Korea, statt.
+19|Saal 5, Lotte Cinema Yeon-dong<small>Jeju-Stadt, Korea</small>
+20|Neun Preise, jeweils mit Trophäe und Urkunde.
+21|Der Grand-Prix-Film wird auf der Kinoleinwand gezeigt, danach folgt die Begründung der Jury.
+22|Neun Trophäen
+23|Die Einreichungen der offenen Ausschreibung und die 12 Filme des AI Film Creation Program 2027 werden gemeinsam für neun Preise bewertet. Zu jedem Preis gehören eine Trophäe und eine Urkunde.
+24|Grand Prix
+25|Film
+26|Der beste Film unter den diesjährigen Einreichungen
+27|Spezialpreis der Jury
+28|Ein Film, den die Jury besonders hervorheben möchte
+29|Beste Regie
+30|Person
+31|Herausragende Regie
+32|Bestes Drehbuch
+33|Herausragendes Drehbuch, herausragende Geschichte
+34|Beste Darstellung
+35|Person
+36|Die eindrucksvollste schauspielerische Leistung
+37|Beste visuelle KI-Effekte
+38|Der gelungenste Einsatz generativer KI als visueller Effekt
+39|KI-Innovationspreis
+40|Ein Film, der mit generativer KI neue Ausdrucksformen erschließt
+41|Jeju-Preis
+42|Der eindrucksvollste Umgang mit Orten, Kultur oder Geschichten Jejus
+43|Bester Studierendenfilm
+44|Der beste Film unter studentischer Regie
+47|Ausschreibung: <em>KI</em>-Filme aus aller Welt
+48|Jeder Film, der generative KI nutzt, kann eingereicht werden – unabhängig von Form und Länge, von Land und Erfahrung. Es gibt keine Einreichgebühr.
+50|Donnerstag
+51|Einreichstart
+52|Erstellen Sie Ihr Einreichblatt auf dieser Website und senden Sie es an die Einreichstelle.
+53|Freitag, 23:59 Uhr KST (UTC+9)
+54|Senden Sie Ihr Einreichblatt und den Sichtungslink bis zu diesem Zeitpunkt.
+55|Montag
+56|Bekanntgabe der Nominierten
+57|Per E-Mail an die Einreichenden und auf dieser Website.
+58|Dienstag, 10–13 Uhr KST
+59|Neun Preise, Vorführung des Grand-Prix-Films, Begründung der Jury. Saal 5, Lotte Cinema Yeon-dong, Jeju-Stadt.
+60|Was Sie einreichen können
+61|Filme, bei deren Herstellung generative KI eingesetzt wurde: Bild- oder Videogenerierung, VFX und Compositing, Animation, Stimme, Musik oder Ton.
+62|Jede Form und jede Länge: Spielfilm, Dokumentarfilm, Experimentalfilm, Animation, kurz oder lang.
+63|Fertiggestellt am oder nach dem 1. Januar 2026
+64|Keine Beschränkung nach Nationalität, Alter oder Erfahrung. Einzelpersonen und Teams. Bis zu 2 Filme pro Einreichenden.
+65|Keine Premierenpflicht. Filme, die bereits anderswo gezeigt oder online veröffentlicht wurden, sind willkommen.
+66|Bei Dialogen in einer anderen Sprache als Koreanisch oder Englisch sind englische oder koreanische Untertitel erforderlich.
+67|Einreicharten
+68|Realfilm × KI (Hybrid)
+69|Realaufnahmen, bei denen generative KI für VFX, Compositing, Bildverbesserung und Ähnliches eingesetzt wurde.
+70|Vollständig KI-generiert
+71|Filme, deren Bilder überwiegend mit generativer KI entstanden sind.
+72|So werden die Filme bewertet
+73|Bewertung. Die Jury bewertet die Einreichungen anhand der Online-Sichtungslinks.
+74|Nominierungen. Einreichende, deren Filme nominiert sind, werden per E-Mail benachrichtigt.
+75|Preise. Die Preisträger werden bei der Verleihung am 19. Januar bekannt gegeben.
+76|Beide Einreicharten treten in einem gemeinsamen Wettbewerb an. Bewertet werden Erzählung und Regie, der kreative und gelungene Einsatz von KI, die technische Qualität und die Originalität.
+77|FREI
+78|Form und Länge sind frei
+79|Es gibt keine vorgeschriebene Spezifikation. Sie senden lediglich einen Link, der online abspielbar ist.
+80|Form
+81|Frei. Spielfilm, Dokumentarfilm, Experimentalfilm, Animation oder etwas ganz anderes.
+82|Länge
+83|Frei. Es gibt keine Längenbegrenzung.
+84|Bild und Datei
+85|Seitenverhältnis, Auflösung, Bildrate und Dateityp sind frei. Hochformatfilme sind willkommen.
+86|Was Sie senden
+87|Ein Sichtungslink, der ohne Download abspielbar ist.
+88|YouTube (nicht gelistet), Vimeo, Google Drive und Ähnliches. Ein Passwort ist möglich. Halten Sie den Link bis zum 19. Januar 2027 aktiv.
+89|KI-Einsatz
+90|Geben Sie im Einreichblatt an, welche KI-Tools Sie wo eingesetzt haben.
+91|Untertitel
+92|Sind die Dialoge nicht auf Koreanisch oder Englisch, fügen Sie englische oder koreanische Untertitel hinzu.
+93|Vorführung bei der Verleihung
+94|Von Nominierten kann eine Masterdatei für die Vorführung bei der Verleihung angefordert werden. Jeder Dateityp wird akzeptiert.
+95|Regeln und Bedingungen
+96|Bestätigt am 7. Dezember 2026
+98|Reichen Sie Ihren Film ein
+99|Füllen Sie das Formular aus – daraus entsteht ein einseitiges Einreichblatt. Senden Sie dieses Blatt an die Einreichstelle, um teilzunehmen.
+100|Einreichblatt erstellen
+101|Filmdaten, Sichtungslink, KI-Einsatz und Kontakt.
+102|An die Einreichstelle senden
+103|Bis Freitag, 15. Januar 2027, 23:59 Uhr KST.
+104|Rückmeldung erhalten
+105|Nominierte werden am Montag, 18. Januar 2027, per E-Mail benachrichtigt.
+106|Einreichstelle
+107|Die Einreichung beginnt am Donnerstag, 10. Dezember 2026. Die Adresse der Einreichstelle erscheint an diesem Tag hier.
+108|Ein FilmFreeway-Eintrag ist ebenfalls in Vorbereitung.
+109|Der Film
+110|Originaltitel
+111|Englischer Titel
+112|Einreichart
+113|Genre
+114|Laufzeit
+115|Keine Längenbegrenzung
+116|Min.
+117|Sek.
+118|Fertigstellung
+119|Januar 2026 oder später
+120|Produktionsland
+121|Dialogsprache
+122|Leer lassen, wenn es keine Dialoge gibt
+123|Dieser Film wurde auf Jeju gedreht oder greift Kultur oder Originalstoffe Jejus auf. <span style="color:var(--ink-2)">(Wird für den Jeju-Preis berücksichtigt)</span>
+124|Die Regisseurin oder der Regisseur studiert derzeit. <span style="color:var(--ink-2)">(Wird für den Besten Studierendenfilm berücksichtigt)</span>
+125|Synopsis
+126|Sichtungskopie
+127|Sichtungslink
+128|Ein Link, der ohne Download abspielbar ist. Halten Sie ihn bis zum 19. Januar 2027 aktiv.
+129|Passwort
+130|Nur wenn der Link geschützt ist
+131|Wo KI eingesetzt wurde
+132|Bild- / Videogenerierung
+133|VFX / Compositing
+134|Animation
+135|Stimme / Dialog
+136|Musik / Ton
+137|Drehbuch / Previs
+138|Sonstiges
+139|Eingesetzte Tools und Einsatzstellen
+140|Namen und Versionen der Tools sowie die Szenen, in denen sie eingesetzt wurden.
+141|Einreichende Person
+142|Regie
+143|So, wie der Name im Abspann stehen soll
+144|Ansprechperson
+145|Namen wiederholen, wenn es die Regie selbst ist
+146|E-Mail
+147|Telefon
+148|Optional. Mit Ländervorwahl
+149|Land und Stadt des Wohnsitzes
+150|Zugehörigkeit
+151|Optional. Hochschule, Firma oder Team
+152|Bestätigen und zustimmen
+153|Ich habe die <a href="#rules">Regeln und Bedingungen</a> gelesen und stimme ihnen zu.
+154|Ich besitze die Rechte an Bildmaterial, Musik, Stimmen und KI-generiertem Material dieses Films und habe die Einwilligung jeder realen Person, deren Gesicht oder Stimme vorkommt.
+155|Ich willige in die Erhebung und Verwendung meiner personenbezogenen Daten ein (Art. 12).
+156|Einreichblatt erstellen
+157|In diesem Schritt wird nichts gesendet. Ihre Eingaben bleiben als Entwurf in diesem Browser.
+158|Ihr Einreichblatt ist fertig
+159|<b>Ihr Film ist noch nicht eingereicht.</b> Kopieren Sie das Blatt unten und senden Sie es an die Einreichstelle, um die Einreichung abzuschließen.
+160|Einreichblatt
+161|Einreichblatt kopieren
+162|Bearbeiten
+163|Wohin senden
+164|Die Einreichung beginnt am Donnerstag, 10. Dezember 2026. Die Adresse der Einreichstelle erscheint an diesem Tag auf dieser Seite. Bewahren Sie eine Kopie Ihres Blatts auf.
+165|Fragen
+166|Wie viel KI muss ein Film enthalten, um teilnehmen zu können?
+167|Es gibt keinen Mindestanteil. Wenn generative KI tatsächlich Teil der Entstehung des Films war und Sie offenlegen, wo und wie, können Sie einreichen. Das gilt für Realfilme mit visuellen KI-Effekten ebenso wie für Filme, die von Anfang bis Ende generiert wurden.
+168|Gibt es Vorgaben zu Länge oder Form?
+169|Nein. Spielfilm, Dokumentarfilm, Experimentalfilm oder Animation, in jeder Länge. Auch Seitenverhältnis, Auflösung und Dateityp sind frei, und Hochformatfilme sind willkommen.
+170|Gibt es eine Einreichgebühr?
+171|Nein.
+172|Kann ich einen Film einreichen, der bereits anderswo gezeigt wurde oder schon online ist?
+173|Ja. Es gibt keine Premierenpflicht, sofern der Film am oder nach dem 1. Januar 2026 fertiggestellt wurde.
+174|Müssen Nominierte nach Jeju kommen?
+175|Die Teilnahme ist freiwillig. Die Verleihung beginnt am 19. Januar 2027 um 10 Uhr in Saal 5 des Lotte Cinema Yeon-dong in Jeju-Stadt. Hinweise zur Teilnahme kommen mit der Nominierungsbenachrichtigung.
+176|Müssen die Teams des AI Film Creation Program 2027 gesondert einreichen?
+177|Nein. Die fertigen Filme der 12 Programmteams nehmen automatisch am Wettbewerb teil und werden gemeinsam mit den Einreichungen der offenen Ausschreibung bewertet.
+178|Wem gehört der Film?
+179|Ihnen. Das Komitee darf nominierte Filme bei der Verleihung zeigen und Standbilder, Trailer und kurze Ausschnitte für nicht kommerzielle Werbung verwenden. Siehe Art. 10 der Regeln.
+180|Di., 19. Januar 2027, 10–13 Uhr KST<br>Saal 5, Lotte Cinema Yeon-dong<br>Jeju-Stadt, Korea
+181|Veranstalter
+182|Organisationskomitee der Jeju AI International Cinema Awards
+183|Kontakt
+184|Organisationskomitee
+186|Termine und Details können je nach Durchführungsbedingungen angepasst werden.
+187|Ausschreibung
+188|Die Regeln werden auf Koreanisch und Englisch veröffentlicht und hier auf Englisch angezeigt. Bei Abweichungen gilt der koreanische Text.
+189|Bitte wählen
+190|Spielfilm
+191|Dokumentarfilm
+192|Experimentalfilm
+193|Jahr
+194|Monat
+195|Englische oder koreanische Untertitel sind enthalten
+196|Die Dialoge sind auf Koreanisch oder Englisch
+197|Es gibt keine Dialoge
+198|Tage bis zum Einreichstart
+199|Tage bis zur Einreichfrist
+200|Die Einreichung ist geschlossen.
+201|Die Einreichstelle wird gerade eingerichtet und erscheint in Kürze hier.
+202|Senden Sie Ihr Einreichblatt per E-Mail an diese Adresse.
+203|Betreff: [ENTRY] Englischer Titel / Regie
+204|E-Mail schreiben
+205|Online-Einreichformular öffnen
+206|Über FilmFreeway einreichen
+207|Dieses Feld ist erforderlich.
+208|Bitte wählen Sie eine Option.
+209|Geben Sie die Laufzeit in Minuten und Sekunden an.
+210|Wählen Sie Jahr und Monat der Fertigstellung.
+211|Dieser Monat liegt in der Zukunft. Wählen Sie den Monat, in dem der Film fertiggestellt wurde.
+212|Geben Sie einen Link ein, der mit https:// beginnt.
+213|Prüfen Sie die E-Mail-Adresse, zum Beispiel name@example.com.
+214|Wählen Sie mindestens einen Bereich, in dem KI eingesetzt wurde.
+215|Setzen Sie alle drei Häkchen, um fortzufahren.
+216|Zu korrigierende Felder: {n}. Prüfen Sie die markierten Einträge.
+217|Kopiert. Senden Sie es jetzt an die Einreichstelle.
+218|Automatisches Kopieren ist blockiert. Der Text ist markiert: Kopieren Sie ihn manuell.

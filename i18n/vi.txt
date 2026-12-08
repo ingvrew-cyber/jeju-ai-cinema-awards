@@ -1,0 +1,214 @@
+0|Gửi phim dự thi
+1|Giới thiệu
+2|Giải thưởng
+3|Mời dự thi
+4|Định dạng
+5|Thể lệ
+6|LẦN THỨ NHẤT
+7|Giải thưởng Điện ảnh AI Quốc tế Jeju 2027
+8|Giải thưởng dành cho phim làm bằng AI tạo sinh, trao tại đảo Jeju, Hàn Quốc. Tự do về hình thức và thời lượng, không thu phí dự thi.
+9|Xem thông báo mời dự thi
+10|Lễ trao giải
+11|Thứ Ba, 19/1/2027, 10:00–13:00 KST
+12|<span class="nw">Phòng chiếu 5</span><span class="sep">, </span><span class="nw">Lotte Cinema Yeon-dong</span><span class="sep">, </span><span class="nw">Jeju</span>
+13|Hạn chót nhận phim
+14|Nhận phim 10/12/2026 – 15/1/2027
+15|<span class="nw">Tự do hình thức, thời lượng</span><span class="sep"> · </span><span class="nw">Miễn phí dự thi</span>
+16|Giải thưởng dành cho phim làm cùng <em>AI</em> tạo sinh
+17|Giải thưởng Jeju AI International Cinema Awards lần thứ nhất chấm và vinh danh những bộ phim dùng AI tạo sinh làm công cụ sáng tạo. Phim lai, tức phim thêm hiệu ứng hình ảnh AI vào cảnh quay thật, và phim tạo hoàn toàn bằng AI cùng tranh tài trong một hạng mục dự thi duy nhất. Hình thức và thời lượng đều tự do.
+18|Phim từ đợt mời dự thi mở này được chấm chung với phim do mười hai đội liên trường đại học thực hiện tại đảo Jeju trong Chương trình Sáng tác Phim AI 2027. Lễ trao giải diễn ra ngày 19 tháng 1 năm 2027 tại Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju, Hàn Quốc.
+19|Phòng chiếu 5, Lotte Cinema Yeon-dong<small>Thành phố Jeju, Hàn Quốc</small>
+20|Chín giải thưởng, mỗi giải gồm cúp và giấy chứng nhận.
+21|Phim đoạt Giải Lớn được chiếu trên màn ảnh rạp, sau đó ban giám khảo công bố nhận xét.
+22|Chín chiếc cúp
+23|Phim dự thi từ đợt mời mở và 12 phim của Chương trình Sáng tác Phim AI 2027 được chấm chung để trao chín giải. Mỗi giải gồm cúp và giấy chứng nhận.
+24|Giải Lớn
+25|phim
+26|Phim xuất sắc nhất trong các phim dự thi năm nay
+27|Giải Đặc biệt của Ban giám khảo
+28|Bộ phim ban giám khảo muốn đặc biệt ghi nhận
+29|Đạo diễn xuất sắc nhất
+30|người
+31|Công tác đạo diễn nổi bật
+32|Kịch bản xuất sắc nhất
+33|Kịch bản và câu chuyện nổi bật
+34|Diễn xuất xuất sắc nhất
+35|người
+36|Phần diễn xuất đáng nhớ nhất của diễn viên
+37|Hiệu ứng hình ảnh AI xuất sắc nhất
+38|Phim dùng AI tạo sinh làm hiệu ứng hình ảnh điêu luyện nhất
+39|Giải Đổi mới AI
+40|Bộ phim mở ra lối biểu đạt mới bằng AI tạo sinh
+41|Giải Jeju
+42|Phim khắc họa đáng nhớ nhất địa danh, văn hóa hoặc câu chuyện của Jeju
+43|Phim sinh viên xuất sắc nhất
+44|Phim xuất sắc nhất do học sinh, sinh viên đạo diễn
+47|Mời dự thi: phim <em>AI</em> từ khắp nơi trên thế giới
+48|Mọi bộ phim có dùng AI tạo sinh đều có thể dự thi, bất kể hình thức, thời lượng, quốc gia hay kinh nghiệm của bạn. Không thu phí dự thi.
+50|Thứ Năm
+51|Bắt đầu nhận phim
+52|Tạo phiếu đăng ký trên trang này rồi gửi đến nơi tiếp nhận.
+53|Thứ Sáu, 23:59 KST (UTC+9)
+54|Gửi phiếu đăng ký và đường dẫn bản xem thử trước thời điểm này.
+55|Thứ Hai
+56|Công bố đề cử
+57|Qua email cho người dự thi và trên trang này.
+58|Thứ Ba, 10:00–13:00 KST
+59|Trao chín giải thưởng, chiếu phim đoạt Giải Lớn, nhận xét của ban giám khảo. Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju.
+60|Phim nào được dự thi
+61|Phim có dùng AI tạo sinh trong quá trình thực hiện: tạo hình ảnh hoặc video, kỹ xảo và ghép hình, hoạt hình, giọng nói, âm nhạc hoặc âm thanh.
+62|Mọi hình thức và thời lượng: phim truyện, tài liệu, thể nghiệm, hoạt hình, ngắn hay dài.
+63|Hoàn thành từ ngày 1 tháng 1 năm 2026 trở đi
+64|Không giới hạn quốc tịch, tuổi tác hay kinh nghiệm. Cá nhân hoặc nhóm. Mỗi người dự thi tối đa 2 phim.
+65|Không yêu cầu công chiếu lần đầu. Phim đã chiếu ở nơi khác hoặc đã phát hành trực tuyến vẫn được nhận.
+66|Nếu lời thoại không phải tiếng Hàn hoặc tiếng Anh thì cần phụ đề tiếng Anh hoặc tiếng Hàn.
+67|Loại hình dự thi
+68|Lai giữa cảnh quay thật × AI
+69|Cảnh quay thật có dùng AI tạo sinh cho kỹ xảo, ghép hình, nâng cấp hình ảnh và tương tự.
+70|Tạo hoàn toàn bằng AI
+71|Phim có phần lớn hình ảnh được tạo bằng AI tạo sinh.
+72|Phim được chấm như thế nào
+73|Chấm giải. Ban giám khảo chấm phim qua bản xem thử trực tuyến.
+74|Đề cử. Người có phim được đề cử sẽ nhận thông báo qua email.
+75|Trao giải. Phim đoạt giải được công bố tại lễ trao giải ngày 19 tháng 1.
+76|Hai loại hình cùng tranh tài trong một hạng mục dự thi duy nhất. Phim được chấm theo nghệ thuật kể chuyện và đạo diễn, cách dùng AI sáng tạo và điêu luyện, chất lượng kỹ thuật và tính độc đáo.
+77|TỰ DO
+78|Tự do về hình thức và thời lượng
+79|Không có quy cách bắt buộc. Bạn chỉ cần gửi một đường dẫn xem được trực tuyến.
+80|Hình thức
+81|Tự do. Phim truyện, tài liệu, thể nghiệm, hoạt hình hoặc bất kỳ hình thức nào khác.
+82|Thời lượng
+83|Tự do. Không giới hạn thời lượng.
+84|Hình ảnh và tệp
+85|Tỷ lệ khung hình, độ phân giải, tốc độ khung hình và loại tệp đều tự do. Phim khổ dọc cũng được nhận.
+86|Cần gửi gì
+87|Một đường dẫn bản xem thử, xem được mà không cần tải về.
+88|YouTube (không công khai), Vimeo, Google Drive và tương tự. Có thể đặt mật khẩu. Hãy giữ đường dẫn hoạt động đến hết ngày 19 tháng 1 năm 2027.
+89|Việc sử dụng AI
+90|Ghi rõ trong phiếu đăng ký các công cụ AI bạn đã dùng và dùng ở đâu.
+91|Phụ đề
+92|Nếu lời thoại không phải tiếng Hàn hoặc tiếng Anh, hãy thêm phụ đề tiếng Anh hoặc tiếng Hàn.
+93|Chiếu tại lễ trao giải
+94|Phim được đề cử có thể được yêu cầu gửi tệp gốc để chiếu tại lễ trao giải. Chấp nhận mọi loại tệp.
+95|Thể lệ và điều khoản
+96|Xác nhận ngày 7 tháng 12 năm 2026
+98|Gửi phim của bạn
+99|Điền biểu mẫu, nội dung sẽ được gom thành một phiếu đăng ký dài một trang. Gửi phiếu đó đến nơi tiếp nhận để dự thi.
+100|Tạo phiếu đăng ký
+101|Thông tin phim, đường dẫn bản xem thử, việc sử dụng AI và thông tin liên hệ.
+102|Gửi đến nơi tiếp nhận
+103|Hạn chót: Thứ Sáu, ngày 15 tháng 1 năm 2027, 23:59 KST.
+104|Nhận kết quả
+105|Kết quả đề cử được báo qua email vào Thứ Hai, ngày 18 tháng 1 năm 2027.
+106|Nơi tiếp nhận
+107|Bắt đầu nhận phim từ Thứ Năm, ngày 10 tháng 12 năm 2026. Địa chỉ tiếp nhận sẽ hiển thị tại đây vào ngày đó.
+108|Trang FilmFreeway cũng đang được chuẩn bị.
+109|Phim
+110|Tên gốc
+111|Tên tiếng Anh
+112|Loại hình dự thi
+113|Thể loại
+114|Thời lượng
+115|Không giới hạn thời lượng
+116|phút
+117|giây
+118|Thời điểm hoàn thành
+119|Từ tháng 1 năm 2026 trở đi
+120|Quốc gia sản xuất
+121|Ngôn ngữ lời thoại
+122|Để trống nếu phim không có lời thoại
+123|Phim được quay tại Jeju hoặc lấy chất liệu từ văn hóa, câu chuyện gốc của Jeju. <span style="color:var(--ink-2)">(Được xét Giải Jeju)</span>
+124|Đạo diễn hiện là học sinh, sinh viên. <span style="color:var(--ink-2)">(Được xét giải Phim sinh viên xuất sắc nhất)</span>
+125|Tóm tắt nội dung
+126|Bản xem thử
+127|Đường dẫn bản xem thử
+128|Đường dẫn xem được mà không cần tải về. Hãy giữ hoạt động đến hết ngày 19 tháng 1 năm 2027.
+129|Mật khẩu
+130|Chỉ điền nếu đường dẫn được bảo vệ
+131|AI được dùng ở đâu
+132|Tạo hình ảnh / video
+133|Kỹ xảo / ghép hình
+134|Hoạt hình
+135|Giọng nói / lời thoại
+136|Âm nhạc / âm thanh
+137|Kịch bản / dựng hình trước
+138|Khác
+139|Công cụ đã dùng và nơi áp dụng
+140|Tên và phiên bản công cụ, cùng các cảnh đã dùng.
+141|Người dự thi
+142|Đạo diễn
+143|Theo cách ghi trong phần credit
+144|Người liên hệ
+145|Ghi lại tên nếu chính là đạo diễn
+146|Email
+147|Điện thoại
+148|Không bắt buộc. Ghi kèm mã quốc gia
+149|Quốc gia và thành phố cư trú
+150|Đơn vị
+151|Không bắt buộc. Trường, công ty hoặc nhóm
+152|Xác nhận và đồng ý
+153|Tôi đã đọc <a href="#rules">thể lệ và điều khoản</a> và đồng ý tuân theo.
+154|Tôi nắm giữ quyền đối với hình ảnh, âm nhạc, giọng nói và nội dung do AI tạo ra trong phim này, và đã có sự đồng ý của mọi người thật có khuôn mặt hoặc giọng nói được sử dụng.
+155|Tôi đồng ý cho thu thập và sử dụng dữ liệu cá nhân của tôi (Điều 12).
+156|Tạo phiếu đăng ký
+157|Ở bước này chưa có gì được gửi đi. Nội dung bạn nhập chỉ được lưu nháp trong trình duyệt này.
+158|Phiếu đăng ký của bạn đã sẵn sàng
+159|<b>Phim của bạn chưa được đăng ký.</b> Hãy sao chép phiếu bên dưới và gửi đến nơi tiếp nhận để hoàn tất.
+160|Phiếu đăng ký
+161|Sao chép phiếu đăng ký
+162|Sửa
+163|Gửi đến đâu
+164|Bắt đầu nhận phim từ Thứ Năm, ngày 10 tháng 12 năm 2026. Địa chỉ tiếp nhận sẽ hiển thị trên trang này vào ngày đó. Hãy lưu lại một bản phiếu của bạn.
+165|Câu hỏi thường gặp
+166|Phim cần dùng AI nhiều đến mức nào mới đủ điều kiện?
+167|Không có tỷ lệ tối thiểu. Nếu AI tạo sinh thực sự tham gia vào quá trình làm phim và bạn nêu rõ dùng ở đâu, như thế nào, bạn có thể dự thi. Điều này áp dụng cho cả phim quay thật có hiệu ứng hình ảnh AI lẫn phim được tạo bằng AI từ đầu đến cuối.
+168|Có giới hạn về thời lượng hay hình thức không?
+169|Không. Phim truyện, tài liệu, thể nghiệm hay hoạt hình, thời lượng bao nhiêu cũng được. Tỷ lệ khung hình, độ phân giải và loại tệp cũng tự do, và phim khổ dọc cũng được nhận.
+170|Có phí dự thi không?
+171|Không.
+172|Tôi có thể gửi phim đã chiếu ở nơi khác hoặc đã đăng trực tuyến không?
+173|Có. Không yêu cầu công chiếu lần đầu, miễn là phim hoàn thành từ ngày 1 tháng 1 năm 2026 trở đi.
+174|Người được đề cử có phải đến Jeju không?
+175|Việc tham dự là tự nguyện. Lễ trao giải bắt đầu lúc 10:00 ngày 19 tháng 1 năm 2027 tại Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju. Thông tin tham dự được gửi kèm thông báo đề cử.
+176|Các đội của Chương trình Sáng tác Phim AI 2027 có cần đăng ký riêng không?
+177|Không. Phim hoàn thành của 12 đội trong chương trình tự động vào vòng dự thi và được chấm chung với phim từ đợt mời mở.
+178|Ai sở hữu bộ phim?
+179|Bạn. Ban Tổ chức có thể chiếu phim được đề cử tại lễ trao giải, và dùng ảnh tĩnh, trailer cùng trích đoạn ngắn để quảng bá phi thương mại. Xem Điều 10 của thể lệ.
+180|Thứ Ba, 19/1/2027, 10:00–13:00 KST<br>Phòng chiếu 5, Lotte Cinema Yeon-dong<br>Thành phố Jeju, Hàn Quốc
+181|Đơn vị tổ chức
+182|Ban Tổ chức Jeju AI International Cinema Awards
+183|Liên hệ
+184|Ban Tổ chức
+186|Lịch trình và nội dung chi tiết có thể được điều chỉnh tùy điều kiện tổ chức.
+187|Mời dự thi
+188|Thể lệ được công bố bằng tiếng Hàn và tiếng Anh; tại đây hiển thị bản tiếng Anh. Nếu hai bản khác nhau, bản tiếng Hàn được ưu tiên.
+189|Chọn một mục
+190|Phim truyện
+191|Tài liệu
+192|Thể nghiệm
+193|Năm
+194|Tháng
+195|Đã có phụ đề tiếng Anh hoặc tiếng Hàn
+196|Lời thoại bằng tiếng Hàn hoặc tiếng Anh
+197|Không có lời thoại
+198|Số ngày đến khi bắt đầu nhận phim
+199|Số ngày đến hạn chót
+200|Đã hết hạn nhận phim.
+201|Nơi tiếp nhận đang được chuẩn bị và sẽ sớm hiển thị tại đây.
+202|Gửi phiếu đăng ký qua email đến địa chỉ này.
+203|Tiêu đề: [ENTRY] Tên tiếng Anh / Đạo diễn
+204|Soạn email
+205|Mở biểu mẫu đăng ký trực tuyến
+206|Dự thi trên FilmFreeway
+207|Mục này là bắt buộc.
+208|Hãy chọn một mục.
+209|Nhập thời lượng theo phút và giây.
+210|Chọn năm và tháng hoàn thành.
+211|Tháng đó chưa đến. Hãy chọn tháng phim thực sự hoàn thành.
+212|Nhập đường dẫn bắt đầu bằng https://.
+213|Kiểm tra địa chỉ email, ví dụ name@example.com.
+214|Chọn ít nhất một hạng mục có dùng AI.
+215|Đánh dấu cả ba ô để tiếp tục.
+216|Số mục cần sửa: {n}. Hãy kiểm tra các mục được đánh dấu.
+217|Đã sao chép. Giờ hãy gửi đến nơi tiếp nhận.
+218|Không thể tự động sao chép. Văn bản đã được chọn: hãy sao chép thủ công.

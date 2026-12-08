@@ -1,0 +1,219 @@
+0|Submit a film
+1|About
+2|Awards
+3|Call
+4|Format
+5|Rules
+6|THE 1ST
+7|제1회 제주AI국제시네마어워즈 2027
+8|An award for films made with generative AI, presented on Jeju Island, Korea. Any form, any length, and no entry fee.
+9|Read the call for entries
+10|Awards ceremony
+11|Tue 19 Jan 2027, 10:00–13:00 KST
+12|<span class="nw">Screen 5</span><span class="sep">, </span><span class="nw">Lotte Cinema Yeon-dong</span><span class="sep">, </span><span class="nw">Jeju</span>
+13|Entry deadline
+14|Entries 10 Dec 2026 – 15 Jan 2027
+15|<span class="nw">Any form, any length</span><span class="sep"> · </span><span class="nw">No entry fee</span>
+16|An award for films made with generative <em>AI</em>
+17|The 1st Jeju AI International Cinema Awards judges and honors films that use generative AI as a creative tool. Hybrid films that add AI visual effects to live-action footage and fully AI-generated films compete in a single competition. Any form and any length is welcome.
+18|Films from this open call are judged together with the films that twelve inter-university teams make on Jeju Island during the 2027 AI Film Creation Program. The awards ceremony is held on 19 January 2027 in Screen 5 at Lotte Cinema Yeon-dong, Jeju City, Korea.
+19|Screen 5, Lotte Cinema Yeon-dong<small>Jeju City, Korea</small>
+20|Nine awards, each with a trophy and a certificate.
+21|The Grand Prix film is shown on the cinema screen, followed by the jury’s remarks.
+22|Nine trophies
+23|Open-call entries and the 12 films from the 2027 AI Film Creation Program are judged together for nine awards. Each award comes with a trophy and a certificate.
+24|Grand Prix
+25|film
+26|The best film among this year’s entries
+27|Special Jury Prize
+28|A film the jury wishes to single out
+29|Best Director
+30|director
+31|Outstanding direction
+32|Best Screenplay
+33|Outstanding writing and story
+34|Best Performance
+35|actor
+36|The most memorable performance by an actor
+37|Best AI Visual Effects
+38|The most accomplished use of generative AI as visual effects
+39|AI Innovation Award
+40|A film that opens new expressive ground with generative AI
+41|Jeju Award
+42|The most memorable use of Jeju’s places, culture or stories
+43|Best Student Film
+44|The best film directed by a student
+45|Award names, line-up and descriptions are proposals.
+46|TBC
+47|Call for entries: <em>AI</em> films from anywhere
+48|Any film that uses generative AI can enter, whatever its form or length, and whatever your country or experience. There is no entry fee.
+49|Dates and terms marked <b>TBC</b> are proposals awaiting the Committee’s confirmation. The mark is removed once they are final.
+50|Thursday
+51|Entries open
+52|Create your entry sheet on this site and send it to the entry desk.
+53|Friday, 23:59 KST (UTC+9)
+54|Send your entry sheet and preview screener link by this time.
+55|Monday
+56|Nominees announced
+57|By email to entrants, and on this site.
+58|Tuesday, 10:00–13:00 KST
+59|Nine awards, screening of the Grand Prix film, jury remarks. Screen 5, Lotte Cinema Yeon-dong, Jeju City.
+60|What you can enter
+61|Films that use generative AI in their making: image or video generation, VFX and compositing, animation, voice, music or sound.
+62|Any form and any length: fiction, documentary, experimental, animation, short or long.
+63|Completed on or after 1 January 2026
+64|No limits on nationality, age or experience. Individuals and teams. Up to 2 films per entrant.
+65|No premiere requirement. Films already screened elsewhere or released online are welcome.
+66|Dialogue in a language other than Korean or English needs English or Korean subtitles.
+67|Entry types
+68|Live action × AI hybrid
+69|Live-action footage with generative AI used for VFX, compositing, enhancement and the like.
+70|Fully AI-generated
+71|Films whose images are mostly made with generative AI.
+72|How films are judged
+73|Judging. The jury judges entries from their online screeners.
+74|Nominees. Entrants whose films are nominated are told by email.
+75|Awards. Winners are announced at the ceremony on 19 January.
+76|Both entry types compete in a single competition. Films are judged on storytelling and direction, creative and accomplished use of AI, technical quality, and originality.
+77|FREE
+78|Any form, any length
+79|There is no required specification. One link that plays online is all you send.
+80|Form
+81|Free. Fiction, documentary, experimental, animation, or anything else.
+82|Length
+83|Free. There is no runtime limit.
+84|Picture and file
+85|Aspect ratio, resolution, frame rate and file type are all free. Vertical films are welcome.
+86|What to send
+87|One screener link that plays without download.
+88|YouTube (unlisted), Vimeo, Google Drive and similar. A password is fine. Keep it live until 19 January 2027.
+89|AI usage
+90|State the AI tools you used, and where, on the entry sheet.
+91|Subtitles
+92|If the dialogue is not in Korean or English, add English or Korean subtitles.
+93|Ceremony screening
+94|Nominees may be asked for a master file for screening at the ceremony. Any file type is accepted.
+95|Rules and terms
+96|Confirmed 7 December 2026
+97|TBC · pending confirmation
+98|Submit your film
+99|Fill in the form and it turns into a one-page entry sheet. Send that sheet to the entry desk to enter.
+100|Create your entry sheet
+101|Film details, screener link, AI usage and contact.
+102|Send it to the entry desk
+103|By Friday 15 January 2027, 23:59 KST.
+104|Hear back
+105|Nominees are notified by email on Monday 18 January 2027.
+106|Entry desk
+107|Entries open on Thursday 10 December 2026. The entry desk address will appear here on that day.
+108|A FilmFreeway listing is also in preparation.
+109|The film
+110|Original title
+111|English title
+112|Entry type
+113|Genre
+114|Runtime
+115|No limit on length
+116|min
+117|s
+118|Completed
+119|January 2026 or later
+120|Country of production
+121|Dialogue language
+122|Leave blank if there is no dialogue
+123|This film was shot on Jeju or draws on Jeju’s culture or source stories. <span style="color:var(--ink-2)">(Considered for the Jeju Award)</span>
+124|The director is currently a student. <span style="color:var(--ink-2)">(Considered for Best Student Film)</span>
+125|Synopsis
+126|Preview screener
+127|Screener link
+128|A link that plays without download. Keep it live until 19 January 2027.
+129|Password
+130|Only if the link is protected
+131|Where AI was used
+132|Image / video generation
+133|VFX / compositing
+134|Animation
+135|Voice / dialogue
+136|Music / sound
+137|Script / previs
+138|Other
+139|Tools used and where
+140|Tool names and versions, and which scenes they were used for.
+141|Entrant
+142|Director
+143|As it should appear in credits
+144|Contact person
+145|Repeat the name if it is the director
+146|Email
+147|Phone
+148|Optional. Include country code
+149|Country and city of residence
+150|Affiliation
+151|Optional. School, company or team
+152|Confirm and agree
+153|I have read the <a href="#rules">rules and terms</a> and agree to them.
+154|I hold the rights to the footage, music, voices and AI-generated material in this film, and have consent for any real person’s face or voice.
+155|I consent to the collection and use of my personal data (Art. 12).
+156|Create entry sheet
+157|Nothing is sent at this step. What you type stays in this browser as a draft.
+158|Your entry sheet is ready
+159|<b>Your film is not entered yet.</b> Copy the sheet below and send it to the entry desk to complete your entry.
+160|Entry sheet
+161|Copy entry sheet
+162|Edit
+163|Where to send it
+164|Entries open on Thursday 10 December 2026. The entry desk address will appear on this page that day. Keep a copy of your sheet.
+165|Questions
+166|How much AI does a film need to qualify?
+167|There is no minimum share. If generative AI was genuinely part of making the film and you disclose where and how, you can enter. That covers live-action films with AI visual effects as well as films generated from start to finish.
+168|Are there limits on length or form?
+169|No. Fiction, documentary, experimental or animation, at any length. Aspect ratio, resolution and file type are free as well, and vertical films are welcome.
+170|Is there an entry fee?
+171|No.
+172|Can I enter a film that has screened elsewhere or is already online?
+173|Yes. There is no premiere requirement, as long as the film was completed on or after 1 January 2026.
+174|Do nominees have to come to Jeju?
+175|Attendance is optional. The ceremony is at 10:00 on 19 January 2027 in Screen 5 at Lotte Cinema Yeon-dong, Jeju City. Details for attending are sent with the nominee notification.
+176|Do the teams of the 2027 AI Film Creation Program need to enter separately?
+177|No. The films completed by the program’s 12 teams go into the competition automatically and are judged together with open-call entries.
+178|Who owns the film?
+179|You do. The Committee may screen nominated films at the ceremony, and use stills, trailers and short excerpts for non-commercial promotion. See Art. 10 of the rules.
+180|Tue 19 January 2027, 10:00–13:00 KST<br>Screen 5, Lotte Cinema Yeon-dong<br>Jeju City, Korea
+181|Organized by
+182|Jeju AI International Cinema Awards Organizing Committee
+183|Contact
+184|Organizing Committee
+185|+82 10-8504-8895
+186|Dates and details may be adjusted depending on operating conditions.
+187|Call for entries
+188|The rules are published in Korean and English, and are shown here in English. If the two differ, the Korean text prevails.
+189|Choose one
+190|Fiction
+191|Documentary
+192|Experimental
+193|Year
+194|Month
+195|English or Korean subtitles are included
+196|The dialogue is in Korean or English
+197|There is no dialogue
+198|Days until entries open
+199|Days until the deadline
+200|Entries are closed.
+201|The entry desk is being set up and will appear here shortly.
+202|Email your entry sheet to this address.
+203|Subject: [ENTRY] English title / Director
+204|Write the email
+205|Open the online entry form
+206|Enter on FilmFreeway
+207|This field is required.
+208|Choose one option.
+209|Enter the runtime in minutes and seconds.
+210|Choose the year and month of completion.
+211|That month is in the future. Choose the month the film was completed.
+212|Enter a link that starts with https://.
+213|Check the email address, for example name@example.com.
+214|Select at least one area where AI was used.
+215|Tick all three boxes to continue.
+216|Fields to fix: {n}. Check the marked items.
+217|Copied. Now send it to the entry desk.
+218|Automatic copy is blocked. The text is selected: copy it manually.
