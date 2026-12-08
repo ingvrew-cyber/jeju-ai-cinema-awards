@@ -1,0 +1,27 @@
+name: Import website source
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/import.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, unpack and commit
+        env:
+          SRC_URL: https://72b2a0a3-d9a4-497a-90b3-5129c7aeeb8e.frame.claudeusercontent.com/_f/1796716117-c423/source/jeju-ai-cinema-awards-site.zip.b64.txt
+        run: |
+          set -e
+          curl -fsSL -A "Mozilla/5.0" "$SRC_URL" | base64 -d > /tmp/site.zip
+          unzip -q /tmp/site.zip -d /tmp/site
+          cp -R /tmp/site/jeju-ai-cinema-awards/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add website source of the 1st Jeju AI International Cinema Awards (2027)"
+          git push
