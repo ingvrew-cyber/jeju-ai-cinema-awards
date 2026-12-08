@@ -1,0 +1,32 @@
+name: Update website
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/update-site.yml
+  workflow_dispatch:
+    inputs:
+      src_url:
+        description: Source bundle URL
+        required: false
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download, unpack and commit
+        env:
+          SRC_URL: ${{ inputs.src_url || 'https://72b2a0a3-d9a4-497a-90b3-5129c7aeeb8e.frame.claudeusercontent.com/_f/1796718467-2405/source/jeju-ai-cinema-awards-site.zip.b64.txt' }}
+        run: |
+          set -e
+          curl -fsSL -A "Mozilla/5.0" "$SRC_URL" | base64 -d > /tmp/site.zip
+          unzip -q /tmp/site.zip -d /tmp/site
+          test -s /tmp/site/jeju-ai-cinema-awards/index.html
+          cp -R /tmp/site/jeju-ai-cinema-awards/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Update website from source bundle"
+          git push
