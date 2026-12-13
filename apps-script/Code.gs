@@ -26,6 +26,7 @@ var GENRE = { fiction: '극영화', documentary: '다큐멘터리', experimental
 var SUBS = { yes: '영어 또는 한국어 자막 있음', native: '대사가 한국어 또는 영어', none: '대사 없음' };
 var AREA = { video: '영상 생성', vfx: '시각효과·합성', animation: '애니메이션', voice: '음성·대사', music: '음악·사운드', script: '각본·프리비즈', other: '기타' };
 var NO_RE = /^JEJU27-[A-Z0-9]{5}$/;
+var ROW_H = 21;                                 // 접수 한 건의 줄 높이(픽셀). 긴 글이 들어 있어도 이 높이로 둡니다
 
 /* 시트의 열: [머리글, 너비, 값을 꺼내는 방법]. 순서를 바꾸면 이미 쌓인 줄과 어긋나니, 새 열은 맨 뒤에 더합니다. */
 var COLS = [
@@ -164,6 +165,12 @@ function accept_(req) {
     range.setNumberFormat('@');                  // 적은 그대로 둡니다 (날짜나 수식으로 바뀌지 않게)
     range.setValues([row]);
     sh.getRange(last + 1, 1).setNumberFormat('0').setValue(seq);
+    try {                                        // 여러 줄짜리 글 때문에 줄이 길게 늘어나지 않게 한 줄 높이로 고정합니다
+      range.setVerticalAlignment('top');
+      sh.setRowHeightsForced(last + 1, 1, ROW_H);
+    } catch (err) {
+      console.error('format: ' + (err && err.stack || err));   // 모양을 못 맞춰도 접수는 이미 적혔습니다
+    }
     sheetUrl = sh.getParent().getUrl();
   } finally {
     lock.releaseLock();
@@ -259,6 +266,18 @@ function setup() {
   console.log('준비가 끝났습니다. 접수 목록: ' + ss.getUrl());
 }
 
+/** 줄 높이를 한 줄로 되돌립니다. 긴 글이 든 줄이 길게 늘어났을 때 실행합니다. */
+function tidy() {
+  var sh = sheet_();
+  if (!sh) throw new Error('접수 시트를 찾지 못했습니다. 먼저 setup 을 실행해 주세요.');
+  var last = sh.getLastRow();
+  if (last > 1) {
+    sh.getRange(2, 1, last - 1, COLS.length).setVerticalAlignment('top');
+    sh.setRowHeightsForced(2, last - 1, ROW_H);
+  }
+  console.log('줄 높이를 맞췄습니다: ' + Math.max(0, last - 1) + '줄');
+}
+
 /** 시험 삼아 한 건을 넣어 봅니다. 시트에 줄이 생기고 알림 메일이 오면 정상입니다. 확인한 뒤 그 줄은 지워도 됩니다. */
 function testEntry() {
   var a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', no = 'JEJU27-';
@@ -277,5 +296,6 @@ function onOpen() {
   SpreadsheetApp.getUi().createMenu('접수 도구')
     .addItem('시트 준비', 'setup')
     .addItem('시험 접수 한 건 넣기', 'testEntry')
+    .addItem('줄 높이 맞추기', 'tidy')
     .addToUi();
 }
