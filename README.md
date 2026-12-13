@@ -37,6 +37,7 @@ Python 3만 있으면 됩니다. 추가로 설치할 것은 없습니다.
 | 시상 목록, 일정표 | `gen/build20.py`, `gen/tpl20.html` | `python3 gen/build20.py && ./build.sh` |
 | 번역 | `i18n/<언어>.txt` | `python3 gen/build_i18n.py && ./build.sh` |
 | 접수 기간, 접수처 | `src/90_script.html`의 `CONFIG` | `./build.sh` |
+| 문의 이메일, 전화 | `src/40_submit_faq_footer.html`의 문의 칸 | `./build.sh` |
 
 `src/20_awards_call.html`과 `src/85_i18n.html`은 스크립트가 만드는 파일이니 직접 고치지 않습니다.
 
@@ -57,6 +58,11 @@ var CONFIG = {
   filmfreewayUrl: ''    // FilmFreeway 페이지 주소
 };
 ```
+
+## 묶음으로 반영하기
+
+저장소의 Actions에서 `Update website` 워크플로를 고르고 **Run workflow**를 눌러 묶음 주소를 넣으면, `.github/workflows/update-site.yml`이 그 묶음을 내려받아 풀고 저장소에 커밋합니다.
+파일을 직접 고쳐 올려도 됩니다.
 
 ## 언어
 
