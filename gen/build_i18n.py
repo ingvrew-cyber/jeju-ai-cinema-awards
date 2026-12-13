@@ -2,8 +2,10 @@
 import json, re, sys, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = ['zh-Hans', 'zh-Hant', 'ja', 'es', 'fr', 'de', 'pt', 'ru', 'ar', 'hi', 'id', 'vi', 'th']
-SKIP = {45, 46, 49, 97, 185}      # 숨겨 둔 '안' 표시와 전화번호는 옮기지 않는다
 keys = json.load(open(ROOT + '/i18n/keys.json', encoding='utf-8'))
+# 숨겨 둔 '안' 표시와 전화번호는 옮기지 않는다 (문장이 늘거나 줄어도 번호가 어긋나지 않게 내용으로 고른다)
+SKIP_TEXT = ('Award names, line-up and descriptions are proposals.', 'TBC', 'TBC · pending confirmation', '+82 10-8504-8895')
+SKIP = {i for i, k in enumerate(keys) if k in SKIP_TEXT or k.startswith('Dates and terms marked <b>TBC</b>')}
 tags = lambda x: sorted(re.findall(r'<[^>]+>', x))
 out, bad = {}, 0
 for lg in ORDER:

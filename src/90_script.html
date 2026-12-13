@@ -7,13 +7,17 @@
 var CONFIG = {
   opensAt:  '2026-12-10T00:00:00+09:00',   // 접수 시작 (KST)
   deadline: '2027-01-15T23:59:00+09:00',   // 접수 마감 (KST)
-  email: 'jejuaicinemaawards@gmail.com',   // 접수 이메일 주소
+  submitUrl: 'https://script.google.com/macros/s/AKfycbzfa7b8TwFQqLnyoQxK9ZW1zjC-aFTRwrt0PebXEp8GblmgfA-mOIaVnJkWdccvWjSw4A/exec',        // 홈페이지에서 바로 접수받는 주소 (Google Apps Script 웹 앱, https://script.google.com/macros/s/…/exec)
+  email: 'jejuaicinemaawards@gmail.com',   // 접수 이메일 주소 (바로 접수가 안 될 때 보내는 곳)
   formUrl: '',          // 외부 접수 양식 주소 (https://…)
   filmfreewayUrl: ''    // FilmFreeway 출품 페이지 주소 (https://…)
 };
 
 var root = document.documentElement;
 root.classList.add('js');
+var ONLINE = /^https:\/\/[^\s]+$/i.test(CONFIG.submitUrl || '')    // 주소가 있으면 제출 단추로 바로 접수한다
+  && !/(^|\.)claudeusercontent\.com$/i.test(location.hostname);   // Claude 아티팩트 화면은 바깥 주소로 전송할 수 없어 이메일 접수로 둔다
+root.setAttribute('data-submit', ONLINE ? 'online' : 'mail');
 var LANG_KEY = 'jeju-ai-awards-lang', DRAFT_KEY = 'jeju-ai-awards-draft';
 function $(id){ return document.getElementById(id); }
 /* ───── 언어: 한국어와 영어는 문서에 들어 있고, 그 밖의 언어는 영어 문장을 열쇠로 번역 사전(__I18N)에서 찾아 끼운다 ───── */
@@ -71,7 +75,7 @@ function setLang(code, save){
   for (i = 0; i < opts.length; i++) opts[i].textContent = loc === 'ko' ? opts[i].getAttribute('data-ko') : tr(opts[i].getAttribute('data-en'));
   var sel = $('langSel'); if (sel) sel.value = loc;
   if (save) { try { localStorage.setItem(LANG_KEY, loc); } catch (e) {} }
-  renderDday(); renderDesks(); renderCount();
+  renderDday(); renderDesks(); renderCount(); renderFail();
   if (tried) validate();
 }
 function detectLang(){
@@ -121,14 +125,20 @@ function renderDday(){
 /* ───── 접수처 안내 ───── */
 function renderDesks(){
   var nodes = document.querySelectorAll('[data-desk]');
-  var p = phase(), has = !!(CONFIG.email || isHttps(CONFIG.formUrl) || isHttps(CONFIG.filmfreewayUrl));
+  var p = phase(), has = !!(ONLINE || CONFIG.email || isHttps(CONFIG.formUrl) || isHttps(CONFIG.filmfreewayUrl));
   for (var i = 0; i < nodes.length; i++) {
-    var n = nodes[i];
+    var n = nodes[i], inSheet = !!n.closest('#deskSheet');
     if (p === 'before') continue;                      // 접수 전: 문서에 적힌 안내를 그대로 둡니다
     n.textContent = '';
     if (p === 'closed') { n.appendChild(el('p', '', t('접수가 마감되었습니다.', 'Entries are closed.'))); continue; }
     if (!has) { n.appendChild(el('p', '', t('접수처를 준비하고 있습니다. 곧 이 자리에 열립니다.', 'The entry desk is being set up and will appear here shortly.'))); continue; }
-    if (CONFIG.email) {
+    if (ONLINE && !inSheet) {                          // 홈페이지 접수: 이메일은 제출이 안 될 때의 길로만 적는다
+      n.appendChild(el('p', '', t('이 페이지에서 바로 접수합니다.', 'Entries are taken on this page.')));
+      if (CONFIG.email) {
+        n.appendChild(el('p', '', t('제출이 안 되면 신청서를 아래 주소로 이메일로 보내 주세요.', 'If submitting does not work, email your entry sheet to this address.')));
+        n.appendChild(el('p', 'addr', CONFIG.email));
+      }
+    } else if (CONFIG.email) {
       n.appendChild(el('p', '', t('신청서를 아래 주소로 이메일로 보내 주세요.', 'Email your entry sheet to this address.')));
       n.appendChild(el('p', 'addr', CONFIG.email));
       n.appendChild(el('p', '', t('제목: [ENTRY] 영문 제목 / 감독 이름', 'Subject: [ENTRY] English title / Director')));
@@ -263,15 +273,16 @@ function sheetNo(){
   for (i = 0; i < 5; i++) s += a.charAt(b[i] % a.length);
   return 'JEJU27-' + s;
 }
-function buildSheet(){
+var current = null, sending = false, failCode = '';   // 화면에 띄운 신청서 {no, stamp, d, text}, 전송 중 여부, 마지막 실패 까닭
+function buildSheet(no, stamp){
   var d = collect(), m = Number(d.min || 0), s = Number(d.sec || 0), dash = '—';
   var type = d.type === 'hybrid' ? '실사 × AI 하이브리드 / Live action × AI hybrid' : '전면 생성형 AI / Fully AI-generated';
   var areas = picked('ai').map(function(x){ return x.getAttribute('data-ko') + ' / ' + x.getAttribute('data-en'); }).join('; ');
   return [
     '제1회 제주AI국제시네마어워즈 (2027) 출품 신청서',
     'The 1st Jeju AI International Cinema Awards 2027 · Entry sheet',
-    '신청서 번호 Sheet no.: ' + sheetNo(),
-    '작성 Created: ' + kstStamp(),
+    '신청서 번호 Sheet no.: ' + no,
+    '작성 Created: ' + stamp,
     '',
     '[작품 Film]',
     '원제 Original title: ' + d.title,
@@ -312,14 +323,54 @@ function buildSheet(){
   ].join('\n');
 }
 
+/* ───── 홈페이지에서 바로 접수: 신청서를 접수 주소로 보내고 답을 기다린다 ───── */
+function sendEntry(entry){
+  var url = CONFIG.submitUrl;
+  var body = JSON.stringify({ v: 1, no: entry.no, lang: loc, d: entry.d, sheet: entry.text, hp: val('hp_site') });
+  function post(){
+    var ctl = window.AbortController ? new AbortController() : null;
+    var timer = setTimeout(function(){ if (ctl) ctl.abort(); }, 25000);
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: body, redirect: 'follow', signal: ctl ? ctl.signal : undefined })
+      .then(function(res){ return res.json(); })
+      .then(function(j){ clearTimeout(timer); return j && j.ok ? { ok: true } : { ok: false, code: (j && j.error) || 'server' }; },
+            function(err){ clearTimeout(timer); throw err; });
+  }
+  function check(){                                    // 답을 읽지 못했을 때: 접수가 되었는지 번호로 한 번 확인한다
+    return new Promise(function(done){ setTimeout(done, 1500); })
+      .then(function(){ return fetch(url + (url.indexOf('?') < 0 ? '?' : '&') + 'check=' + encodeURIComponent(entry.no), { redirect: 'follow' }); })
+      .then(function(res){ return res.json(); })
+      .then(function(j){ return !!(j && j.ok && j.found); });
+  }
+  if (!window.fetch || !window.Promise) return { then: function(f){ f({ ok: false, code: 'network' }); } };
+  if (navigator.onLine === false) return Promise.resolve({ ok: false, code: 'network' });
+  return post().then(null, function(){
+    return check().then(function(found){ return found ? { ok: true } : { ok: false, code: 'network' }; }, function(){ return { ok: false, code: 'network' }; });
+  });
+}
+function renderFail(){
+  var box = $('sheetFail'); if (!box) return;
+  if (!failCode) { box.textContent = ''; return; }
+  box.textContent = failCode === 'closed' ? t('접수가 마감되었습니다.', 'Entries are closed.')
+    : t('전송하지 못했습니다. 잠시 뒤 다시 눌러 보세요. 계속 안 되면 아래에 적힌 대로 신청서를 이메일로 보내 주세요.', 'We could not send your entry. Try again in a moment. If it keeps failing, email your entry sheet using the details below.');
+}
+function sheetState(done, failed){
+  sheet.classList.toggle('is-done', !!done);
+  sheet.classList.toggle('is-failed', !!failed);
+  if (!failed) failCode = '';
+  renderFail();
+}
+
 if (form) {
   form.addEventListener('submit', function(ev){
     ev.preventDefault();
     tried = true;
     var bad = validate();
     if (bad.length) { if (bad[0] && bad[0].focus) bad[0].focus(); return; }
-    $('sheetText').value = buildSheet();
+    current = { no: sheetNo(), stamp: kstStamp(), d: collect() };
+    current.text = buildSheet(current.no, current.stamp);
+    $('sheetText').value = current.text;
     $('sheetMsg').textContent = '';
+    sheetState(false, false);
     form.style.display = 'none';
     sheet.classList.add('is-on');
     sheet.focus();
@@ -328,12 +379,48 @@ if (form) {
   form.addEventListener('input', function(ev){ if (ev.target === fld('synopsis')) renderCount(); saveDraft(); if (tried) validate(); });
   form.addEventListener('change', function(){ saveDraft(); if (tried) validate(); });
   $('sheetEdit').addEventListener('click', function(){
+    if (sending) return;
     sheet.classList.remove('is-on'); form.style.display = '';
+    sheetState(false, false);
+    fld('title').focus();
+  });
+  if (ONLINE) $('sheetCopy').className = 'btn btn--line';        // 제출이 으뜸 단추, 복사는 버금 단추
+  $('sheetSend').addEventListener('click', function(){
+    if (sending || !current || !ONLINE) return;
+    var btn = this, msg = $('sheetMsg');
+    if (phase() === 'closed') { failCode = 'closed'; sheetState(false, true); return; }
+    sending = true; btn.disabled = true;
+    sheetState(false, false);
+    msg.textContent = t('보내는 중입니다…', 'Sending…');
+    sendEntry(current).then(function(r){
+      sending = false; btn.disabled = false; msg.textContent = '';
+      if (r.ok) {
+        $('sheetNo').textContent = current.no;
+        sheetState(true, false);
+        clearTimeout(saveTimer);
+        try { localStorage.removeItem(DRAFT_KEY); } catch (e) {}
+        $('sheetDone').focus();
+        sheet.scrollIntoView({ block: 'start' });
+      } else {
+        failCode = r.code || 'network';
+        sheetState(false, true);
+      }
+    });
+  });
+  $('sheetNew').addEventListener('click', function(){             // 접수를 마친 뒤 새 신청서를 쓴다
+    form.reset(); current = null; tried = false;
+    var bad = form.querySelectorAll('[aria-invalid]'), errs = form.querySelectorAll('.f__err'), i;
+    for (i = 0; i < bad.length; i++) { bad[i].removeAttribute('aria-invalid'); bad[i].removeAttribute('aria-describedby'); }
+    for (i = 0; i < errs.length; i++) errs[i].textContent = '';
+    $('formErrs').textContent = ''; $('formErrs').classList.remove('is-on');
+    renderCount();
+    sheet.classList.remove('is-on'); sheetState(false, false);
+    form.style.display = '';
     fld('title').focus();
   });
   $('sheetCopy').addEventListener('click', function(){
     var ta = $('sheetText'), msg = $('sheetMsg');
-    function ok(){ msg.textContent = t('복사했습니다. 접수처로 보내 주세요.', 'Copied. Now send it to the entry desk.'); }
+    function ok(){ msg.textContent = ONLINE ? t('복사했습니다.', 'Copied.') : t('복사했습니다. 접수처로 보내 주세요.', 'Copied. Now send it to the entry desk.'); }
     function manual(){ ta.focus(); ta.select(); msg.textContent = t('자동 복사가 막혀 있습니다. 선택된 내용을 직접 복사해 주세요.', 'Automatic copy is blocked. The text is selected: copy it manually.'); }
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(ta.value).then(ok, manual);

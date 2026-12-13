@@ -59,6 +59,19 @@
 .sheet .desk{border-color:var(--rule);background:var(--paper)}
 .sheet .desk h3{font:700 .92rem/1.4 var(--sans);color:var(--ink-2)}
 .sheet .desk .addr{color:var(--ink)}
+html:not([data-submit="online"]) .only-online{display:none!important}
+html[data-submit="online"] .only-mail{display:none!important}
+.sheet__done{display:none;border-inline-start:3px solid #1389A0;background:#E9F7FA;padding:1em 1.1em;margin:1em 0;font-size:.96rem;line-height:1.65}
+.sheet__done p{margin:0}
+.sheet__done p + p{margin-top:.6em}
+.sheet__no b{display:block;font:700 1.55rem/1.3 var(--mono);letter-spacing:.04em;margin-top:.1em;overflow-wrap:anywhere}
+.sheet__fail{border-inline-start:3px solid #C4320F;background:#FFF1EB;padding:.75em 1em;margin:1em 0 0;font-size:.95rem;line-height:1.6}
+.sheet__fail:empty{display:none}
+.sheet.is-done .sheet__done{display:block}
+.sheet.is-done .sheet__warn,.sheet.is-done #sheetSend,.sheet.is-done #sheetEdit,.sheet.is-done .when-ready,.sheet.is-done #deskSheet{display:none!important}
+.sheet:not(.is-done) .when-done,.sheet:not(.is-done) #sheetNew{display:none!important}
+html[data-submit="online"] .sheet:not(.is-failed) #deskSheet{display:none}
+.sheet button[disabled]{opacity:.6;cursor:progress}
 @media (max-width:900px){.sub{grid-template-columns:1fr}.sub__side{position:static}}
 @media (max-width:560px){.fg{grid-template-columns:1fr}}
 </style>
@@ -66,10 +79,12 @@
   <div class="wrap sub">
     <div class="sub__side">
       <h2 class="h2"><span class="ko">출품하기</span><span class="en">Submit your film</span></h2>
-      <p class="lead"><span class="ko">신청서를 채우면 보낼 내용이 한 장으로 정리됩니다. 그 신청서를 접수처로 보내면 접수됩니다.</span><span class="en">Fill in the form and it turns into a one-page entry sheet. Send that sheet to the entry desk to enter.</span></p>
+      <p class="lead only-online"><span class="ko">신청서를 채우고 제출하면 바로 접수됩니다.</span><span class="en">Fill in the form and submit it. Your entry is received straight away.</span></p>
+      <p class="lead only-mail"><span class="ko">신청서를 채우면 보낼 내용이 한 장으로 정리됩니다. 그 신청서를 접수처로 보내면 접수됩니다.</span><span class="en">Fill in the form and it turns into a one-page entry sheet. Send that sheet to the entry desk to enter.</span></p>
       <ol class="how">
         <li><div><strong><span class="ko">신청서 만들기</span><span class="en">Create your entry sheet</span></strong><span class="d"><span class="ko">작품, 스크리너 링크, AI 사용 내역, 연락처를 적습니다.</span><span class="en">Film details, screener link, AI usage and contact.</span></span></div></li>
-        <li><div><strong><span class="ko">접수처로 보내기</span><span class="en">Send it to the entry desk</span></strong><span class="d"><span class="ko">마감은 2027. 1. 15.(금) 23:59 KST입니다.</span><span class="en">By Friday 15 January 2027, 23:59 KST.</span></span></div></li>
+        <li class="only-online"><div><strong><span class="ko">제출하기</span><span class="en">Submit it</span></strong><span class="d"><span class="ko">마감은 2027. 1. 15.(금) 23:59 KST입니다.</span><span class="en">By Friday 15 January 2027, 23:59 KST.</span></span></div></li>
+        <li class="only-mail"><div><strong><span class="ko">접수처로 보내기</span><span class="en">Send it to the entry desk</span></strong><span class="d"><span class="ko">마감은 2027. 1. 15.(금) 23:59 KST입니다.</span><span class="en">By Friday 15 January 2027, 23:59 KST.</span></span></div></li>
         <li><div><strong><span class="ko">결과 받기</span><span class="en">Hear back</span></strong><span class="d"><span class="ko">2027. 1. 18.(월)에 수상 후보 여부를 이메일로 알립니다.</span><span class="en">Nominees are notified by email on Monday 18 January 2027.</span></span></div></li>
       </ol>
       <div class="desk" id="deskMain">
@@ -197,6 +212,8 @@
           <p class="f__err" id="e-ok"></p>
         </fieldset>
 
+        <div class="sr" aria-hidden="true"><label>Leave this field empty <input type="text" name="hp_site" tabindex="-1" autocomplete="off"></label></div>
+
         <div class="form__go">
           <button type="submit" class="btn btn--sun"><span class="ko">신청서 만들기</span><span class="en">Create entry sheet</span></button>
           <p><span class="ko">이 단계에서는 아무것도 전송되지 않습니다. 적은 내용은 이 브라우저에만 임시로 남습니다.</span><span class="en">Nothing is sent at this step. What you type stays in this browser as a draft.</span></p>
@@ -206,18 +223,26 @@
       <div class="sheet" id="sheet" tabindex="-1" aria-live="polite">
         <div class="sheet__top">
           <svg viewBox="0 0 48 48" aria-hidden="true"><use href="#emblem"/></svg>
-          <div><p lang="en">ENTRY SHEET · JEJU AI INTERNATIONAL CINEMA AWARDS 2027</p><h3><span class="ko">신청서를 만들었습니다</span><span class="en">Your entry sheet is ready</span></h3></div>
+          <div><p lang="en">ENTRY SHEET · JEJU AI INTERNATIONAL CINEMA AWARDS 2027</p><h3 class="when-ready"><span class="ko">신청서를 만들었습니다</span><span class="en">Your entry sheet is ready</span></h3><h3 class="when-done"><span class="ko">접수되었습니다</span><span class="en">Your entry has been received</span></h3></div>
         </div>
-        <p class="sheet__warn"><span class="ko"><b>아직 접수된 것은 아닙니다.</b> 아래 신청서를 복사해 접수처로 보내야 접수됩니다.</span><span class="en"><b>Your film is not entered yet.</b> Copy the sheet below and send it to the entry desk to complete your entry.</span></p>
+        <div class="sheet__done" id="sheetDone" tabindex="-1">
+          <p class="sheet__no"><span class="ko">접수 번호</span><span class="en">Entry number</span><b id="sheetNo" dir="ltr" translate="no"></b></p>
+          <p><span class="ko">이 번호와 신청서를 보관해 두세요. 수상 후보 여부는 2027. 1. 18.(월)에 이메일로 알립니다.</span><span class="en">Keep this number and a copy of your entry sheet. Nominees are notified by email on Monday 18 January 2027.</span></p>
+        </div>
+        <p class="sheet__warn only-online"><span class="ko"><b>아직 접수된 것은 아닙니다.</b> 내용을 확인한 뒤 제출하기를 누르세요.</span><span class="en"><b>Your film is not entered yet.</b> Check the details, then press Submit entry.</span></p>
+        <p class="sheet__warn only-mail"><span class="ko"><b>아직 접수된 것은 아닙니다.</b> 아래 신청서를 복사해 접수처로 보내야 접수됩니다.</span><span class="en"><b>Your film is not entered yet.</b> Copy the sheet below and send it to the entry desk to complete your entry.</span></p>
         <label for="sheetText" class="lbl" style="font-weight:700;font-size:.92rem;display:block;margin-bottom:.4em"><span class="ko">출품 신청서</span><span class="en">Entry sheet</span></label>
         <textarea id="sheetText" dir="ltr" readonly spellcheck="false"></textarea>
         <div class="sheet__go">
+          <button type="button" class="btn btn--sun only-online" id="sheetSend"><span class="ko">제출하기</span><span class="en">Submit entry</span></button>
           <button type="button" class="btn btn--sun" id="sheetCopy"><span class="ko">신청서 복사</span><span class="en">Copy entry sheet</span></button>
           <button type="button" class="btn btn--line" id="sheetEdit"><span class="ko">고치기</span><span class="en">Edit</span></button>
+          <button type="button" class="btn btn--line" id="sheetNew"><span class="ko">다른 작품 출품하기</span><span class="en">Enter another film</span></button>
           <span class="sheet__msg" id="sheetMsg" role="status"></span>
         </div>
+        <p class="sheet__fail" id="sheetFail" role="alert"></p>
         <div class="desk" id="deskSheet">
-          <h3><span class="ko">보낼 곳</span><span class="en">Where to send it</span></h3>
+          <h3 class="only-mail"><span class="ko">보낼 곳</span><span class="en">Where to send it</span></h3><h3 class="only-online"><span class="ko">제출이 안 될 때</span><span class="en">If submitting does not work</span></h3>
           <div class="desk__body" data-desk>
             <p><span class="ko">접수는 2026. 12. 10.(목)에 시작합니다. 접수처는 그날 이 페이지에 열립니다. 신청서를 복사해 두세요.</span><span class="en">Entries open on Thursday 10 December 2026. The entry desk address will appear on this page that day. Keep a copy of your sheet.</span></p>
           </div>
