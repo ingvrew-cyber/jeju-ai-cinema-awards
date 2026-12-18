@@ -29,13 +29,20 @@ TL = [
  (' is-key', '2027. 1. 19.', '19 JAN 2027', '화요일 10:00–13:00 KST', 'Tuesday, 10:00–13:00 KST', '시상식', 'Awards ceremony', '9개 부문 시상, 대상작 상영과 심사 총평. 롯데시네마 연동 5관, 제주시.', 'Nine awards, screening of the Grand Prix film, jury remarks. Screen 5, Lotte Cinema Yeon-dong, Jeju City.', False),
 ]
 tl = []
-TBC = '<span class="tbc"><span class="ko">안</span><span class="en">TBC</span></span>'
-for i, (cls, dk, de, wk, we, ek, ee, pk, pe, tbc) in enumerate(TL):
+# 접수 시작 안내는 접수 방식에 따라 다르게 적는다: 홈페이지 접수(only-online) / 이메일 접수(only-mail)
+ONLINE_P = {0: ('신청서를 채우고 제출하면 바로 접수됩니다.', 'Fill in the form and submit it. Your entry is received straight away.')}
+for i, (cls, dk, de, wk, we, ek, ee, pk, pe, _) in enumerate(TL):
+    if i in ONLINE_P:
+        ok, oe = ONLINE_P[i]
+        body = ('        <p class="tl__p only-online"><span class="ko">' + ok + '</span><span class="en">' + oe + '</span></p>\n'
+                '        <p class="tl__p only-mail"><span class="ko">' + pk + '</span><span class="en">' + pe + '</span></p>\n')
+    else:
+        body = '        <p class="tl__p"><span class="ko">' + pk + '</span><span class="en">' + pe + '</span></p>\n'
     tl.append('      <li class="tl__i' + cls + '">\n        ' + suns[i] + '\n'
-      '        <p class="tl__d"><span class="ko">' + dk + '</span><span class="en" data-keep>' + de + '</span>' + (TBC if tbc else '') + '</p>\n'
+      '        <p class="tl__d"><span class="ko">' + dk + '</span><span class="en" data-keep>' + de + '</span></p>\n'
       '        <p class="tl__w"><span class="ko">' + wk + '</span><span class="en">' + we + '</span></p>\n'
       '        <h3 class="tl__e"><span class="ko">' + ek + '</span><span class="en">' + ee + '</span></h3>\n'
-      '        <p class="tl__p"><span class="ko">' + pk + '</span><span class="en">' + pe + '</span></p>\n'
+      + body +
       '      </li>')
 t = open(G + 'tpl20.html', encoding='utf-8').read()
 for k, v in (('@@TROPHY@@', trophy), ('@@ROWS@@', '\n'.join(rows)), ('@@TL@@', '\n'.join(tl))):

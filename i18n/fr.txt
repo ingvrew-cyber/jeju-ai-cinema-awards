@@ -43,186 +43,183 @@
 42|L’usage le plus marquant des lieux, de la culture ou des récits de Jeju
 43|Meilleur film étudiant
 44|Le meilleur film réalisé par un étudiant ou une étudiante
-47|Appel à films : des films <em>IA</em> du monde entier
-48|Tout film utilisant l’IA générative peut concourir, quelles que soient sa forme et sa durée, quels que soient votre pays et votre parcours. L’inscription est gratuite.
-50|Jeudi
-51|Ouverture des inscriptions
-52|Créez votre fiche d’inscription sur ce site et envoyez-la au bureau des inscriptions.
-53|Vendredi, 23 h 59 KST (UTC+9)
-54|Envoyez votre fiche d’inscription et le lien de visionnage avant cette heure.
-55|Lundi
-56|Annonce des nommés
-57|Par e-mail aux participants, et sur ce site.
-58|Mardi, 10 h – 13 h KST
-59|Remise de neuf prix, projection du Grand Prix, commentaire du jury. Salle 5, Lotte Cinema Yeon-dong, Jeju.
-60|Ce que vous pouvez inscrire
-61|Des films qui utilisent l’IA générative dans leur fabrication : génération d’images ou de vidéo, effets visuels et compositing, animation, voix, musique ou son.
-62|Toutes les formes et toutes les durées : fiction, documentaire, expérimental, animation, court ou long.
-63|Films achevés à partir du 1er janvier 2026
-64|Aucune limite de nationalité, d’âge ou d’expérience. En individuel ou en équipe. Jusqu’à 2 films par participant.
-65|Aucune exigence de première. Les films déjà projetés ailleurs ou diffusés en ligne sont acceptés.
-66|Si les dialogues ne sont ni en coréen ni en anglais, des sous-titres anglais ou coréens sont nécessaires.
-67|Types d’inscription
-68|Hybride prises de vues réelles × IA
-69|Prises de vues réelles avec IA générative utilisée pour les effets visuels, le compositing, l’amélioration d’image, etc.
-70|Entièrement généré par IA
-71|Films dont les images sont majoritairement créées avec l’IA générative.
-72|Comment les films sont jugés
-73|Évaluation. Le jury évalue les films à partir des liens de visionnage en ligne.
-74|Nominations. Les participants dont le film est nommé sont prévenus par e-mail.
-75|Prix. Les lauréats sont annoncés lors de la cérémonie du 19 janvier.
-76|Les deux types concourent dans une compétition unique. Les films sont jugés sur le récit et la mise en scène, l’usage créatif et abouti de l’IA, la qualité technique et l’originalité.
-77|LIBRE
-78|Forme et durée libres
-79|Aucune spécification imposée. Vous envoyez simplement un lien lisible en ligne.
-80|Forme
-81|Libre. Fiction, documentaire, expérimental, animation ou toute autre forme.
-82|Durée
-83|Libre. Aucune limite de durée.
-84|Image et fichier
-85|Format d’image, résolution, cadence et type de fichier sont libres. Les films verticaux sont acceptés.
-86|Ce qu’il faut envoyer
-87|Un lien de visionnage lisible sans téléchargement.
-88|YouTube (non répertorié), Vimeo, Google Drive, etc. Un mot de passe est possible. Gardez le lien actif jusqu’au 19 janvier 2027.
-89|Usage de l’IA
-90|Indiquez sur la fiche d’inscription les outils d’IA utilisés et à quels endroits.
-91|Sous-titres
-92|Si les dialogues ne sont ni en coréen ni en anglais, ajoutez des sous-titres anglais ou coréens.
-93|Projection à la cérémonie
-94|Un fichier master peut être demandé aux nommés pour la projection à la cérémonie. Tous les types de fichier sont acceptés.
-95|Règlement et conditions
-96|Confirmé le 7 décembre 2026
-98|Inscrivez votre film
-99|Remplissez le formulaire et envoyez-le. Votre inscription est reçue immédiatement.
-100|Remplissez le formulaire : il devient une fiche d’inscription d’une page. Envoyez cette fiche au bureau des inscriptions pour participer.
-101|Créez votre fiche d’inscription
-102|Informations sur le film, lien de visionnage, usage de l’IA et contact.
-103|Envoyez-la
-104|Avant le vendredi 15 janvier 2027, 23 h 59 KST.
-105|Envoyez-la au bureau des inscriptions
-106|Recevez la réponse
-107|Les nommés sont prévenus par e-mail le lundi 18 janvier 2027.
-108|Bureau des inscriptions
-109|Les inscriptions ouvrent le jeudi 10 décembre 2026. L’adresse du bureau des inscriptions apparaîtra ici ce jour-là.
-110|Une page FilmFreeway est également en préparation.
-111|Le film
-112|Titre original
-113|Titre anglais
-114|Type d’inscription
-115|Genre
-116|Durée
-117|Aucune limite de durée
-118|min
-119|s
-120|Date d’achèvement
-121|Janvier 2026 ou après
-122|Pays de production
-123|Langue des dialogues
-124|Laissez vide s’il n’y a pas de dialogues
-125|Ce film a été tourné à Jeju ou s’inspire de la culture ou des récits originaux de Jeju. <span style="color:var(--ink-2)">(Pris en compte pour le Prix Jeju)</span>
-126|Le réalisateur ou la réalisatrice est actuellement étudiant(e). <span style="color:var(--ink-2)">(Pris en compte pour le Meilleur film étudiant)</span>
-127|Synopsis
-128|Copie de visionnage
-129|Lien de visionnage
-130|Un lien lisible sans téléchargement. Gardez-le actif jusqu’au 19 janvier 2027.
-131|Mot de passe
-132|Seulement si le lien est protégé
-133|Où l’IA a été utilisée
-134|Génération d’images / de vidéo
-135|Effets visuels / compositing
-136|Animation
-137|Voix / dialogues
-138|Musique / son
-139|Scénario / prévisualisation
-140|Autre
-141|Outils utilisés et usages
-142|Noms et versions des outils, et scènes dans lesquelles ils ont été utilisés.
-143|Participant
-144|Réalisateur ou réalisatrice
-145|Tel qu’il doit figurer au générique
-146|Personne à contacter
-147|Répétez le nom s’il s’agit du réalisateur ou de la réalisatrice
-148|E-mail
-149|Téléphone
-150|Facultatif. Avec l’indicatif du pays
-151|Pays et ville de résidence
-152|Affiliation
-153|Facultatif. École, société ou équipe
-154|Confirmation et accord
-155|J’ai lu le <a href="#rules">règlement et les conditions</a> et je les accepte.
-156|Je détiens les droits sur les images, la musique, les voix et les contenus générés par IA de ce film, et j’ai le consentement de toute personne réelle dont le visage ou la voix apparaît.
-157|Je consens à la collecte et à l’utilisation de mes données personnelles (art. 12).
-158|Créer la fiche d’inscription
-159|Rien n’est envoyé à cette étape. Ce que vous saisissez reste dans ce navigateur comme brouillon.
-160|Votre fiche d’inscription est prête
-161|Votre inscription a bien été reçue
-162|Numéro d’inscription
-163|Conservez ce numéro et une copie de votre fiche d’inscription. Les nommés sont prévenus par e-mail le lundi 18 janvier 2027.
-164|<b>Votre film n’est pas encore inscrit.</b> Vérifiez les informations, puis cliquez sur « Envoyer l’inscription ».
-165|<b>Votre film n’est pas encore inscrit.</b> Copiez la fiche ci-dessous et envoyez-la au bureau des inscriptions pour finaliser votre inscription.
-166|Fiche d’inscription
-167|Envoyer l’inscription
-168|Copier la fiche
-169|Modifier
-170|Inscrire un autre film
-171|Où l’envoyer
-172|Si l’envoi ne fonctionne pas
-173|Les inscriptions ouvrent le jeudi 10 décembre 2026. L’adresse du bureau des inscriptions apparaîtra sur cette page ce jour-là. Conservez une copie de votre fiche.
-174|Questions fréquentes
-175|Quelle part d’IA faut-il pour qu’un film soit admissible ?
-176|Il n’y a pas de part minimale. Si l’IA générative a réellement participé à la fabrication du film et que vous précisez où et comment, vous pouvez concourir. Cela concerne aussi bien les films en prises de vues réelles avec effets visuels IA que les films générés du début à la fin.
-177|Y a-t-il des limites de durée ou de forme ?
-178|Non. Fiction, documentaire, expérimental ou animation, quelle que soit la durée. Le format d’image, la résolution et le type de fichier sont libres aussi, et les films verticaux sont acceptés.
-179|Y a-t-il des frais d’inscription ?
-180|Non.
-181|Puis-je inscrire un film déjà projeté ailleurs ou déjà en ligne ?
-182|Oui. Aucune première n’est exigée, à condition que le film ait été achevé à partir du 1er janvier 2026.
-183|Les nommés doivent-ils venir à Jeju ?
-184|La présence est facultative. La cérémonie a lieu à 10 h le 19 janvier 2027 dans la salle 5 du Lotte Cinema Yeon-dong, à Jeju. Les informations pratiques sont envoyées avec l’avis de nomination.
-185|Les équipes du Programme de création de films IA 2027 doivent-elles s’inscrire séparément ?
-186|Non. Les films achevés par les 12 équipes du programme entrent automatiquement en compétition et sont jugés avec les films de l’appel ouvert.
-187|À qui appartient le film ?
-188|À vous. Le Comité peut projeter les films nommés lors de la cérémonie et utiliser des photos, des bandes-annonces et de courts extraits pour une promotion non commerciale. Voir l’art. 10 du règlement.
-189|Mar. 19 janvier 2027, 10 h – 13 h KST<br>Salle 5, Lotte Cinema Yeon-dong<br>Ville de Jeju, Corée
-190|Organisé par
-191|Comité d’organisation des Jeju AI International Cinema Awards
-192|Contact
-193|Comité d’organisation
-195|Les dates et les détails peuvent être ajustés selon les conditions d’organisation.
-196|Appel à films
-197|Le règlement est publié en coréen et en anglais ; il est affiché ici en anglais. En cas de divergence, le texte coréen prévaut.
-198|Choisissez
-199|Fiction
-200|Documentaire
-201|Expérimental
-202|Année
-203|Mois
-204|Sous-titres anglais ou coréens inclus
-205|Les dialogues sont en coréen ou en anglais
-206|Il n’y a pas de dialogues
-207|Jours avant l’ouverture des inscriptions
-208|Jours avant la date limite
-209|Les inscriptions sont closes.
-210|Le bureau des inscriptions est en cours de mise en place et apparaîtra ici sous peu.
-211|Envoyez votre fiche d’inscription par e-mail à cette adresse.
-212|Objet : [ENTRY] Titre anglais / Réalisateur
-213|Écrire l’e-mail
-214|Ouvrir le formulaire d’inscription en ligne
-215|S’inscrire sur FilmFreeway
-216|Ce champ est obligatoire.
-217|Choisissez une option.
-218|Indiquez la durée en minutes et en secondes.
-219|Choisissez l’année et le mois d’achèvement.
-220|Ce mois n’est pas encore arrivé. Choisissez le mois où le film a été achevé.
-221|Saisissez un lien commençant par https://.
-222|Vérifiez l’adresse e-mail, par exemple name@example.com.
-223|Sélectionnez au moins un domaine où l’IA a été utilisée.
-224|Cochez les trois cases pour continuer.
-225|Champs à corriger : {n}. Vérifiez les éléments signalés.
-226|Copié. Envoyez-la maintenant au bureau des inscriptions.
-227|La copie automatique est bloquée. Le texte est sélectionné : copiez-le manuellement.
-228|Les inscriptions se font sur cette page.
-229|Si l’envoi ne fonctionne pas, envoyez votre fiche d’inscription par e-mail à cette adresse.
-230|Envoi en cours…
-231|Nous n’avons pas pu envoyer votre inscription. Réessayez dans un instant. Si le problème persiste, envoyez votre fiche d’inscription par e-mail en suivant les indications ci-dessous.
-232|Copié.
+45|Appel à films : des films <em>IA</em> du monde entier
+46|Tout film utilisant l’IA générative peut concourir, quelles que soient sa forme et sa durée, quels que soient votre pays et votre parcours. L’inscription est gratuite.
+47|Jeudi
+48|Ouverture des inscriptions
+49|Remplissez le formulaire et envoyez-le. Votre inscription est reçue immédiatement.
+50|Créez votre fiche d’inscription sur ce site et envoyez-la au bureau des inscriptions.
+51|Vendredi, 23 h 59 KST (UTC+9)
+52|Envoyez votre fiche d’inscription et le lien de visionnage avant cette heure.
+53|Lundi
+54|Annonce des nommés
+55|Par e-mail aux participants, et sur ce site.
+56|Mardi, 10 h – 13 h KST
+57|Remise de neuf prix, projection du Grand Prix, commentaire du jury. Salle 5, Lotte Cinema Yeon-dong, Jeju.
+58|Ce que vous pouvez inscrire
+59|Des films qui utilisent l’IA générative dans leur fabrication : génération d’images ou de vidéo, effets visuels et compositing, animation, voix, musique ou son.
+60|Toutes les formes et toutes les durées : fiction, documentaire, expérimental, animation, court ou long.
+61|Films achevés à partir du 1er janvier 2026
+62|Aucune limite de nationalité, d’âge ou d’expérience. En individuel ou en équipe. Jusqu’à 2 films par participant.
+63|Aucune exigence de première. Les films déjà projetés ailleurs ou diffusés en ligne sont acceptés.
+64|Si les dialogues ne sont ni en coréen ni en anglais, des sous-titres anglais ou coréens sont nécessaires.
+65|Types d’inscription
+66|Hybride prises de vues réelles × IA
+67|Prises de vues réelles avec IA générative utilisée pour les effets visuels, le compositing, l’amélioration d’image, etc.
+68|Entièrement généré par IA
+69|Films dont les images sont majoritairement créées avec l’IA générative.
+70|Comment les films sont jugés
+71|Évaluation. Le jury évalue les films à partir des liens de visionnage en ligne.
+72|Nominations. Les participants dont le film est nommé sont prévenus par e-mail.
+73|Prix. Les lauréats sont annoncés lors de la cérémonie du 19 janvier.
+74|Les deux types concourent dans une compétition unique. Les films sont jugés sur le récit et la mise en scène, l’usage créatif et abouti de l’IA, la qualité technique et l’originalité.
+75|LIBRE
+76|Forme et durée libres
+77|Aucune spécification imposée. Vous envoyez simplement un lien lisible en ligne.
+78|Forme
+79|Libre. Fiction, documentaire, expérimental, animation ou toute autre forme.
+80|Durée
+81|Libre. Aucune limite de durée.
+82|Image et fichier
+83|Format d’image, résolution, cadence et type de fichier sont libres. Les films verticaux sont acceptés.
+84|Ce qu’il faut envoyer
+85|Un lien de visionnage lisible sans téléchargement.
+86|YouTube (non répertorié), Vimeo, Google Drive, etc. Un mot de passe est possible. Gardez le lien actif jusqu’au 19 janvier 2027.
+87|Usage de l’IA
+88|Indiquez sur la fiche d’inscription les outils d’IA utilisés et à quels endroits.
+89|Sous-titres
+90|Si les dialogues ne sont ni en coréen ni en anglais, ajoutez des sous-titres anglais ou coréens.
+91|Projection à la cérémonie
+92|Un fichier master peut être demandé aux nommés pour la projection à la cérémonie. Tous les types de fichier sont acceptés.
+93|Règlement et conditions
+94|Confirmé le 7 décembre 2026
+95|Inscrivez votre film
+96|Remplissez le formulaire : il devient une fiche d’inscription d’une page. Envoyez cette fiche au bureau des inscriptions pour participer.
+97|Créez votre fiche d’inscription
+98|Informations sur le film, lien de visionnage, usage de l’IA et contact.
+99|Envoyez-la
+100|Avant le vendredi 15 janvier 2027, 23 h 59 KST.
+101|Envoyez-la au bureau des inscriptions
+102|Recevez la réponse
+103|Les nommés sont prévenus par e-mail le lundi 18 janvier 2027.
+104|Bureau des inscriptions
+105|Les inscriptions se font sur cette page.
+106|Si l’envoi ne fonctionne pas, envoyez votre fiche d’inscription par e-mail à cette adresse.
+107|Le film
+108|Titre original
+109|Titre anglais
+110|Type d’inscription
+111|Genre
+112|Durée
+113|Aucune limite de durée
+114|min
+115|s
+116|Date d’achèvement
+117|Janvier 2026 ou après
+118|Pays de production
+119|Langue des dialogues
+120|Laissez vide s’il n’y a pas de dialogues
+121|Ce film a été tourné à Jeju ou s’inspire de la culture ou des récits originaux de Jeju. <span style="color:var(--ink-2)">(Pris en compte pour le Prix Jeju)</span>
+122|Le réalisateur ou la réalisatrice est actuellement étudiant(e). <span style="color:var(--ink-2)">(Pris en compte pour le Meilleur film étudiant)</span>
+123|Synopsis
+124|Copie de visionnage
+125|Lien de visionnage
+126|Un lien lisible sans téléchargement. Gardez-le actif jusqu’au 19 janvier 2027.
+127|Mot de passe
+128|Seulement si le lien est protégé
+129|Où l’IA a été utilisée
+130|Génération d’images / de vidéo
+131|Effets visuels / compositing
+132|Animation
+133|Voix / dialogues
+134|Musique / son
+135|Scénario / prévisualisation
+136|Autre
+137|Outils utilisés et usages
+138|Noms et versions des outils, et scènes dans lesquelles ils ont été utilisés.
+139|Participant
+140|Réalisateur ou réalisatrice
+141|Tel qu’il doit figurer au générique
+142|Personne à contacter
+143|Répétez le nom s’il s’agit du réalisateur ou de la réalisatrice
+144|E-mail
+145|Téléphone
+146|Facultatif. Avec l’indicatif du pays
+147|Pays et ville de résidence
+148|Affiliation
+149|Facultatif. École, société ou équipe
+150|Confirmation et accord
+151|J’ai lu le <a href="#rules">règlement et les conditions</a> et je les accepte.
+152|Je détiens les droits sur les images, la musique, les voix et les contenus générés par IA de ce film, et j’ai le consentement de toute personne réelle dont le visage ou la voix apparaît.
+153|Je consens à la collecte et à l’utilisation de mes données personnelles (art. 12).
+154|Créer la fiche d’inscription
+155|Rien n’est envoyé à cette étape. Ce que vous saisissez reste dans ce navigateur comme brouillon.
+156|Votre fiche d’inscription est prête
+157|Votre inscription a bien été reçue
+158|Numéro d’inscription
+159|Conservez ce numéro et une copie de votre fiche d’inscription. Les nommés sont prévenus par e-mail le lundi 18 janvier 2027.
+160|<b>Votre film n’est pas encore inscrit.</b> Vérifiez les informations, puis cliquez sur « Envoyer l’inscription ».
+161|<b>Votre film n’est pas encore inscrit.</b> Copiez la fiche ci-dessous et envoyez-la au bureau des inscriptions pour finaliser votre inscription.
+162|Fiche d’inscription
+163|Envoyer l’inscription
+164|Copier la fiche
+165|Modifier
+166|Inscrire un autre film
+167|Où l’envoyer
+168|Si l’envoi ne fonctionne pas
+169|Envoyez votre fiche d’inscription par e-mail à cette adresse.
+170|Objet : [ENTRY] Titre anglais / Réalisateur
+171|Questions fréquentes
+172|Quelle part d’IA faut-il pour qu’un film soit admissible ?
+173|Il n’y a pas de part minimale. Si l’IA générative a réellement participé à la fabrication du film et que vous précisez où et comment, vous pouvez concourir. Cela concerne aussi bien les films en prises de vues réelles avec effets visuels IA que les films générés du début à la fin.
+174|Y a-t-il des limites de durée ou de forme ?
+175|Non. Fiction, documentaire, expérimental ou animation, quelle que soit la durée. Le format d’image, la résolution et le type de fichier sont libres aussi, et les films verticaux sont acceptés.
+176|Y a-t-il des frais d’inscription ?
+177|Non.
+178|Puis-je inscrire un film déjà projeté ailleurs ou déjà en ligne ?
+179|Oui. Aucune première n’est exigée, à condition que le film ait été achevé à partir du 1er janvier 2026.
+180|Les nommés doivent-ils venir à Jeju ?
+181|La présence est facultative. La cérémonie a lieu à 10 h le 19 janvier 2027 dans la salle 5 du Lotte Cinema Yeon-dong, à Jeju. Les informations pratiques sont envoyées avec l’avis de nomination.
+182|Les équipes du Programme de création de films IA 2027 doivent-elles s’inscrire séparément ?
+183|Non. Les films achevés par les 12 équipes du programme entrent automatiquement en compétition et sont jugés avec les films de l’appel ouvert.
+184|À qui appartient le film ?
+185|À vous. Le Comité peut projeter les films nommés lors de la cérémonie et utiliser des photos, des bandes-annonces et de courts extraits pour une promotion non commerciale. Voir l’art. 10 du règlement.
+186|Mar. 19 janvier 2027, 10 h – 13 h KST<br>Salle 5, Lotte Cinema Yeon-dong<br>Ville de Jeju, Corée
+187|Organisé par
+188|Comité d’organisation des Jeju AI International Cinema Awards
+189|Contact
+190|Comité d’organisation
+192|Les dates et les détails peuvent être ajustés selon les conditions d’organisation.
+193|Appel à films
+194|Le règlement est publié en coréen et en anglais ; il est affiché ici en anglais. En cas de divergence, le texte coréen prévaut.
+195|Choisissez
+196|Fiction
+197|Documentaire
+198|Expérimental
+199|Année
+200|Mois
+201|Sous-titres anglais ou coréens inclus
+202|Les dialogues sont en coréen ou en anglais
+203|Il n’y a pas de dialogues
+204|Jours avant l’ouverture des inscriptions
+205|Jours avant la date limite
+206|Les inscriptions sont closes.
+207|Le bureau des inscriptions est en cours de mise en place et apparaîtra ici sous peu.
+208|Écrire l’e-mail
+209|Ouvrir le formulaire d’inscription en ligne
+210|S’inscrire sur FilmFreeway
+211|Ce champ est obligatoire.
+212|Choisissez une option.
+213|Indiquez la durée en minutes et en secondes.
+214|Choisissez l’année et le mois d’achèvement.
+215|Ce mois n’est pas encore arrivé. Choisissez le mois où le film a été achevé.
+216|Saisissez un lien commençant par https://.
+217|Vérifiez l’adresse e-mail, par exemple name@example.com.
+218|Sélectionnez au moins un domaine où l’IA a été utilisée.
+219|Cochez les trois cases pour continuer.
+220|Champs à corriger : {n}. Vérifiez les éléments signalés.
+221|Copié. Envoyez-la maintenant au bureau des inscriptions.
+222|La copie automatique est bloquée. Le texte est sélectionné : copiez-le manuellement.
+223|Envoi en cours…
+224|Nous n’avons pas pu envoyer votre inscription. Réessayez dans un instant. Si le problème persiste, envoyez votre fiche d’inscription par e-mail en suivant les indications ci-dessous.
+225|Copié.

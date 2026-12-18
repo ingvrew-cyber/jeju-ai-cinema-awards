@@ -43,186 +43,183 @@
 42|Penggambaran tempat, budaya, atau cerita Jeju yang paling berkesan
 43|Film Pelajar dan Mahasiswa Terbaik
 44|Film terbaik yang disutradarai pelajar atau mahasiswa
-47|Panggilan karya: film <em>AI</em> dari mana saja
-48|Film apa pun yang memakai AI generatif dapat ikut, apa pun bentuk dan durasinya, dari negara mana pun dan dengan pengalaman apa pun. Tidak ada biaya pendaftaran.
-50|Kamis
-51|Pendaftaran dibuka
-52|Buat lembar pendaftaran di situs ini dan kirimkan ke meja pendaftaran.
-53|Jumat, 23.59 KST (UTC+9)
-54|Kirim lembar pendaftaran dan tautan screener Anda sebelum waktu ini.
-55|Senin
-56|Pengumuman nomine
-57|Lewat email kepada peserta, dan di situs ini.
-58|Selasa, 10.00–13.00 KST
-59|Sembilan penghargaan, pemutaran film peraih Grand Prix, ulasan juri. Studio 5, Lotte Cinema Yeon-dong, Kota Jeju.
-60|Karya yang dapat didaftarkan
-61|Film yang memakai AI generatif dalam pembuatannya: pembuatan gambar atau video, VFX dan compositing, animasi, suara, musik, atau tata suara.
-62|Bentuk dan durasi apa pun: fiksi, dokumenter, eksperimental, animasi, pendek maupun panjang.
-63|Selesai dibuat pada atau setelah 1 Januari 2026
-64|Tanpa batasan kewarganegaraan, usia, atau pengalaman. Perorangan maupun tim. Maksimal 2 film per peserta.
-65|Tidak ada syarat premiere. Film yang sudah diputar di tempat lain atau dirilis daring tetap diterima.
-66|Dialog dalam bahasa selain Korea atau Inggris memerlukan takarir bahasa Inggris atau Korea.
-67|Jenis pendaftaran
-68|Hibrida live-action × AI
-69|Rekaman live-action dengan AI generatif yang dipakai untuk VFX, compositing, penyempurnaan gambar, dan sejenisnya.
-70|Sepenuhnya dihasilkan AI
-71|Film yang sebagian besar gambarnya dibuat dengan AI generatif.
-72|Cara penilaian film
-73|Penjurian. Juri menilai karya melalui screener daring.
-74|Nomine. Peserta yang filmnya masuk nominasi diberi tahu lewat email.
-75|Penghargaan. Pemenang diumumkan pada upacara 19 Januari.
-76|Kedua jenis pendaftaran berlomba dalam satu kompetisi. Film dinilai dari penceritaan dan penyutradaraan, pemanfaatan AI yang kreatif dan matang, kualitas teknis, serta orisinalitas.
-77|BEBAS
-78|Bentuk dan durasi bebas
-79|Tidak ada spesifikasi wajib. Anda cukup mengirim satu tautan yang dapat diputar daring.
-80|Bentuk
-81|Bebas. Fiksi, dokumenter, eksperimental, animasi, atau lainnya.
-82|Durasi
-83|Bebas. Tidak ada batas durasi.
-84|Gambar dan berkas
-85|Rasio aspek, resolusi, frame rate, dan jenis berkas semuanya bebas. Film vertikal diterima.
-86|Yang dikirim
-87|Satu tautan screener yang dapat diputar tanpa diunduh.
-88|YouTube (tidak publik), Vimeo, Google Drive, dan sejenisnya. Boleh memakai kata sandi. Pastikan tautan tetap aktif hingga 19 Januari 2027.
-89|Penggunaan AI
-90|Cantumkan alat AI yang Anda pakai, dan di bagian mana, pada lembar pendaftaran.
-91|Takarir
-92|Jika dialog bukan dalam bahasa Korea atau Inggris, tambahkan takarir bahasa Inggris atau Korea.
-93|Pemutaran di upacara
-94|Nomine dapat diminta mengirim berkas master untuk pemutaran di upacara. Semua jenis berkas diterima.
-95|Peraturan dan ketentuan
-96|Ditetapkan 7 Desember 2026
-98|Daftarkan film Anda
-99|Isi formulir lalu kirim. Pendaftaran Anda langsung kami terima.
-100|Isi formulir, lalu isinya menjadi lembar pendaftaran satu halaman. Kirim lembar itu ke meja pendaftaran untuk ikut serta.
-101|Buat lembar pendaftaran
-102|Data film, tautan screener, penggunaan AI, dan kontak.
-103|Kirim
-104|Paling lambat Jumat, 15 Januari 2027, 23.59 KST.
-105|Kirim ke meja pendaftaran
-106|Terima kabar
-107|Nomine diberi tahu lewat email pada Senin, 18 Januari 2027.
-108|Meja pendaftaran
-109|Pendaftaran dibuka pada Kamis, 10 Desember 2026. Alamat meja pendaftaran akan muncul di sini pada hari itu.
-110|Halaman FilmFreeway juga sedang disiapkan.
-111|Film
-112|Judul asli
-113|Judul bahasa Inggris
-114|Jenis pendaftaran
-115|Genre
-116|Durasi
-117|Durasi tidak dibatasi
-118|mnt
-119|dtk
-120|Selesai dibuat
-121|Januari 2026 atau setelahnya
-122|Negara produksi
-123|Bahasa dialog
-124|Kosongkan jika tidak ada dialog
-125|Film ini dibuat di Jeju atau mengangkat budaya maupun cerita asli Jeju. <span style="color:var(--ink-2)">(Dipertimbangkan untuk Penghargaan Jeju)</span>
-126|Sutradara saat ini masih pelajar atau mahasiswa. <span style="color:var(--ink-2)">(Dipertimbangkan untuk Film Pelajar dan Mahasiswa Terbaik)</span>
-127|Sinopsis
-128|Screener pratinjau
-129|Tautan screener
-130|Tautan yang dapat diputar tanpa diunduh. Pastikan tetap aktif hingga 19 Januari 2027.
-131|Kata sandi
-132|Hanya jika tautan dilindungi
-133|Bagian yang memakai AI
-134|Pembuatan gambar / video
-135|VFX / compositing
-136|Animasi
-137|Suara / dialog
-138|Musik / tata suara
-139|Naskah / previs
-140|Lainnya
-141|Alat yang dipakai dan penerapannya
-142|Nama dan versi alat, serta adegan tempat alat itu dipakai.
-143|Peserta
-144|Sutradara
-145|Sesuai yang akan tampil di kredit
-146|Narahubung
-147|Ulangi nama jika narahubungnya sutradara
-148|Email
-149|Telepon
-150|Opsional. Sertakan kode negara
-151|Negara dan kota tempat tinggal
-152|Afiliasi
-153|Opsional. Sekolah, perusahaan, atau tim
-154|Konfirmasi dan persetujuan
-155|Saya telah membaca <a href="#rules">peraturan dan ketentuan</a> dan menyetujuinya.
-156|Saya memegang hak atas rekaman, musik, suara, dan materi hasil AI dalam film ini, serta memiliki persetujuan dari setiap orang nyata yang wajah atau suaranya digunakan.
-157|Saya menyetujui pengumpulan dan penggunaan data pribadi saya (Pasal 12).
-158|Buat lembar pendaftaran
-159|Tidak ada yang dikirim pada langkah ini. Yang Anda ketik tersimpan sebagai draf di peramban ini.
-160|Lembar pendaftaran Anda sudah siap
-161|Pendaftaran Anda sudah kami terima
-162|Nomor pendaftaran
-163|Simpan nomor ini dan salinan lembar pendaftaran Anda. Nomine diberi tahu lewat email pada Senin, 18 Januari 2027.
-164|<b>Film Anda belum terdaftar.</b> Periksa isinya, lalu tekan “Kirim pendaftaran”.
-165|<b>Film Anda belum terdaftar.</b> Salin lembar di bawah ini dan kirim ke meja pendaftaran untuk menyelesaikan pendaftaran.
-166|Lembar pendaftaran
-167|Kirim pendaftaran
-168|Salin lembar pendaftaran
-169|Ubah
-170|Daftarkan film lain
-171|Tujuan pengiriman
-172|Jika pengiriman tidak berhasil
-173|Pendaftaran dibuka pada Kamis, 10 Desember 2026. Alamat meja pendaftaran akan muncul di halaman ini pada hari itu. Simpan salinan lembar Anda.
-174|Pertanyaan
-175|Seberapa banyak AI yang harus dipakai agar film memenuhi syarat?
-176|Tidak ada porsi minimum. Jika AI generatif benar-benar menjadi bagian dari pembuatan film dan Anda menjelaskan di mana serta bagaimana pemakaiannya, Anda dapat mendaftar. Ini mencakup film live-action dengan efek visual AI maupun film yang dihasilkan AI dari awal sampai akhir.
-177|Apakah ada batasan durasi atau bentuk?
-178|Tidak. Fiksi, dokumenter, eksperimental, atau animasi, dengan durasi berapa pun. Rasio aspek, resolusi, dan jenis berkas juga bebas, dan film vertikal diterima.
-179|Apakah ada biaya pendaftaran?
-180|Tidak.
-181|Bolehkah saya mendaftarkan film yang sudah diputar di tempat lain atau sudah tayang daring?
-182|Boleh. Tidak ada syarat premiere, selama film selesai dibuat pada atau setelah 1 Januari 2026.
-183|Apakah nomine harus datang ke Jeju?
-184|Kehadiran bersifat opsional. Upacara diadakan pukul 10.00 pada 19 Januari 2027 di Studio 5, Lotte Cinema Yeon-dong, Kota Jeju. Informasi kehadiran dikirim bersama pemberitahuan nominasi.
-185|Apakah tim Program Penciptaan Film AI 2027 perlu mendaftar terpisah?
-186|Tidak. Film yang diselesaikan 12 tim program otomatis masuk kompetisi dan dinilai bersama karya dari panggilan terbuka.
-187|Siapa pemilik film?
-188|Anda. Panitia dapat memutar film nomine di upacara, serta memakai foto adegan, trailer, dan cuplikan pendek untuk promosi nonkomersial. Lihat Pasal 10 peraturan.
-189|Sel, 19 Januari 2027, 10.00–13.00 KST<br>Studio 5, Lotte Cinema Yeon-dong<br>Kota Jeju, Korea
-190|Penyelenggara
-191|Panitia Penyelenggara Jeju AI International Cinema Awards
-192|Kontak
-193|Panitia Penyelenggara
-195|Tanggal dan rincian dapat disesuaikan menurut kondisi penyelenggaraan.
-196|Panggilan karya
-197|Peraturan diterbitkan dalam bahasa Korea dan Inggris, dan di sini ditampilkan dalam bahasa Inggris. Jika keduanya berbeda, teks bahasa Korea yang berlaku.
-198|Pilih satu
-199|Fiksi
-200|Dokumenter
-201|Eksperimental
-202|Tahun
-203|Bulan
-204|Takarir bahasa Inggris atau Korea disertakan
-205|Dialog dalam bahasa Korea atau Inggris
-206|Tidak ada dialog
-207|Hari menuju pembukaan pendaftaran
-208|Hari menuju batas akhir
-209|Pendaftaran sudah ditutup.
-210|Meja pendaftaran sedang disiapkan dan akan segera muncul di sini.
-211|Kirim lembar pendaftaran Anda lewat email ke alamat ini.
-212|Subjek: [ENTRY] Judul bahasa Inggris / Sutradara
-213|Tulis email
-214|Buka formulir pendaftaran daring
-215|Daftar di FilmFreeway
-216|Kolom ini wajib diisi.
-217|Pilih satu opsi.
-218|Isi durasi dalam menit dan detik.
-219|Pilih tahun dan bulan selesainya film.
-220|Bulan itu belum tiba. Pilih bulan saat film selesai dibuat.
-221|Masukkan tautan yang diawali https://.
-222|Periksa alamat email, misalnya name@example.com.
-223|Pilih setidaknya satu bagian yang memakai AI.
-224|Centang ketiga kotak untuk melanjutkan.
-225|Kolom yang perlu diperbaiki: {n}. Periksa bagian yang ditandai.
-226|Tersalin. Sekarang kirim ke meja pendaftaran.
-227|Penyalinan otomatis diblokir. Teks sudah dipilih: salin secara manual.
-228|Pendaftaran diterima di halaman ini.
-229|Jika pengiriman tidak berhasil, kirim lembar pendaftaran Anda lewat email ke alamat ini.
-230|Mengirim…
-231|Pendaftaran Anda tidak terkirim. Coba lagi sebentar lagi. Jika masih gagal, kirim lembar pendaftaran Anda lewat email sesuai keterangan di bawah.
-232|Tersalin.
+45|Panggilan karya: film <em>AI</em> dari mana saja
+46|Film apa pun yang memakai AI generatif dapat ikut, apa pun bentuk dan durasinya, dari negara mana pun dan dengan pengalaman apa pun. Tidak ada biaya pendaftaran.
+47|Kamis
+48|Pendaftaran dibuka
+49|Isi formulir lalu kirim. Pendaftaran Anda langsung kami terima.
+50|Buat lembar pendaftaran di situs ini dan kirimkan ke meja pendaftaran.
+51|Jumat, 23.59 KST (UTC+9)
+52|Kirim lembar pendaftaran dan tautan screener Anda sebelum waktu ini.
+53|Senin
+54|Pengumuman nomine
+55|Lewat email kepada peserta, dan di situs ini.
+56|Selasa, 10.00–13.00 KST
+57|Sembilan penghargaan, pemutaran film peraih Grand Prix, ulasan juri. Studio 5, Lotte Cinema Yeon-dong, Kota Jeju.
+58|Karya yang dapat didaftarkan
+59|Film yang memakai AI generatif dalam pembuatannya: pembuatan gambar atau video, VFX dan compositing, animasi, suara, musik, atau tata suara.
+60|Bentuk dan durasi apa pun: fiksi, dokumenter, eksperimental, animasi, pendek maupun panjang.
+61|Selesai dibuat pada atau setelah 1 Januari 2026
+62|Tanpa batasan kewarganegaraan, usia, atau pengalaman. Perorangan maupun tim. Maksimal 2 film per peserta.
+63|Tidak ada syarat premiere. Film yang sudah diputar di tempat lain atau dirilis daring tetap diterima.
+64|Dialog dalam bahasa selain Korea atau Inggris memerlukan takarir bahasa Inggris atau Korea.
+65|Jenis pendaftaran
+66|Hibrida live-action × AI
+67|Rekaman live-action dengan AI generatif yang dipakai untuk VFX, compositing, penyempurnaan gambar, dan sejenisnya.
+68|Sepenuhnya dihasilkan AI
+69|Film yang sebagian besar gambarnya dibuat dengan AI generatif.
+70|Cara penilaian film
+71|Penjurian. Juri menilai karya melalui screener daring.
+72|Nomine. Peserta yang filmnya masuk nominasi diberi tahu lewat email.
+73|Penghargaan. Pemenang diumumkan pada upacara 19 Januari.
+74|Kedua jenis pendaftaran berlomba dalam satu kompetisi. Film dinilai dari penceritaan dan penyutradaraan, pemanfaatan AI yang kreatif dan matang, kualitas teknis, serta orisinalitas.
+75|BEBAS
+76|Bentuk dan durasi bebas
+77|Tidak ada spesifikasi wajib. Anda cukup mengirim satu tautan yang dapat diputar daring.
+78|Bentuk
+79|Bebas. Fiksi, dokumenter, eksperimental, animasi, atau lainnya.
+80|Durasi
+81|Bebas. Tidak ada batas durasi.
+82|Gambar dan berkas
+83|Rasio aspek, resolusi, frame rate, dan jenis berkas semuanya bebas. Film vertikal diterima.
+84|Yang dikirim
+85|Satu tautan screener yang dapat diputar tanpa diunduh.
+86|YouTube (tidak publik), Vimeo, Google Drive, dan sejenisnya. Boleh memakai kata sandi. Pastikan tautan tetap aktif hingga 19 Januari 2027.
+87|Penggunaan AI
+88|Cantumkan alat AI yang Anda pakai, dan di bagian mana, pada lembar pendaftaran.
+89|Takarir
+90|Jika dialog bukan dalam bahasa Korea atau Inggris, tambahkan takarir bahasa Inggris atau Korea.
+91|Pemutaran di upacara
+92|Nomine dapat diminta mengirim berkas master untuk pemutaran di upacara. Semua jenis berkas diterima.
+93|Peraturan dan ketentuan
+94|Ditetapkan 7 Desember 2026
+95|Daftarkan film Anda
+96|Isi formulir, lalu isinya menjadi lembar pendaftaran satu halaman. Kirim lembar itu ke meja pendaftaran untuk ikut serta.
+97|Buat lembar pendaftaran
+98|Data film, tautan screener, penggunaan AI, dan kontak.
+99|Kirim
+100|Paling lambat Jumat, 15 Januari 2027, 23.59 KST.
+101|Kirim ke meja pendaftaran
+102|Terima kabar
+103|Nomine diberi tahu lewat email pada Senin, 18 Januari 2027.
+104|Meja pendaftaran
+105|Pendaftaran diterima di halaman ini.
+106|Jika pengiriman tidak berhasil, kirim lembar pendaftaran Anda lewat email ke alamat ini.
+107|Film
+108|Judul asli
+109|Judul bahasa Inggris
+110|Jenis pendaftaran
+111|Genre
+112|Durasi
+113|Durasi tidak dibatasi
+114|mnt
+115|dtk
+116|Selesai dibuat
+117|Januari 2026 atau setelahnya
+118|Negara produksi
+119|Bahasa dialog
+120|Kosongkan jika tidak ada dialog
+121|Film ini dibuat di Jeju atau mengangkat budaya maupun cerita asli Jeju. <span style="color:var(--ink-2)">(Dipertimbangkan untuk Penghargaan Jeju)</span>
+122|Sutradara saat ini masih pelajar atau mahasiswa. <span style="color:var(--ink-2)">(Dipertimbangkan untuk Film Pelajar dan Mahasiswa Terbaik)</span>
+123|Sinopsis
+124|Screener pratinjau
+125|Tautan screener
+126|Tautan yang dapat diputar tanpa diunduh. Pastikan tetap aktif hingga 19 Januari 2027.
+127|Kata sandi
+128|Hanya jika tautan dilindungi
+129|Bagian yang memakai AI
+130|Pembuatan gambar / video
+131|VFX / compositing
+132|Animasi
+133|Suara / dialog
+134|Musik / tata suara
+135|Naskah / previs
+136|Lainnya
+137|Alat yang dipakai dan penerapannya
+138|Nama dan versi alat, serta adegan tempat alat itu dipakai.
+139|Peserta
+140|Sutradara
+141|Sesuai yang akan tampil di kredit
+142|Narahubung
+143|Ulangi nama jika narahubungnya sutradara
+144|Email
+145|Telepon
+146|Opsional. Sertakan kode negara
+147|Negara dan kota tempat tinggal
+148|Afiliasi
+149|Opsional. Sekolah, perusahaan, atau tim
+150|Konfirmasi dan persetujuan
+151|Saya telah membaca <a href="#rules">peraturan dan ketentuan</a> dan menyetujuinya.
+152|Saya memegang hak atas rekaman, musik, suara, dan materi hasil AI dalam film ini, serta memiliki persetujuan dari setiap orang nyata yang wajah atau suaranya digunakan.
+153|Saya menyetujui pengumpulan dan penggunaan data pribadi saya (Pasal 12).
+154|Buat lembar pendaftaran
+155|Tidak ada yang dikirim pada langkah ini. Yang Anda ketik tersimpan sebagai draf di peramban ini.
+156|Lembar pendaftaran Anda sudah siap
+157|Pendaftaran Anda sudah kami terima
+158|Nomor pendaftaran
+159|Simpan nomor ini dan salinan lembar pendaftaran Anda. Nomine diberi tahu lewat email pada Senin, 18 Januari 2027.
+160|<b>Film Anda belum terdaftar.</b> Periksa isinya, lalu tekan “Kirim pendaftaran”.
+161|<b>Film Anda belum terdaftar.</b> Salin lembar di bawah ini dan kirim ke meja pendaftaran untuk menyelesaikan pendaftaran.
+162|Lembar pendaftaran
+163|Kirim pendaftaran
+164|Salin lembar pendaftaran
+165|Ubah
+166|Daftarkan film lain
+167|Tujuan pengiriman
+168|Jika pengiriman tidak berhasil
+169|Kirim lembar pendaftaran Anda lewat email ke alamat ini.
+170|Subjek: [ENTRY] Judul bahasa Inggris / Sutradara
+171|Pertanyaan
+172|Seberapa banyak AI yang harus dipakai agar film memenuhi syarat?
+173|Tidak ada porsi minimum. Jika AI generatif benar-benar menjadi bagian dari pembuatan film dan Anda menjelaskan di mana serta bagaimana pemakaiannya, Anda dapat mendaftar. Ini mencakup film live-action dengan efek visual AI maupun film yang dihasilkan AI dari awal sampai akhir.
+174|Apakah ada batasan durasi atau bentuk?
+175|Tidak. Fiksi, dokumenter, eksperimental, atau animasi, dengan durasi berapa pun. Rasio aspek, resolusi, dan jenis berkas juga bebas, dan film vertikal diterima.
+176|Apakah ada biaya pendaftaran?
+177|Tidak.
+178|Bolehkah saya mendaftarkan film yang sudah diputar di tempat lain atau sudah tayang daring?
+179|Boleh. Tidak ada syarat premiere, selama film selesai dibuat pada atau setelah 1 Januari 2026.
+180|Apakah nomine harus datang ke Jeju?
+181|Kehadiran bersifat opsional. Upacara diadakan pukul 10.00 pada 19 Januari 2027 di Studio 5, Lotte Cinema Yeon-dong, Kota Jeju. Informasi kehadiran dikirim bersama pemberitahuan nominasi.
+182|Apakah tim Program Penciptaan Film AI 2027 perlu mendaftar terpisah?
+183|Tidak. Film yang diselesaikan 12 tim program otomatis masuk kompetisi dan dinilai bersama karya dari panggilan terbuka.
+184|Siapa pemilik film?
+185|Anda. Panitia dapat memutar film nomine di upacara, serta memakai foto adegan, trailer, dan cuplikan pendek untuk promosi nonkomersial. Lihat Pasal 10 peraturan.
+186|Sel, 19 Januari 2027, 10.00–13.00 KST<br>Studio 5, Lotte Cinema Yeon-dong<br>Kota Jeju, Korea
+187|Penyelenggara
+188|Panitia Penyelenggara Jeju AI International Cinema Awards
+189|Kontak
+190|Panitia Penyelenggara
+192|Tanggal dan rincian dapat disesuaikan menurut kondisi penyelenggaraan.
+193|Panggilan karya
+194|Peraturan diterbitkan dalam bahasa Korea dan Inggris, dan di sini ditampilkan dalam bahasa Inggris. Jika keduanya berbeda, teks bahasa Korea yang berlaku.
+195|Pilih satu
+196|Fiksi
+197|Dokumenter
+198|Eksperimental
+199|Tahun
+200|Bulan
+201|Takarir bahasa Inggris atau Korea disertakan
+202|Dialog dalam bahasa Korea atau Inggris
+203|Tidak ada dialog
+204|Hari menuju pembukaan pendaftaran
+205|Hari menuju batas akhir
+206|Pendaftaran sudah ditutup.
+207|Meja pendaftaran sedang disiapkan dan akan segera muncul di sini.
+208|Tulis email
+209|Buka formulir pendaftaran daring
+210|Daftar di FilmFreeway
+211|Kolom ini wajib diisi.
+212|Pilih satu opsi.
+213|Isi durasi dalam menit dan detik.
+214|Pilih tahun dan bulan selesainya film.
+215|Bulan itu belum tiba. Pilih bulan saat film selesai dibuat.
+216|Masukkan tautan yang diawali https://.
+217|Periksa alamat email, misalnya name@example.com.
+218|Pilih setidaknya satu bagian yang memakai AI.
+219|Centang ketiga kotak untuk melanjutkan.
+220|Kolom yang perlu diperbaiki: {n}. Periksa bagian yang ditandai.
+221|Tersalin. Sekarang kirim ke meja pendaftaran.
+222|Penyalinan otomatis diblokir. Teks sudah dipilih: salin secara manual.
+223|Mengirim…
+224|Pendaftaran Anda tidak terkirim. Coba lagi sebentar lagi. Jika masih gagal, kirim lembar pendaftaran Anda lewat email sesuai keterangan di bawah.
+225|Tersalin.
