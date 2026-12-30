@@ -15,6 +15,7 @@ GitHub Pages로 여는 경우:
 1. 이 폴더의 파일을 공개(Public) 저장소에 올립니다.
 2. 저장소의 Settings → Pages에서 배포 원본을 `main` 브랜치의 `/ (root)`로 고릅니다. (메뉴 이름은 GitHub 화면에 따라 조금 다를 수 있습니다.)
 3. 잠시 뒤 `https://<계정 이름>.github.io/<저장소 이름>/` 주소로 열립니다.
+4. 자기 도메인을 쓰려면 저장소 맨 위의 `CNAME` 파일에 주소를 한 줄로 적고, 도메인의 DNS에서 `www`를 `<계정 이름>.github.io`로 연결합니다. 이 저장소의 공식 주소는 `https://www.jejuaicinemaawards.kr/` 입니다.
 
 ## 들어 있는 것
 
