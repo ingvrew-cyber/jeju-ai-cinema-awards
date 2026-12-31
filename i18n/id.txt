@@ -16,12 +16,12 @@
 15|<span class="nw">Bentuk dan durasi bebas</span><span class="sep"> · </span><span class="nw">Tanpa biaya</span>
 16|Penghargaan untuk film yang dibuat bersama <em>AI</em> generatif
 17|Jeju AI International Cinema Awards edisi pertama menilai dan memberi penghargaan kepada film yang memakai AI generatif sebagai alat kreatif. Film hibrida yang menambahkan efek visual AI pada rekaman live-action dan film yang sepenuhnya dihasilkan AI berlomba dalam satu kompetisi. Bentuk dan durasi apa pun diterima.
-18|Film dari panggilan terbuka ini dinilai bersama film yang dibuat dua belas tim gabungan antaruniversitas di Pulau Jeju selama Program Penciptaan Film AI 2027. Upacara penganugerahan diadakan pada 19 Januari 2027 di Studio 5, Lotte Cinema Yeon-dong, Kota Jeju, Korea.
+18|Film dari panggilan terbuka ini dinilai bersama film yang dibuat tim-tim Program Penciptaan Film AI 2027 di Pulau Jeju. Upacara penganugerahan diadakan pada 19 Januari 2027 di Studio 5, Lotte Cinema Yeon-dong, Kota Jeju, Korea.
 19|Studio 5, Lotte Cinema Yeon-dong<small>Kota Jeju, Korea</small>
 20|Sembilan penghargaan, masing-masing dengan trofi dan sertifikat.
-21|Film peraih Grand Prix diputar di layar bioskop, dilanjutkan dengan ulasan juri.
+21|Sejumlah film nomine pilihan dan film peraih Grand Prix diputar di layar bioskop, dilanjutkan dengan ulasan juri.
 22|Sembilan trofi
-23|Karya dari panggilan terbuka dan 12 film dari Program Penciptaan Film AI 2027 dinilai bersama untuk sembilan penghargaan. Setiap penghargaan disertai trofi dan sertifikat.
+23|Karya dari panggilan terbuka dan film-film dari Program Penciptaan Film AI 2027 dinilai bersama untuk sembilan penghargaan. Setiap penghargaan disertai trofi dan sertifikat.
 24|Grand Prix
 25|film
 26|Film terbaik di antara karya yang masuk tahun ini
@@ -55,7 +55,7 @@
 54|Pengumuman nomine
 55|Lewat email kepada peserta, dan di situs ini.
 56|Selasa, 10.00–13.00 KST
-57|Sembilan penghargaan, pemutaran film peraih Grand Prix, ulasan juri. Studio 5, Lotte Cinema Yeon-dong, Kota Jeju.
+57|Sembilan penghargaan, pemutaran film nomine pilihan dan film peraih Grand Prix, ulasan juri. Studio 5, Lotte Cinema Yeon-dong, Kota Jeju.
 58|Karya yang dapat didaftarkan
 59|Film yang memakai AI generatif dalam pembuatannya: pembuatan gambar atau video, VFX dan compositing, animasi, suara, musik, atau tata suara.
 60|Bentuk dan durasi apa pun: fiksi, dokumenter, eksperimental, animasi, pendek maupun panjang.
@@ -181,7 +181,7 @@
 180|Apakah nomine harus datang ke Jeju?
 181|Kehadiran bersifat opsional. Upacara diadakan pukul 10.00 pada 19 Januari 2027 di Studio 5, Lotte Cinema Yeon-dong, Kota Jeju. Informasi kehadiran dikirim bersama pemberitahuan nominasi.
 182|Apakah tim Program Penciptaan Film AI 2027 perlu mendaftar terpisah?
-183|Tidak. Film yang diselesaikan 12 tim program otomatis masuk kompetisi dan dinilai bersama karya dari panggilan terbuka.
+183|Tidak. Film yang diselesaikan tim-tim program otomatis masuk kompetisi dan dinilai bersama karya dari panggilan terbuka.
 184|Siapa pemilik film?
 185|Anda. Panitia dapat memutar film nomine di upacara, serta memakai foto adegan, trailer, dan cuplikan pendek untuk promosi nonkomersial. Lihat Pasal 10 peraturan.
 186|Sel, 19 Januari 2027, 10.00–13.00 KST<br>Studio 5, Lotte Cinema Yeon-dong<br>Kota Jeju, Korea

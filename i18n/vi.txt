@@ -16,12 +16,12 @@
 15|<span class="nw">Tự do hình thức, thời lượng</span><span class="sep"> · </span><span class="nw">Miễn phí dự thi</span>
 16|Giải thưởng dành cho phim làm cùng <em>AI</em> tạo sinh
 17|Giải thưởng Jeju AI International Cinema Awards lần thứ nhất chấm và vinh danh những bộ phim dùng AI tạo sinh làm công cụ sáng tạo. Phim lai, tức phim thêm hiệu ứng hình ảnh AI vào cảnh quay thật, và phim tạo hoàn toàn bằng AI cùng tranh tài trong một hạng mục dự thi duy nhất. Hình thức và thời lượng đều tự do.
-18|Phim từ đợt mời dự thi mở này được chấm chung với phim do mười hai đội liên trường đại học thực hiện tại đảo Jeju trong Chương trình Sáng tác Phim AI 2027. Lễ trao giải diễn ra ngày 19 tháng 1 năm 2027 tại Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju, Hàn Quốc.
+18|Phim từ đợt mời dự thi mở này được chấm chung với phim do các đội của Chương trình Sáng tác Phim AI 2027 thực hiện tại đảo Jeju. Lễ trao giải diễn ra ngày 19 tháng 1 năm 2027 tại Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju, Hàn Quốc.
 19|Phòng chiếu 5, Lotte Cinema Yeon-dong<small>Thành phố Jeju, Hàn Quốc</small>
 20|Chín giải thưởng, mỗi giải gồm cúp và giấy chứng nhận.
-21|Phim đoạt Giải Lớn được chiếu trên màn ảnh rạp, sau đó ban giám khảo công bố nhận xét.
+21|Một số phim được đề cử và phim đoạt Giải Lớn được chiếu trên màn ảnh rạp, sau đó ban giám khảo công bố nhận xét.
 22|Chín chiếc cúp
-23|Phim dự thi từ đợt mời mở và 12 phim của Chương trình Sáng tác Phim AI 2027 được chấm chung để trao chín giải. Mỗi giải gồm cúp và giấy chứng nhận.
+23|Phim dự thi từ đợt mời mở và phim của Chương trình Sáng tác Phim AI 2027 được chấm chung để trao chín giải. Mỗi giải gồm cúp và giấy chứng nhận.
 24|Giải Lớn
 25|phim
 26|Phim xuất sắc nhất trong các phim dự thi năm nay
@@ -55,7 +55,7 @@
 54|Công bố đề cử
 55|Qua email cho người dự thi và trên trang này.
 56|Thứ Ba, 10:00–13:00 KST
-57|Trao chín giải thưởng, chiếu phim đoạt Giải Lớn, nhận xét của ban giám khảo. Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju.
+57|Trao chín giải thưởng, chiếu một số phim được đề cử và phim đoạt Giải Lớn, nhận xét của ban giám khảo. Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju.
 58|Phim nào được dự thi
 59|Phim có dùng AI tạo sinh trong quá trình thực hiện: tạo hình ảnh hoặc video, kỹ xảo và ghép hình, hoạt hình, giọng nói, âm nhạc hoặc âm thanh.
 60|Mọi hình thức và thời lượng: phim truyện, tài liệu, thể nghiệm, hoạt hình, ngắn hay dài.
@@ -181,7 +181,7 @@
 180|Người được đề cử có phải đến Jeju không?
 181|Việc tham dự là tự nguyện. Lễ trao giải bắt đầu lúc 10:00 ngày 19 tháng 1 năm 2027 tại Phòng chiếu 5, Lotte Cinema Yeon-dong, thành phố Jeju. Thông tin tham dự được gửi kèm thông báo đề cử.
 182|Các đội của Chương trình Sáng tác Phim AI 2027 có cần đăng ký riêng không?
-183|Không. Phim hoàn thành của 12 đội trong chương trình tự động vào vòng dự thi và được chấm chung với phim từ đợt mời mở.
+183|Không. Phim hoàn thành của các đội trong chương trình tự động vào vòng dự thi và được chấm chung với phim từ đợt mời mở.
 184|Ai sở hữu bộ phim?
 185|Bạn. Ban Tổ chức có thể chiếu phim được đề cử tại lễ trao giải, và dùng ảnh tĩnh, trailer cùng trích đoạn ngắn để quảng bá phi thương mại. Xem Điều 10 của thể lệ.
 186|Thứ Ba, 19/1/2027, 10:00–13:00 KST<br>Phòng chiếu 5, Lotte Cinema Yeon-dong<br>Thành phố Jeju, Hàn Quốc

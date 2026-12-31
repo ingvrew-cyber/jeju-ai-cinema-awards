@@ -16,12 +16,12 @@
 15|<span class="nw">Any form, any length</span><span class="sep"> · </span><span class="nw">No entry fee</span>
 16|An award for films made with generative <em>AI</em>
 17|The 1st Jeju AI International Cinema Awards judges and honors films that use generative AI as a creative tool. Hybrid films that add AI visual effects to live-action footage and fully AI-generated films compete in a single competition. Any form and any length is welcome.
-18|Films from this open call are judged together with the films that twelve inter-university teams make on Jeju Island during the 2027 AI Film Creation Program. The awards ceremony is held on 19 January 2027 in Screen 5 at Lotte Cinema Yeon-dong, Jeju City, Korea.
+18|Films from this open call are judged together with the films made on Jeju Island by the teams of the 2027 AI Film Creation Program. The awards ceremony is held on 19 January 2027 in Screen 5 at Lotte Cinema Yeon-dong, Jeju City, Korea.
 19|Screen 5, Lotte Cinema Yeon-dong<small>Jeju City, Korea</small>
 20|Nine awards, each with a trophy and a certificate.
-21|The Grand Prix film is shown on the cinema screen, followed by the jury’s remarks.
+21|Selected nominated films and the Grand Prix film are shown on the cinema screen, and the jury gives its remarks.
 22|Nine trophies
-23|Open-call entries and the 12 films from the 2027 AI Film Creation Program are judged together for nine awards. Each award comes with a trophy and a certificate.
+23|Open-call entries and the films from the 2027 AI Film Creation Program are judged together for nine awards. Each award comes with a trophy and a certificate.
 24|Grand Prix
 25|film
 26|The best film among this year’s entries
@@ -55,7 +55,7 @@
 54|Nominees announced
 55|By email to entrants, and on this site.
 56|Tuesday, 10:00–13:00 KST
-57|Nine awards, screening of the Grand Prix film, jury remarks. Screen 5, Lotte Cinema Yeon-dong, Jeju City.
+57|Nine awards, screenings of selected nominated films and the Grand Prix film, jury remarks. Screen 5, Lotte Cinema Yeon-dong, Jeju City.
 58|What you can enter
 59|Films that use generative AI in their making: image or video generation, VFX and compositing, animation, voice, music or sound.
 60|Any form and any length: fiction, documentary, experimental, animation, short or long.
@@ -181,7 +181,7 @@
 180|Do nominees have to come to Jeju?
 181|Attendance is optional. The ceremony is at 10:00 on 19 January 2027 in Screen 5 at Lotte Cinema Yeon-dong, Jeju City. Details for attending are sent with the nominee notification.
 182|Do the teams of the 2027 AI Film Creation Program need to enter separately?
-183|No. The films completed by the program’s 12 teams go into the competition automatically and are judged together with open-call entries.
+183|No. The films completed by the program’s teams go into the competition automatically and are judged together with open-call entries.
 184|Who owns the film?
 185|You do. The Committee may screen nominated films at the ceremony, and use stills, trailers and short excerpts for non-commercial promotion. See Art. 10 of the rules.
 186|Tue 19 January 2027, 10:00–13:00 KST<br>Screen 5, Lotte Cinema Yeon-dong<br>Jeju City, Korea

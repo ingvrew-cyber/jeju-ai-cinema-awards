@@ -26,7 +26,7 @@ TL = [
  ('', '2026. 12. 10.', '10 DEC 2026', '목요일', 'Thursday', '접수 시작', 'Entries open', '이 홈페이지에서 신청서를 만들어 접수처로 보냅니다.', 'Create your entry sheet on this site and send it to the entry desk.', True),
  (' is-key', '2027. 1. 15.', '15 JAN 2027', '금요일 23:59 KST', 'Friday, 23:59 KST (UTC+9)', '접수 마감', 'Entry deadline', '출품 신청서와 심사용 스크리너 링크를 이때까지 보냅니다.', 'Send your entry sheet and preview screener link by this time.', True),
  ('', '2027. 1. 18.', '18 JAN 2027', '월요일', 'Monday', '수상 후보작 발표', 'Nominees announced', '출품자에게 이메일로 알리고 이 홈페이지에 공개합니다.', 'By email to entrants, and on this site.', True),
- (' is-key', '2027. 1. 19.', '19 JAN 2027', '화요일 10:00–13:00 KST', 'Tuesday, 10:00–13:00 KST', '시상식', 'Awards ceremony', '9개 부문 시상, 대상작 상영과 심사 총평. 롯데시네마 연동 5관, 제주시.', 'Nine awards, screening of the Grand Prix film, jury remarks. Screen 5, Lotte Cinema Yeon-dong, Jeju City.', False),
+ (' is-key', '2027. 1. 19.', '19 JAN 2027', '화요일 10:00–13:00 KST', 'Tuesday, 10:00–13:00 KST', '시상식', 'Awards ceremony', '9개 부문 시상, 후보작 여러 편과 대상작 상영, 심사 총평. 롯데시네마 연동 5관, 제주시.', 'Nine awards, screenings of selected nominated films and the Grand Prix film, jury remarks. Screen 5, Lotte Cinema Yeon-dong, Jeju City.', False),
 ]
 tl = []
 # 접수 시작 안내는 접수 방식에 따라 다르게 적는다: 홈페이지 접수(only-online) / 이메일 접수(only-mail)

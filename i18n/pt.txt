@@ -16,12 +16,12 @@
 15|<span class="nw">Formato e duração livres</span><span class="sep"> · </span><span class="nw">Inscrição gratuita</span>
 16|Um prêmio para filmes feitos com <em>IA</em> generativa
 17|A 1ª edição do Jeju AI International Cinema Awards avalia e premia filmes que usam a IA generativa como ferramenta criativa. Filmes híbridos, que acrescentam efeitos visuais de IA a imagens filmadas, e filmes gerados inteiramente por IA concorrem em uma única competição. Formato e duração são livres.
-18|Os filmes desta convocatória aberta são avaliados junto com os filmes que doze equipes interuniversitárias realizam na ilha de Jeju durante o Programa de Criação de Cinema com IA 2027. A cerimônia acontece em 19 de janeiro de 2027 na Sala 5 do Lotte Cinema Yeon-dong, cidade de Jeju, Coreia.
+18|Os filmes desta convocatória aberta são avaliados junto com os filmes que as equipes do Programa de Criação de Cinema com IA 2027 realizam na ilha de Jeju. A cerimônia acontece em 19 de janeiro de 2027 na Sala 5 do Lotte Cinema Yeon-dong, cidade de Jeju, Coreia.
 19|Sala 5, Lotte Cinema Yeon-dong<small>Cidade de Jeju, Coreia</small>
 20|Nove prêmios, cada um com troféu e certificado.
-21|O filme vencedor do Grande Prêmio é exibido na tela do cinema, seguido dos comentários do júri.
+21|Uma seleção de filmes indicados e o filme vencedor do Grande Prêmio são exibidos na tela do cinema, seguidos dos comentários do júri.
 22|Nove troféus
-23|Os filmes da convocatória aberta e os 12 filmes do Programa de Criação de Cinema com IA 2027 são avaliados juntos para nove prêmios. Cada prêmio inclui troféu e certificado.
+23|Os filmes da convocatória aberta e os do Programa de Criação de Cinema com IA 2027 são avaliados juntos para nove prêmios. Cada prêmio inclui troféu e certificado.
 24|Grande Prêmio
 25|filme
 26|O melhor filme entre os inscritos deste ano
@@ -55,7 +55,7 @@
 54|Anúncio dos indicados
 55|Por e-mail aos inscritos e neste site.
 56|Terça-feira, 10h–13h KST
-57|Entrega de nove prêmios, exibição do Grande Prêmio, comentários do júri. Sala 5, Lotte Cinema Yeon-dong, cidade de Jeju.
+57|Entrega de nove prêmios, exibição de uma seleção de filmes indicados e do Grande Prêmio, comentários do júri. Sala 5, Lotte Cinema Yeon-dong, cidade de Jeju.
 58|O que pode ser inscrito
 59|Filmes que usam IA generativa em sua realização: geração de imagem ou vídeo, efeitos visuais e composição, animação, voz, música ou som.
 60|Qualquer formato e duração: ficção, documentário, experimental, animação, curta ou longa.
@@ -181,7 +181,7 @@
 180|Os indicados precisam ir a Jeju?
 181|A presença é opcional. A cerimônia será às 10h de 19 de janeiro de 2027 na Sala 5 do Lotte Cinema Yeon-dong, cidade de Jeju. As orientações para comparecer são enviadas com o aviso de indicação.
 182|As equipes do Programa de Criação de Cinema com IA 2027 precisam se inscrever separadamente?
-183|Não. Os filmes concluídos pelas 12 equipes do programa entram automaticamente na competição e são avaliados junto com os da convocatória aberta.
+183|Não. Os filmes concluídos pelas equipes do programa entram automaticamente na competição e são avaliados junto com os da convocatória aberta.
 184|De quem é o filme?
 185|É seu. O Comitê pode exibir os filmes indicados na cerimônia e usar fotos de cena, trailers e trechos curtos para divulgação não comercial. Veja o art. 10 do regulamento.
 186|Ter., 19 de janeiro de 2027, 10h–13h KST<br>Sala 5, Lotte Cinema Yeon-dong<br>Cidade de Jeju, Coreia
