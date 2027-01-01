@@ -226,3 +226,12 @@
 226|Mengirim…
 227|Pendaftaran Anda tidak terkirim. Coba lagi sebentar lagi. Jika masih gagal, kirim lembar pendaftaran Anda lewat email sesuai keterangan di bawah.
 228|Tersalin.
+229|Trailer resmi
+230|Tahan napas. Selami kegelapan. Bawa cahaya ke permukaan.
+231|Tonton trailer
+232|Gambar dan musik dibuat dengan AI generatif.
+233|Tonton di YouTube
+234|Ketua komite
+235|Komite Eksekutif
+236|Dewan Juri
+237|Komite Seleksi

@@ -226,3 +226,12 @@
 226|Enviando…
 227|No hemos podido enviar tu inscripción. Inténtalo de nuevo en un momento. Si sigue fallando, envía tu ficha de inscripción por correo electrónico con los datos de abajo.
 228|Copiado.
+229|Tráiler oficial
+230|Contén la respiración. Desciende a la oscuridad. Trae la luz.
+231|Ver el tráiler
+232|Imagen y música creadas con IA generativa.
+233|Ver en YouTube
+234|Presidencia de los comités
+235|Comité Ejecutivo
+236|Jurado
+237|Comité de Selección

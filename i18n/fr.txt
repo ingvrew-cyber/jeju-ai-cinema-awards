@@ -226,3 +226,12 @@
 226|Envoi en cours…
 227|Nous n’avons pas pu envoyer votre inscription. Réessayez dans un instant. Si le problème persiste, envoyez votre fiche d’inscription par e-mail en suivant les indications ci-dessous.
 228|Copié.
+229|Bande-annonce officielle
+230|Retiens ton souffle. Descends dans le noir. Remonte la lumière.
+231|Voir la bande-annonce
+232|Images et musique réalisées avec l’IA générative.
+233|Voir sur YouTube
+234|Présidence des comités
+235|Comité exécutif
+236|Jury
+237|Comité de sélection

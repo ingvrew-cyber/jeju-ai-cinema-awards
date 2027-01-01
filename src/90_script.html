@@ -664,6 +664,22 @@ function start(state){
   setLang(first, !!(m && codeOf(m[1])));
   initSea();
 }
+/* ───── 트레일러: 누르면 그 자리에서 유튜브 플레이어로 바꾼다 (누르기 전에는 유튜브에 아무것도 요청하지 않는다) ───── */
+(function(){
+  var a = $('trlPlay'), f = $('trlFrame'); if (!a || !f) return;
+  var id = (a.getAttribute('href').match(/[A-Za-z0-9_-]{11}$/) || [''])[0];
+  if (!id || /claudeusercontent\.com$/.test(location.hostname)) return;
+  a.addEventListener('click', function(e){
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    var v = document.createElement('iframe');
+    v.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&hl=' + encodeURIComponent(loc);
+    v.title = t('공식 트레일러', 'Official trailer');
+    v.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; v.allowFullscreen = true;
+    v.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.replaceChild(v, a); v.focus();
+  });
+})();
 var hot = window.claude && window.claude.hot;
 if (hot && hot.snapshot) { try { hot.snapshot(function(){ return { lang: loc, draft: form ? collect() : null }; }); } catch (e) {} }
 if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});

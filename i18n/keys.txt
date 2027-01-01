@@ -227,3 +227,12 @@
 226|Sending…
 227|We could not send your entry. Try again in a moment. If it keeps failing, email your entry sheet using the details below.
 228|Copied.
+229|Official trailer
+230|Hold your breath. Go down into the dark. Bring up the light.
+231|Watch the trailer
+232|Pictures and music made with generative AI.
+233|Watch on YouTube
+234|Committee chairs
+235|Executive Committee
+236|Jury
+237|Selection Committee

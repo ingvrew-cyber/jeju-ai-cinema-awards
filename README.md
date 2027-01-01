@@ -4,7 +4,7 @@ The 1st Jeju AI International Cinema Awards (2027): source of the official websi
 A static, single-file site (`index.html`) in 15 languages. No server and no build step are needed to host it.
 
 생성형 AI로 만든 영화를 공모하고 시상하는 제1회 제주AI국제시네마어워즈의 공식 홈페이지 소스입니다.
-완성본은 `index.html` 파일 하나이고, 밖에서 불러오는 것은 Google Fonts 글꼴뿐입니다.
+완성본은 `index.html` 파일 하나이고, 밖에서 불러오는 것은 Google Fonts 글꼴이고, 트레일러는 재생 단추를 눌렀을 때만 유튜브에서 불러옵니다.
 
 ## 바로 올리기
 
@@ -23,6 +23,8 @@ GitHub Pages로 여는 경우:
 | --- | --- |
 | `index.html` | 완성본. 이 파일만 있으면 홈페이지가 열립니다 |
 | `og.png` | 링크를 공유할 때 미리보기에 나오는 그림 (1200×630). `index.html`과 같은 자리에 둡니다 |
+| `trailer.jpg` | 트레일러 자리에 먼저 보이는 정지 화면. `index.html`과 같은 자리에 둡니다 |
+| `404.html` | 없는 주소로 들어온 사람을 첫 화면으로 보내는 페이지 |
 | `sitemap.xml` | 검색 엔진에 등록할 때 내는 주소 목록 |
 | `src/` | 완성본을 이루는 조각. 번호 순서대로 이어 붙입니다 |
 | `gen/` | 시상·일정 구역과 번역 묶음을 만드는 스크립트, 트로피와 해 그림(SVG) |
@@ -41,6 +43,8 @@ Python 3만 있으면 됩니다. 추가로 설치할 것은 없습니다.
 | 시상 목록, 일정표 | `gen/build20.py`, `gen/tpl20.html` | `python3 gen/build20.py && ./build.sh` |
 | 번역 | `i18n/<언어>.txt` | `python3 gen/build_i18n.py && ./build.sh` |
 | 접수 기간, 접수처 | `src/90_script.html`의 `CONFIG` | `./build.sh` |
+| 트레일러 주소 | `src/05_trailer.html`과 `src/00_head.html`의 유튜브 주소 | `./build.sh` |
+| 위원장 명단 | `src/12_committee.html` | `./build.sh` |
 | 문의 이메일, 전화 | `src/40_submit_faq_footer.html`의 문의 칸 | `./build.sh` |
 
 `src/20_awards_call.html`과 `src/85_i18n.html`은 스크립트가 만드는 파일이니 직접 고치지 않습니다.

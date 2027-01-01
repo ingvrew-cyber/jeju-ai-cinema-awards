@@ -226,3 +226,12 @@
 226|Wird gesendet …
 227|Ihre Einreichung konnte nicht gesendet werden. Versuchen Sie es gleich noch einmal. Wenn es weiterhin nicht klappt, senden Sie Ihr Einreichblatt per E-Mail – die Angaben stehen unten.
 228|Kopiert.
+229|Offizieller Trailer
+230|Halte den Atem an. Tauche hinab ins Dunkel. Hol das Licht herauf.
+231|Trailer ansehen
+232|Bild und Musik sind mit generativer KI entstanden.
+233|Auf YouTube ansehen
+234|Vorsitz der Gremien
+235|Exekutivkomitee
+236|Jury
+237|Auswahlkomitee

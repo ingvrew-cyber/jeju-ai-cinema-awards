@@ -226,3 +226,12 @@
 226|Đang gửi…
 227|Chưa gửi được hồ sơ của bạn. Hãy thử lại sau giây lát. Nếu vẫn không được, hãy gửi phiếu đăng ký qua email theo hướng dẫn bên dưới.
 228|Đã sao chép.
+229|Trailer chính thức
+230|Nín thở. Lặn vào bóng tối. Mang ánh sáng lên.
+231|Xem trailer
+232|Hình ảnh và âm nhạc được làm bằng AI tạo sinh.
+233|Xem trên YouTube
+234|Trưởng các ban
+235|Ban Điều hành
+236|Ban Giám khảo
+237|Ban Tuyển chọn
