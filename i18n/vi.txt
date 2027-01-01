@@ -231,7 +231,9 @@
 231|Xem trailer
 232|Hình ảnh và âm nhạc được làm bằng AI tạo sinh.
 233|Xem trên YouTube
-234|Trưởng các ban
-235|Ban Điều hành
-236|Ban Giám khảo
-237|Ban Tuyển chọn
+234|Ban lãnh đạo giải thưởng
+235|Trưởng Ban Tổ chức
+236|Trưởng Ban Điều hành
+237|Chủ tịch Ban Giám khảo
+238|Trưởng Ban Tuyển chọn
+239|Giám đốc nghệ thuật

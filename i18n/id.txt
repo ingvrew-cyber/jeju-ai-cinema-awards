@@ -231,7 +231,9 @@
 231|Tonton trailer
 232|Gambar dan musik dibuat dengan AI generatif.
 233|Tonton di YouTube
-234|Ketua komite
-235|Komite Eksekutif
-236|Dewan Juri
-237|Komite Seleksi
+234|Pimpinan penghargaan
+235|Ketua Panitia Penyelenggara
+236|Ketua Komite Eksekutif
+237|Ketua Dewan Juri
+238|Ketua Komite Seleksi
+239|Direktur Artistik

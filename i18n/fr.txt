@@ -231,7 +231,9 @@
 231|Voir la bande-annonce
 232|Images et musique réalisées avec l’IA générative.
 233|Voir sur YouTube
-234|Présidence des comités
-235|Comité exécutif
-236|Jury
-237|Comité de sélection
+234|L’équipe de direction
+235|Présidence du comité d’organisation
+236|Présidence du comité exécutif
+237|Présidence du jury
+238|Présidence du comité de sélection
+239|Direction artistique

@@ -231,7 +231,9 @@
 231|Trailer ansehen
 232|Bild und Musik sind mit generativer KI entstanden.
 233|Auf YouTube ansehen
-234|Vorsitz der Gremien
-235|Exekutivkomitee
-236|Jury
-237|Auswahlkomitee
+234|Leitung der Filmpreise
+235|Vorsitz Organisationskomitee
+236|Vorsitz Exekutivkomitee
+237|Vorsitz der Jury
+238|Vorsitz Auswahlkomitee
+239|Künstlerische Leitung

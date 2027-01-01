@@ -231,7 +231,9 @@
 231|Ver o trailer
 232|Imagens e música feitas com IA generativa.
 233|Ver no YouTube
-234|Presidência dos comitês
-235|Comitê Executivo
-236|Júri
-237|Comitê de Seleção
+234|Quem dirige a premiação
+235|Presidência do Comitê Organizador
+236|Presidência do Comitê Executivo
+237|Presidência do Júri
+238|Presidência do Comitê de Seleção
+239|Direção artística
