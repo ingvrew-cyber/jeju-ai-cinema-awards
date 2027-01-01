@@ -429,26 +429,31 @@ html[data-tr] .nav{gap:17px;font-size:.87rem}
 .cmt{padding-block:clamp(56px,7vw,100px)}
 .cmt .h2{margin:0 0 clamp(28px,3.6vw,46px)}
 .cmt__row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-.cmt__row li{padding-inline:clamp(14px,1.5vw,20px);border-inline-start:1px solid var(--rule)}
-.cmt__row li:first-child{padding-inline-start:0;border-inline-start:0}
+.cmt__row>li{padding-inline:clamp(14px,1.5vw,20px);border-inline-start:1px solid var(--rule)}
+.cmt__row>li:first-child{padding-inline-start:0;border-inline-start:0}
 .cmt__role{margin:0 0 .5em;color:var(--ink-2);font-size:1.05rem;line-height:1.45;text-wrap:balance}
 .cmt__name{margin:0;font-family:"Noto Sans KR","Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-weight:900;font-size:clamp(1.6rem,2.9vw,2.3rem);line-height:1.25;letter-spacing:-.02em;white-space:nowrap}
 .cmt__name .ko{letter-spacing:.05em}
 .cmt__name small{display:block;margin-top:.35em;font-weight:500;font-size:.95rem;line-height:1.4;letter-spacing:.02em;color:var(--ink-2)}
+/* 약력: AI, 영화, 영화제 경력만 작은 글씨로. 앞줄은 한 일, 뒷줄은 상과 맡은 자리 */
+.cmt__bio{list-style:none;margin:1em 0 0;padding:0;display:grid;gap:.62em;align-content:start;font-size:.875rem;line-height:1.6;color:var(--ink-2)}
+.cmt__bio b{display:block;font-weight:500;color:var(--ink)}
+html[dir="rtl"] .cmt__bio.en{direction:ltr;text-align:right}
 /* 한국어 밖의 언어: 이름이 길어 조금 작게, 직책이 두 줄이 되어도 이름의 윗선을 맞춘다 */
 html[data-lang="en"] .cmt__name{font-size:clamp(1.15rem,1.72vw,1.4rem)}
-html[data-lang="en"] .cmt__row li{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:0}
+html[data-lang="en"] .cmt__row>li{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}
 html[data-lang="en"] .cmt__role{align-self:end;font-size:1rem}
 html[dir="rtl"] .cmt__name .en{display:block;text-align:right}
 @media (max-width:980px){
-  .cmt__row{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:30px}
-  .cmt__row li:nth-child(4){padding-inline-start:0;border-inline-start:0}
+  .cmt__row{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:40px}
+  .cmt__row>li:nth-child(4){padding-inline-start:0;border-inline-start:0}
   html[data-lang="en"] .cmt__name{font-size:1.35rem}
 }
 @media (max-width:560px){
-  .cmt__row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}
-  .cmt__row li,.cmt__row li:nth-child(4){padding-inline:16px 0;border-inline-start:1px solid var(--rule)}
-  .cmt__row li:nth-child(odd){padding-inline:0 8px;border-inline-start:0}
+  .cmt__row{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}
+  .cmt__bio{font-size:.84rem}
+  .cmt__row>li,.cmt__row>li:nth-child(4){padding-inline:16px 0;border-inline-start:1px solid var(--rule)}
+  .cmt__row>li:nth-child(odd){padding-inline:0 8px;border-inline-start:0}
   .cmt__role{font-size:.98rem}
   .cmt__name{font-size:1.7rem}
   html[data-lang="en"] .cmt__name{font-size:1.12rem}
@@ -458,11 +463,11 @@ html[dir="rtl"] .cmt__name .en{display:block;text-align:right}
   <div class="wrap">
     <h2 class="h2" id="cmtH"><span class="ko">어워즈를 이끄는 사람들</span><span class="en">Who leads the awards</span></h2>
     <ul class="cmt__row">
-      <li><p class="cmt__role"><span class="ko">조직위원장</span><span class="en">Chair, Organizing Committee</span></p><p class="cmt__name"><span class="ko">고병정</span><span class="en" data-keep>Byungjung Ko<small lang="ko">고병정</small></span></p></li>
-      <li><p class="cmt__role"><span class="ko">집행위원장</span><span class="en">Chair, Executive Committee</span></p><p class="cmt__name"><span class="ko">김석범</span><span class="en" data-keep>Seok-beom Kim<small lang="ko">김석범</small></span></p></li>
-      <li><p class="cmt__role"><span class="ko">심사위원장</span><span class="en">Chair of the Jury</span></p><p class="cmt__name"><span class="ko">권호영</span><span class="en" data-keep>Ho-young Kwon<small lang="ko">권호영</small></span></p></li>
-      <li><p class="cmt__role"><span class="ko">선정위원장</span><span class="en">Chair, Selection Committee</span></p><p class="cmt__name"><span class="ko">진승현</span><span class="en" data-keep>Seung-hyun Jin<small lang="ko">진승현</small></span></p></li>
-      <li><p class="cmt__role"><span class="ko">예술감독</span><span class="en">Artistic Director</span></p><p class="cmt__name"><span class="ko">장권호</span><span class="en" data-keep>Kwon-ho Jang<small lang="ko">장권호</small></span></p></li>
+      <li><p class="cmt__role"><span class="ko">조직위원장</span><span class="en">Chair, Organizing Committee</span></p><p class="cmt__name"><span class="ko">고병정</span><span class="en" data-keep>Byungjung Ko<small lang="ko">고병정</small></span></p><ul class="cmt__bio ko"><li><b>영화기획자</b></li><li><b>AI 영화 〈고해성사〉 기획</b>부천국제판타스틱영화제 심사위원 특별언급, 2025</li><li><b>AI 영화 〈로이 온 더 로드〉 기획</b>대한민국 AI 콘텐츠 어워즈 중편 부문 1위, 2026</li></ul><ul class="cmt__bio en" data-keep lang="en"><li><b>Creative producer</b></li><li><b>AI film <i>Confession</i>, creative producer</b>Jury’s Special Mention, BIFAN 2025</li><li><b>AI film <i>Roy on the Road</i>, creative producer</b>First place, medium-length films, Korea AI Content Awards 2026</li></ul></li>
+      <li><p class="cmt__role"><span class="ko">집행위원장</span><span class="en">Chair, Executive Committee</span></p><p class="cmt__name"><span class="ko">김석범</span><span class="en" data-keep>Seok-beom Kim<small lang="ko">김석범</small></span></p><ul class="cmt__bio ko"><li><b>영화 프로듀서</b></li><li><b>〈터치〉, 〈사랑이 이긴다〉, 〈황제〉 기획 프로듀서</b></li><li>대한민국대학영화제 집행위원장 역임</li><li>서울국제실험영화제 집행위원 역임</li></ul><ul class="cmt__bio en" data-keep lang="en"><li><b>Film producer</b></li><li><b><i>Touch</i>, <i>Love Never Fails</i>, <i>The Emperor</i>, planning producer</b></li><li>Former festival director of UNIFF, the Korean university film festival</li><li>Former committee member of the Seoul international experimental film festival</li></ul></li>
+      <li><p class="cmt__role"><span class="ko">심사위원장</span><span class="en">Chair of the Jury</span></p><p class="cmt__name"><span class="ko">권호영</span><span class="en" data-keep>Ho-young Kwon<small lang="ko">권호영</small></span></p><ul class="cmt__bio ko"><li><b>영화감독</b></li><li><b>〈평행이론〉, 〈사이코메트리〉 연출</b></li><li><b>AI 영화 〈혼결〉 연출</b>과학기술정보통신부 장관상, 2025</li><li>국내외 AI 영화제 심사위원</li></ul><ul class="cmt__bio en" data-keep lang="en"><li><b>Film director</b></li><li><b><i>Parallel Life</i>, <i>The Gifted Hands</i>, director</b></li><li><b>AI film <i>Soul Wedding</i>, director</b>Minister of Science and ICT Award, 2025</li><li>Juror at AI film festivals in Korea and abroad</li></ul></li>
+      <li><p class="cmt__role"><span class="ko">선정위원장</span><span class="en">Chair, Selection Committee</span></p><p class="cmt__name"><span class="ko">진승현</span><span class="en" data-keep>Seung-hyun Jin<small lang="ko">진승현</small></span></p><ul class="cmt__bio ko"><li><b>영화감독</b></li><li><b>〈7월 32일〉, 〈어디로 갈까요?〉 연출</b></li><li>대한민국대학영화제 집행위원장</li><li><b>『AI와 영상 제작의 방법』 저자</b></li></ul><ul class="cmt__bio en" data-keep lang="en"><li><b>Film director</b></li><li><b><i>July 32nd</i>, <i>Where To?</i>, director</b></li><li>Festival director of UNIFF, the Korean university film festival</li><li><b>Author of a book on making video with AI</b></li></ul></li>
+      <li><p class="cmt__role"><span class="ko">예술감독</span><span class="en">Artistic Director</span></p><p class="cmt__name"><span class="ko">장권호</span><span class="en" data-keep>Gun-ho Jang<small lang="ko">장권호</small></span></p><ul class="cmt__bio ko"><li><b>영화감독</b></li><li><b>AI 영화 〈고해성사〉 연출</b>부천국제판타스틱영화제 심사위원 특별언급, 2025</li><li><b>AI 영화 〈로이 온 더 로드〉 연출</b>대한민국 AI 콘텐츠 어워즈 중편 부문 1위, 2026</li><li><b>장편 〈내비게이션〉 연출</b></li></ul><ul class="cmt__bio en" data-keep lang="en"><li><b>Film director</b></li><li><b>AI film <i>Confession</i>, director</b>Jury’s Special Mention, BIFAN 2025</li><li><b>AI film <i>Roy on the Road</i>, director</b>First place, medium-length films, Korea AI Content Awards 2026</li><li><b>Feature <i>Navigation</i>, director</b></li></ul></li>
     </ul>
   </div>
 </section>
