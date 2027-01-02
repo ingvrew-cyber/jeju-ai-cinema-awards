@@ -130,6 +130,7 @@ main{max-width:640px;margin:0 auto;padding:20px 16px 56px}
 .v.up{background:var(--sun);color:var(--on-sun)}.v.hold{background:var(--sea);color:var(--on-sea)}.v.down{background:var(--stone);color:var(--on-stone)}
 </style>
 <section id="v-film" class="stack" hidden>
+  <p id="f-note" class="note" role="status" hidden></p>
   <article class="film">
     <div class="no"><span id="f-no" class="num"></span><span id="f-left" class="num"></span></div>
     <div><h2 id="f-title"></h2><p id="f-orig" class="orig"></p></div>
@@ -382,6 +383,7 @@ const api = webApi;
 /* ---------- 화면 ---------- */
 function show(v) {
   S.view = v;
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // 글자판이 다음 화면을 가리지 않게
   for (const x of ['login', 'film', 'said', 'none', 'sum']) $('v-' + x).hidden = x !== v;
   $('tabs').hidden = v === 'login' || !S.admin;
   $('tab-judge').setAttribute('aria-pressed', String(v !== 'sum'));
@@ -391,7 +393,7 @@ function show(v) {
 function stats(s) { if (s) { S.stats = s; $('mine').textContent = '내가 본 작품 ' + nf(s.mine) + '편'; } }
 function failText(r) {
   const e = r && r.error;
-  return e === 'code' ? '코드가 맞지 않습니다. 받은 코드를 다시 확인해 주세요.' : e === 'changed' ? '그사이 판정이 더 들어왔습니다. 새로 확인을 눌러 주세요.' : e === 'same' ? '같은 이름이 이미 있습니다. 구분되게 적어 주세요.' : '연결이 잠시 끊겼습니다. 다시 눌러 주세요.';
+  return e === 'code' ? '코드가 맞지 않습니다. 받은 코드를 다시 확인해 주세요.' : e === 'changed' ? '그사이 상태가 바뀌었습니다. 새로 확인을 눌러 주세요.' : e === 'gone' ? '그사이 출품이 취소된 작품입니다. 아래의 다음 작품 먼저 보기를 눌러 주세요.' : e === 'same' ? '같은 이름이 이미 있습니다. 구분되게 적어 주세요.' : '연결이 잠시 끊겼습니다. 다시 눌러 주세요.';
 }
 async function run(fn, p, msg) {
   if (S.busy) return null;
@@ -422,14 +424,18 @@ async function login() {
 }
 async function next(skip) {
   const r = await run('next', skip ? { skip } : {}, $('hint'));
-  if (!r) return;
-  S.film = r.film;
-  if (!r.film) {
-    $('n-sub').textContent = '배정된 작품을 모두 보셨습니다. 지금까지 ' + nf(r.stats.mine) + '편입니다. 새 출품작이 들어오거나 의견이 갈린 작품이 생기면 다시 나타납니다.';
+  if (r) place(r.film);
+}
+function place(film, note) {                                // 다음 작품을 띄운다. note: 방금 남긴 판정
+  S.film = film;
+  $('f-note').textContent = note || ''; $('f-note').hidden = !note;
+  if (!film) {
+    $('n-head').textContent = note || '지금 볼 작품이 없습니다';
+    $('n-sub').textContent = '배정된 작품을 모두 보셨습니다. 지금까지 ' + nf(S.stats.mine) + '편입니다. 새 출품작이 들어오거나 의견이 갈린 작품이 생기면 다시 나타납니다.';
     show('none');
     return;
   }
-  paintFilm(r.film);
+  paintFilm(film);
   show('film');
 }
 function paintFilm(f) {
@@ -485,9 +491,12 @@ async function send() {
   const r = await run('submit', mine, $('hint'));
   if (!r) { $('send').disabled = false; return; }
   S.sum = null; S.film = null; S.openedAt = 0;             // 끝낸 작품은 다시 띄우지 않는다
-  $('s-head').textContent = LEFT[mine.v] + ' 남겼습니다';
+  const done = LEFT[mine.v] + ' 남겼습니다';
+  if (!r.others.length) { place(r.next, done + ': ' + both(f)); return; }   // 첫 판정이면 바로 다음 작품으로
+  S.after = r.next;
+  $('s-head').textContent = done;
   $('s-film').textContent = both(f);
-  $('s-sub').textContent = r.others.length ? '먼저 본 심사자의 판정입니다. 지금 상태: ' + STATE[r.state] : '첫 판정입니다. 다른 심사자가 한 명 더 봅니다.';
+  $('s-sub').textContent = '먼저 본 심사자의 판정입니다. 지금 상태: ' + STATE[r.state];
   const ul = $('s-list');
   ul.textContent = '';
   for (const o of r.others) ul.append(quote('다른 심사자', o));
@@ -524,6 +533,19 @@ async function settle(f, v) {
   paintSum();
   msg.textContent = (v === 'pass' ? '본심 후보로' : '내림으로') + ' 옮겼습니다: ' + both(f);
   msg.hidden = false;
+}
+async function reopen(f) {
+  const msg = $('sm-msg'), r = await run('reopen', { id: f.id }, msg);
+  if (!r) return;
+  f.held = null;
+  paintSum();
+  msg.textContent = '다시 배정합니다: ' + both(f); msg.hidden = false;
+}
+function heldBox(f) {
+  if (!f.held) return null;
+  return el('div', { class: 'pickbox' },
+    el('p', { class: 'note', text: '링크가 안 열린다고 알린 사람: ' + f.held.who + (f.held.at ? ' (' + f.held.at + ')' : '') + '. 지금 열리거나 접수 시트에서 링크를 고쳤으면 다시 배정해 주세요.' }),
+    el('button', { type: 'button', class: 'line', text: '다시 배정하기', onclick: () => reopen(f) }));
 }
 function watchLine(f) {
   if (!/^https:\/\//i.test(f.url || '')) return null;
@@ -581,7 +603,7 @@ function paintSum() {
       el('summary', null, el('span', { class: 't', text: both(f) }), cnt, el('span', { class: 's', text: [f.country, f.run, awards].filter(Boolean).join(' · ') })),
       watchLine(f),
       f.votes.length ? el('ul', { class: 'quotes' }, f.votes.map(v => quote(v.who, v))) : el('p', { class: 'note', style: 'padding-bottom:14px', text: '아직 판정이 없습니다.' }),
-      chairBox(f)));
+      chairBox(f), heldBox(f)));
   }
   const seen = {};
   for (const f of s.films) for (const v of f.votes) { const w = seen[v.r] = seen[v.r] || [0, 0]; w[0]++; if (v.v === 'up') w[1]++; }
@@ -644,7 +666,7 @@ for (const k of ['up', 'hold', 'down']) $('p-' + k).addEventListener('click', ()
 $('why').addEventListener('input', paintJudge);
 $('why').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); send(); } });
 $('send').addEventListener('click', send);
-$('s-next').addEventListener('click', () => next());
+$('s-next').addEventListener('click', () => place(S.after));
 $('n-again').addEventListener('click', () => next());
 $('b-later').addEventListener('click', () => S.film && next(S.film.id));
 for (const [id, kind, ask] of [['b-dead', 'dead', '링크가 안 열린다고 알리기'], ['b-recuse', 'recuse', '이 작품에서 빠지기']]) {
@@ -654,7 +676,7 @@ for (const [id, kind, ask] of [['b-dead', 'dead', '링크가 안 열린다고 �
     if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = '한 번 더 누르면: ' + ask; setTimeout(() => { delete b.dataset.sure; b.textContent = label; }, 4000); return; }
     delete b.dataset.sure; b.textContent = label;
     const r = await run('flag', { id: S.film.id, kind }, $('hint'));
-    if (r) { S.sum = null; next(); }
+    if (r) { S.sum = null; place(r.next); }
   });
 }
 for (const id of ['d-people', 'd-min', 'd-day']) $(id).addEventListener('input', paintPlan);
