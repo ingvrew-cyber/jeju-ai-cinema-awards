@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="제1회 제주AI국제시네마어워즈 예심 심사위원 전용 화면입니다. 받으신 개인 링크로 들어오세요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="예심 심사실 · 제1회 제주AI국제시네마어워즈 2027">
+<meta property="og:description" content="심사위원 전용 화면입니다. 받으신 개인 링크로 들어오세요.">
+<meta property="og:image" content="https://www.jejuaicinemaawards.kr/og.png">
+<title>예심 심사실 · 제1회 제주AI국제시네마어워즈 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@700&display=swap">
+<style>
+:root{/* 어워즈 홈페이지의 밤바다 남색과 노을 주황. 작품 정보는 영화제 프로그램북처럼, 판정은 그 아래 한 덩어리로 */
+  --bg:#EEF0F6;--card:#FFFFFF;--ink:#0B1535;--dim:#4A5372;--rule:#D5D9E6;--sun:#FF7A2F;--on-sun:#0B1535;--sun-ink:#B4500F;
+  --sea:#0E7A8F;--on-sea:#FFFFFF;--stone:#5E6785;--on-stone:#FFFFFF;--bad:#B3330F;--head:#0B1535;--on-head:#FFFFFF;
+  --sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--serif:"Noto Serif KR","Nanum Myeongjo",AppleMyungjo,Batang,serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070C1D;--card:#111936;--ink:#EEF1FA;--dim:#A9B2CF;--rule:#2A3358;--sun-ink:#FF9A5C;--sea:#3DB4CC;--on-sea:#06202A;--stone:#A9B2CF;--on-stone:#0B1535;--bad:#FF9476;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#070C1D;--card:#111936;--ink:#EEF1FA;--dim:#A9B2CF;--rule:#2A3358;--sun-ink:#FF9A5C;--sea:#3DB4CC;--on-sea:#06202A;--stone:#A9B2CF;--on-stone:#0B1535;--bad:#FF9476;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+h1,h2,h3,p,ul,ol,dl,dd,fieldset{margin:0;padding:0}
+h1,h2,h3{text-wrap:balance;line-height:1.35}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{background:var(--head);color:var(--on-head);padding:10px 16px}
+.bar>div{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:8px;font-size:14px;min-height:24px}
+.bar b{font-weight:700}
+.tag{border:1px solid currentColor;border-radius:4px;padding:0 6px;font-size:12px;line-height:1.6;opacity:.8;white-space:nowrap}
+.grow{flex:1}
+.num{font-variant-numeric:tabular-nums}
+.tabs{max-width:640px;margin:0 auto;padding:0 16px;display:flex;gap:22px;overflow-x:auto;border-bottom:1px solid var(--rule)}
+.tabs button{flex:none;min-height:48px;color:var(--dim);font-weight:500;border-bottom:3px solid transparent}
+.tabs button[aria-pressed="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--sun)}
+main{max-width:640px;margin:0 auto;padding:20px 16px 56px}
+.stack{display:flex;flex-direction:column;gap:20px}
+.note{font-size:14px;color:var(--dim)}
+.note.warn{color:var(--bad)}
+.go{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:8px 18px;border-radius:6px;background:var(--sun);color:var(--on-sun);font-weight:700;text-decoration:none;text-align:center}
+.go:disabled{background:var(--rule);color:var(--dim);cursor:default}
+.line{min-height:44px;padding:0 14px;border:1px solid var(--rule);border-radius:6px;background:var(--card);font-size:14px;font-weight:500}
+.link{min-height:44px;font-size:14px;color:var(--dim);text-decoration:underline;text-underline-offset:3px}
+.txt{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--rule);border-radius:6px;background:var(--card);font-size:16px}
+.lab{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.wait{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:5;background:var(--ink);color:var(--bg);padding:8px 18px;border-radius:20px;font-size:14px;font-weight:500;white-space:nowrap}
+</style>
+<header class="bar"><div>
+  <span>제주AI국제시네마어워즈 <b>예심</b></span><span id="tag" class="tag" hidden>미리보기</span><span class="grow"></span><span id="mine" class="num"></span>
+</div></header>
+<nav id="tabs" class="tabs" aria-label="화면" hidden>
+  <button type="button" id="tab-judge" aria-pressed="true">심사</button>
+  <button type="button" id="tab-prog" aria-pressed="false">진행</button>
+  <button type="button" id="tab-films" aria-pressed="false">작품</button>
+  <button type="button" id="tab-people" aria-pressed="false">심사자</button>
+  <button type="button" id="tab-plan" aria-pressed="false">분량</button>
+</nav>
+
+<main>
+
+<style>
+.hello h1{font-family:var(--serif);font-size:28px}
+.hello p{margin-top:8px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;border-top:3px solid var(--sun);padding-top:14px}
+.facts dt{font-weight:700;white-space:nowrap}
+.facts dd{color:var(--dim)}
+</style>
+<section id="v-login" class="stack">
+  <div class="hello">
+    <h1>한 편 보고, 한 줄 남깁니다</h1>
+    <p>출품작이 한 편씩 배정됩니다. 영화를 보고 본심에 올릴지 고른 뒤 이유를 한 줄 적어 주세요.</p>
+  </div>
+  <dl class="facts">
+    <dt>심사 기준</dt><dd>작품성, AI 활용의 창의성과 완성도, 기술적 완성도, 독창성 (공모 요강)</dd>
+    <dt>올림 2점</dt><dd>본심에서 다시 볼 만한 작품</dd>
+    <dt>보류 1점</dt><dd>좋은 점이 있지만 망설여지는 작품</dd>
+    <dt>내림 0점</dt><dd>이번에는 여기까지인 작품</dd>
+    <dt>결정</dt><dd>한 편을 두 명이 봅니다. 합계 3점 이상이면 본심 후보, 1점 이하면 내림, 2점이면 한 명이 더 봅니다. 그래도 반반이면 위원장이 정합니다.</dd>
+  </dl>
+  <form id="login" novalidate>
+    <label class="lab" id="code-lab" for="code">심사자 코드</label>
+    <input id="code" class="txt" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20">
+    <p id="login-msg" class="note warn" role="alert" hidden></p>
+    <button id="login-go" class="go" type="button" style="margin-top:12px">심사 시작</button>
+  </form>
+  <p id="login-note" class="note"></p>
+</section>
+
+<style>
+.film{border-top:3px solid var(--sun);padding-top:14px;display:flex;flex-direction:column;gap:12px}
+.film .no{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--dim)}
+.film h2{font-family:var(--serif);font-size:28px}
+.film .orig{font-family:var(--serif);font-size:17px;color:var(--dim);margin-top:2px}
+.film .line1{font-size:15px;font-weight:500}
+.film .line2{font-size:14px;color:var(--dim)}
+.flags{display:flex;gap:6px;flex-wrap:wrap}
+.flag{font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:4px;border:1px solid var(--sun-ink);color:var(--sun-ink)}
+.film details{font-size:14px;color:var(--dim)}
+.film summary{cursor:pointer;min-height:32px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:3px}
+.film summary::-webkit-details-marker{display:none}
+.syn{font-size:15px;white-space:pre-line}
+.pw{display:flex;align-items:center;gap:10px;font-size:14px}
+.pw code{font:500 15px/1.4 ui-monospace,Menlo,Consolas,monospace;background:var(--card);border:1px solid var(--rule);border-radius:4px;padding:4px 8px}
+.judge{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:16px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.three button{min-height:60px;border-radius:6px;border:1px solid var(--rule);font-weight:700;font-size:17px;line-height:1.25;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.three small{font-size:12px;font-weight:400}
+.three button:disabled{color:var(--dim);cursor:default}
+.three .up[aria-checked="true"]{background:var(--sun);border-color:var(--sun);color:var(--on-sun)}
+.three .hold[aria-checked="true"]{background:var(--sea);border-color:var(--sea);color:var(--on-sea)}
+.three .down[aria-checked="true"]{background:var(--stone);border-color:var(--stone);color:var(--on-stone)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 13px;border:1px solid var(--rule);border-radius:22px;font-size:14px}
+.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:700}
+.side{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:center}
+.said{border-top:3px solid var(--sun);padding-top:14px;display:flex;flex-direction:column;gap:14px}
+.said h2{font-family:var(--serif);font-size:24px}
+.quotes{list-style:none;display:flex;flex-direction:column;gap:10px}
+.quotes li{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.who{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--dim);flex-wrap:wrap}
+.v{font-size:12.5px;font-weight:700;border-radius:4px;padding:1px 8px}
+.v.up{background:var(--sun);color:var(--on-sun)}.v.hold{background:var(--sea);color:var(--on-sea)}.v.down{background:var(--stone);color:var(--on-stone)}
+</style>
+<section id="v-film" class="stack" hidden>
+  <article class="film">
+    <div class="no"><span id="f-no" class="num"></span><span id="f-left" class="num"></span></div>
+    <div><h2 id="f-title"></h2><p id="f-orig" class="orig"></p></div>
+    <div><p id="f-l1" class="line1"></p><p id="f-l2" class="line2"></p></div>
+    <div id="f-flags" class="flags"></div>
+    <p id="f-syn" class="syn"></p>
+    <details><summary>사용한 AI 도구와 장면</summary><p id="f-tools" style="white-space:pre-line"></p></details>
+    <a id="f-url" class="go" target="_blank" rel="noopener noreferrer" href="#">영화 보기</a>
+    <div id="f-pw" class="pw" hidden><span>비밀번호</span><code id="f-pwv"></code><button type="button" id="f-copy" class="line">복사</button></div>
+  </article>
+  <div class="judge">
+    <div>
+      <span class="lab" id="v-lab">판정</span>
+      <div class="three" role="radiogroup" aria-labelledby="v-lab">
+        <button type="button" id="p-up" class="up" role="radio" aria-checked="false">올림<small>본심으로</small></button>
+        <button type="button" id="p-hold" class="hold" role="radio" aria-checked="false">보류<small>망설여짐</small></button>
+        <button type="button" id="p-down" class="down" role="radio" aria-checked="false">내림<small>여기까지</small></button>
+      </div>
+    </div>
+    <div>
+      <span class="lab" id="a-lab">어울리는 상 <span style="font-weight:400;color:var(--dim)">(선택)</span></span>
+      <div id="awards" class="chips" role="group" aria-labelledby="a-lab"></div>
+    </div>
+    <div>
+      <label class="lab" for="why">이유 한 줄</label>
+      <input id="why" class="txt" type="text" maxlength="200" autocomplete="off" enterkeyhint="send" placeholder="예: 인물의 얼굴이 끝까지 유지되고 결말이 남는다" aria-describedby="why-help">
+      <p id="why-help" class="note" style="margin-top:6px">기준: 작품성, AI 활용, 기술적 완성도, 독창성</p>
+    </div>
+    <div>
+      <button type="button" id="send" class="go" disabled>판정 남기기</button>
+      <p id="hint" class="note" role="status" style="margin-top:8px"></p>
+    </div>
+  </div>
+  <div class="side">
+    <button type="button" id="b-later" class="link">다음 작품 먼저 보기</button>
+    <button type="button" id="b-dead" class="link">링크가 안 열립니다</button>
+    <button type="button" id="b-recuse" class="link">아는 사람 작품이라 빠지겠습니다</button>
+  </div>
+</section>
+
+<section id="v-said" class="stack" hidden>
+  <div class="said">
+    <div><h2 id="s-head"></h2><p id="s-film" class="note"></p></div>
+    <p id="s-sub"></p>
+    <ul id="s-list" class="quotes"></ul>
+  </div>
+  <button type="button" id="s-next" class="go">다음 작품</button>
+</section>
+
+<section id="v-none" class="stack" hidden>
+  <div class="said"><h2 id="n-head">지금 볼 작품이 없습니다</h2><p id="n-sub" class="note"></p></div>
+  <button type="button" id="n-again" class="line" style="align-self:flex-start">새로 확인</button>
+</section>
+
+<style>
+.sec{display:flex;flex-direction:column;gap:12px;border-top:3px solid var(--sun);padding-top:14px}
+.sec h2{font-size:18px}
+.big{font-family:var(--serif);font-size:26px;line-height:1.4;font-weight:700;text-wrap:balance}
+.dial{display:grid;grid-template-columns:1fr auto;gap:0 12px;align-items:baseline;font-size:15px}
+.dial output{font-weight:700;font-variant-numeric:tabular-nums}
+.dial input{grid-column:1/3;width:100%;height:32px;accent-color:var(--sun)}
+.meter{display:flex;height:16px;border-radius:4px;overflow:hidden;background:var(--rule)}
+.meter i{display:block}
+.m-done{background:var(--sun)}.m-half{background:var(--sea)}
+.keys{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--dim)}
+.keys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.rows{display:flex;flex-direction:column}
+.rows details{border-top:1px solid var(--rule)}
+.rows details:last-child{border-bottom:1px solid var(--rule)}
+.rows summary{cursor:pointer;list-style:none;padding:12px 0;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:start}
+.rows summary::-webkit-details-marker{display:none}
+.rows .t{font-weight:700}
+.rows .s{font-size:13.5px;color:var(--dim);grid-column:1/3}
+.cnt{display:flex;gap:4px}
+.cnt span{min-width:26px;text-align:center;font-size:13px;font-weight:700;border-radius:4px;padding:1px 6px;font-variant-numeric:tabular-nums}
+.cnt span.z{background:transparent;color:var(--dim);border:1px solid var(--rule);padding:0 5px}
+.cnt .up{background:var(--sun);color:var(--on-sun)}.cnt .hold{background:var(--sea);color:var(--on-sea)}.cnt .down{background:var(--stone);color:var(--on-stone)}
+.rows .quotes{padding:0 0 14px}
+.see{display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;font-size:14px;color:var(--dim);padding-bottom:10px}
+.see a{display:inline-flex;align-items:center;min-height:44px;color:var(--sun-ink);font-weight:700;text-underline-offset:3px}
+.pickbox{border:1px solid var(--rule);border-radius:10px;background:var(--card);padding:12px 14px 14px;margin-bottom:16px;display:flex;flex-direction:column;gap:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.two button{min-height:48px;border:1px solid var(--rule);border-radius:6px;font-weight:700}
+.two .pass[aria-pressed="true"]{background:var(--sun);border-color:var(--sun);color:var(--on-sun)}
+.two .out[aria-pressed="true"]{background:var(--stone);border-color:var(--stone);color:var(--on-stone)}
+.again{display:flex;align-items:center;gap:12px}
+.blank .sec{display:none}
+.people{list-style:none}
+.people li{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.people li:last-child{border-bottom:1px solid var(--rule)}
+.people li>div{flex:1;min-width:0}
+.people b{margin-right:6px}
+.people .line{flex:none}
+.add{display:flex;gap:8px}
+.add .txt{flex:1;min-width:0}
+.chk{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--dim);min-height:44px}
+.chk input{width:20px;height:20px;accent-color:var(--sun);flex:none}
+.states button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:48px;border-top:1px solid var(--rule);text-align:left}
+.states button:last-child{border-bottom:1px solid var(--rule)}
+</style>
+<section id="v-sum" class="stack blank" hidden>
+  <div class="again"><span id="sm-at" class="note num"></span><span class="grow"></span><button type="button" id="sm-again" class="line">새로 확인</button></div>
+  <div id="sec-prog" class="sec">
+    <h2 id="sm-title">진행</h2>
+    <div id="sm-meter" class="meter" role="img"></div>
+    <p class="keys"><span><i class="m-done"></i><span id="k-done"></span></span><span><i class="m-half"></i><span id="k-half"></span></span><span><i style="background:var(--rule)"></i><span id="k-none"></span></span></p>
+    <div id="sm-states" class="states"></div>
+  </div>
+  <div id="sec-films" class="sec">
+    <h2>작품</h2>
+    <div id="sm-filter" class="chips" role="group" aria-label="상태로 보기"></div>
+    <p class="note">오른쪽 숫자는 차례로 올림, 보류, 내림을 고른 사람 수입니다. 작품을 누르면 이유가 펼쳐집니다.</p>
+    <p id="sm-msg" class="note" role="status" hidden></p>
+    <div id="sm-rows" class="rows"></div>
+    <button type="button" id="sm-more" class="line" style="align-self:flex-start" hidden></button>
+  </div>
+  <div id="sec-people" class="sec">
+    <h2>심사자</h2>
+    <p class="note">이름을 넣으면 그 사람만 쓰는 링크가 생깁니다. 보내기 글을 복사해 카카오톡이나 메일로 보내 주세요.</p>
+    <div class="add"><input id="j-name" class="txt" type="text" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="심사자 이름" aria-label="심사자 이름"><button type="button" id="j-add" class="line">추가</button></div>
+    <label class="chk"><input id="j-head" type="checkbox"><span>총괄로 넣기 (이 화면과 위원장 결정까지 쓸 수 있습니다)</span></label>
+    <p id="j-msg" class="note" role="status" hidden></p>
+    <ul id="sm-who" class="people"></ul>
+  </div>
+  <div id="sec-plan" class="sec">
+    <h2>심사 분량</h2>
+    <p id="pl-big" class="big"></p>
+    <p id="pl-sub" class="note"></p>
+    <div>
+      <label class="dial"><span>심사자 수</span><output id="o-people"></output><input id="d-people" type="range" min="2" max="40" step="1"></label>
+      <label class="dial"><span>한 편의 평균 길이</span><output id="o-min"></output><input id="d-min" type="range" min="1" max="20" step="1"></label>
+      <label class="dial"><span>하루에 새로 들어오는 편수</span><output id="o-day"></output><input id="d-day" type="range" min="0" max="200" step="2"></label>
+    </div>
+    <p id="pl-src" class="note"></p>
+  </div>
+  <button type="button" id="sm-reset" class="line" style="align-self:flex-start" hidden>예시를 처음 상태로</button>
+</section>
+
+</main>
+<div id="wait" class="wait" role="status" hidden>불러오는 중입니다</div>
+
+<script>window.BOOT={url:"https://script.google.com/macros/s/AKfycbwXg5DkxdFQ1OmVB1MzHTDWm_uyOMhaXk2I0weLm3xDAI0ldi_Djh_aJLg9w2NalArW/exec",code:location.hash.slice(1)};addEventListener("hashchange",()=>location.reload());</script>
+<script>
+(() => {
+'use strict';
+/* 예심 규칙. 화면(index.html)과 시트 프로그램(Code.gs)이 이 부분을 똑같이 쓴다. */
+var POINT = { up: 2, hold: 1, down: 0 };                 // 올림 2점, 보류 1점, 내림 0점
+var WHY_MIN = 10;                                        // 이유는 10자 이상
+var AWARDS = ['감독상', '각본상', '연기상', 'AI 시각효과상', 'AI 혁신상', '제주상', '학생 작품상'];
+
+// 한 작품의 판정 목록으로 상태를 정한다.
+// none 아직 없음 / half 한 명 봄 / third 한 명 더 필요 / pass 본심 후보 / out 내림 / chair 위원장 판단
+function decide(list) {
+  var n = list.length, sum = 0;
+  for (var i = 0; i < n; i++) sum += POINT[list[i]];
+  if (n === 0) return 'none';
+  if (n === 1) return 'half';
+  if (n === 2) return sum >= 3 ? 'pass' : sum <= 1 ? 'out' : 'third';
+  return sum > n ? 'pass' : sum < n ? 'out' : 'chair';   // 세 명부터는 평균 1점을 기준으로 가른다
+}
+
+// 위원장이 정한 작품은 그 결정이 판정보다 먼저다. chair: 'pass' | 'out' | 없음
+function settled(list, chair) { return chair === 'pass' || chair === 'out' ? chair : decide(list); }
+
+// 이 심사자가 다음에 볼 작품의 순서. 아직 아무도 안 본 작품이 먼저이고,
+// 그다음은 한 명이 올림·보류로 본 작품, 의견이 갈린 작품, 한 명이 내림으로 본 작품 순서다.
+// films: [{id}] 접수 순서, votes: {id: [{r, v}]} (v가 'recuse'면 제척), held: {id: true} 링크 확인 중
+function queueFor(films, votes, me, held) {
+  var box = [[], [], [], []];
+  for (var i = 0; i < films.length; i++) {
+    var id = films[i].id, list = votes[id] || [], seen = false, vs = [];
+    if (held[id]) continue;
+    for (var j = 0; j < list.length; j++) {
+      if (list[j].r === me) seen = true;
+      if (list[j].v !== 'recuse') vs.push(list[j].v);
+    }
+    if (seen) continue;
+    var st = decide(vs);
+    if (st === 'none') box[0].push(id);
+    else if (st === 'half') box[vs[0] === 'down' ? 3 : 1].push(id);
+    else if (st === 'third') box[2].push(id);
+  }
+  return box[0].concat(box[1], box[2], box[3]);
+}
+
+// 전체 진행: 전체, 한 번이라도 본 작품, 본심이나 내림으로 결론이 난 작품, 내가 본 작품
+// chairs: {id: {v: 'pass' | 'out'}} 위원장이 정한 작품
+function progress(films, votes, me, chairs) {
+  var out = { total: films.length, first: 0, done: 0, mine: 0 };
+  for (var i = 0; i < films.length; i++) {
+    var list = votes[films[i].id] || [], vs = [];
+    for (var j = 0; j < list.length; j++) {
+      if (list[j].v === 'recuse') continue;
+      vs.push(list[j].v);
+      if (list[j].r === me) out.mine++;
+    }
+    if (vs.length) out.first++;
+    var st = settled(vs, ((chairs || {})[films[i].id] || {}).v);
+    if (st === 'pass' || st === 'out') out.done++;
+  }
+  return out;
+}
+
+// 심사 분량. 지금 편수와 하루 접수량으로 마감 때 편수를 어림하고, 한 사람의 하루 몫을 낸다.
+function plan(p) {
+  var films = Math.round(p.now + p.perDay * p.daysOpen);
+  var hours = films * p.avgMin * p.looks / 60;
+  var each = hours / p.people;
+  return { films: films, hours: hours, each: each, day: each / Math.max(1, p.daysLeft) };
+}
+
+const BOOT = window.BOOT || null;              // 시트 프로그램의 주소와 링크에 든 코드. 없으면 미리보기(예시 작품)로 움직인다.
+const NAME = { up: '올림', hold: '보류', down: '내림' }, LEFT = { up: '올림으로', hold: '보류로', down: '내림으로' };
+const STATE = { pass: '본심 후보', third: '한 명 더 필요', chair: '위원장 판단', half: '한 명 봄', out: '내림', held: '링크 확인', none: '아직' };
+const $ = id => document.getElementById(id);
+const S = { code: '', who: '', admin: false, film: null, openedAt: 0, pick: '', awards: [], sum: null, tab: 'prog', filter: 'pass', cap: 40, busy: false, view: '' };
+const TABS = ['prog', 'films', 'people', 'plan'];
+
+function el(tag, attrs, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === 'class') n.className = v; else if (k === 'text') n.textContent = v;
+    else if (k.startsWith('on')) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? '' : v);
+  }
+  for (const kid of kids.flat()) if (kid != null && kid !== false) n.append(kid);
+  return n;
+}
+const both = f => (f.titleEn || f.title) + (f.title && f.titleEn && f.title !== f.titleEn ? ' / ' + f.title : '');
+const nf = x => Math.round(x).toLocaleString('ko-KR');
+function hm(h) { const m = Math.round(h * 60); return m < 60 ? m + '분' : Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + (m % 60) + '분' : ''); }
+
+
+// 시트 프로그램에 묻는다. Google 로그인 상태는 보내지 않으므로 계정을 여러 개 쓰는 브라우저에서도 똑같이 움직인다.
+// 답이 오다가 끊기면 한 번 더 묻는다. 같은 판정을 두 번 보내도 시트에는 한 줄만 적힌다.
+async function webApi(fn, p) {
+  for (let n = 0; ; n++) {
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 45000);
+    try {
+      const r = await fetch(BOOT.url, { method: 'POST', credentials: 'omit', redirect: 'follow', signal: stop.signal, headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn, p: Object.assign({ code: S.code }, p) }) });
+      return await r.json();
+    } catch (e) {
+      if (n || fn === 'addJuror' || navigator.onLine === false) throw e;
+      await new Promise(go => setTimeout(go, 1500));
+    } finally { clearTimeout(timer); }
+  }
+}
+const api = webApi;
+
+/* ---------- 화면 ---------- */
+function show(v) {
+  S.view = v;
+  for (const x of ['login', 'film', 'said', 'none', 'sum']) $('v-' + x).hidden = x !== v;
+  $('tabs').hidden = v === 'login' || !S.admin;
+  $('tab-judge').setAttribute('aria-pressed', String(v !== 'sum'));
+  for (const t of TABS) { $('tab-' + t).setAttribute('aria-pressed', String(v === 'sum' && S.tab === t)); $('sec-' + t).hidden = S.tab !== t; }
+  window.scrollTo(0, 0);
+}
+function stats(s) { if (s) { S.stats = s; $('mine').textContent = '내가 본 작품 ' + nf(s.mine) + '편'; } }
+function failText(r) {
+  const e = r && r.error;
+  return e === 'code' ? '코드가 맞지 않습니다. 받은 코드를 다시 확인해 주세요.' : e === 'changed' ? '그사이 판정이 더 들어왔습니다. 새로 확인을 눌러 주세요.' : e === 'same' ? '같은 이름이 이미 있습니다. 구분되게 적어 주세요.' : '연결이 잠시 끊겼습니다. 다시 눌러 주세요.';
+}
+async function run(fn, p, msg) {
+  if (S.busy) return null;
+  S.busy = true;
+  const slow = setTimeout(() => { $('wait').hidden = false; }, 250);   // 시트를 읽는 데 몇 초 걸린다
+  let r = null;
+  try { r = await api(fn, p || {}); } catch (e) { r = null; }
+  clearTimeout(slow); $('wait').hidden = true;
+  S.busy = false;
+  if (r && r.ok) { stats(r.stats); return r; }
+  if (msg) { msg.textContent = failText(r); msg.hidden = false; }
+  return null;
+}
+
+async function login() {
+  const code = $('code').value.trim(), msg = $('login-msg');
+  msg.hidden = true;
+  if (BOOT && !code) { msg.textContent = '심사자 코드를 적어 주세요.'; msg.hidden = false; $('code').focus(); return; }
+  S.code = code;
+  $('login-go').disabled = true;
+  const r = await run('login', { code }, msg);
+  $('login-go').disabled = false;
+  if (!r) return;
+  S.who = r.name; S.admin = !!r.admin;
+  if (!BOOT || !S.admin) { next(); return; }
+  await openSum();                                         // 총괄은 진행부터 본다. 아직 심사자가 없으면 심사자를 넣는 화면부터
+  if (S.sum && !S.sum.jurors.some(j => !j.head && !j.off)) openTab('people');
+}
+async function next(skip) {
+  const r = await run('next', skip ? { skip } : {}, $('hint'));
+  if (!r) return;
+  S.film = r.film;
+  if (!r.film) {
+    $('n-sub').textContent = '배정된 작품을 모두 보셨습니다. 지금까지 ' + nf(r.stats.mine) + '편입니다. 새 출품작이 들어오거나 의견이 갈린 작품이 생기면 다시 나타납니다.';
+    show('none');
+    return;
+  }
+  paintFilm(r.film);
+  show('film');
+}
+function paintFilm(f) {
+  S.pick = ''; S.awards = []; S.openedAt = 0;
+  $('f-no').textContent = f.id;
+  $('f-left').textContent = S.stats ? '전체 ' + nf(S.stats.total) + '편 가운데 ' + nf(S.stats.done) + '편 결정' : '';
+  $('f-title').textContent = f.titleEn || f.title;
+  $('f-orig').textContent = f.title && f.title !== f.titleEn ? f.title : '';
+  $('f-l1').textContent = [f.country, f.run, f.genre, f.type].filter(Boolean).join(' · ');
+  $('f-l2').textContent = [f.lang ? '대사 ' + f.lang : '', f.subs].filter(Boolean).join(' · ');
+  const flags = $('f-flags');
+  flags.textContent = '';
+  if (f.jeju) flags.append(el('span', { class: 'flag', text: '제주 관련' }));
+  if (f.student) flags.append(el('span', { class: 'flag', text: '학생 작품' }));
+  flags.hidden = !flags.childNodes.length;
+  $('f-syn').textContent = f.synopsis || '';
+  $('f-tools').textContent = [f.areas, f.tools].filter(Boolean).join('\n');
+  const a = $('f-url');
+  const good = /^https:\/\//i.test(f.url || '');
+  if (good) a.href = f.url; else a.removeAttribute('href');
+  a.textContent = good ? '영화 보기 (' + f.run + ')' : '스크리너 링크가 없습니다';
+  $('f-pw').hidden = !f.pw;
+  $('f-pwv').textContent = f.pw || '';
+  $('f-copy').textContent = '복사';
+  $('why').value = '';
+  const box = $('awards');
+  box.textContent = '';
+  for (const name of AWARDS) {
+    if (name === '제주상' && !f.jeju) continue;            // 제주 관련 작품에만
+    if (name === '학생 작품상' && !f.student) continue;     // 학생 작품에만
+    const b = el('button', { type: 'button', 'aria-pressed': 'false', text: name });
+    b.addEventListener('click', () => {
+      const i = S.awards.indexOf(name);
+      if (i < 0) S.awards.push(name); else S.awards.splice(i, 1);
+      paintJudge();
+    });
+    box.append(b);
+  }
+  paintJudge();
+}
+function paintJudge() {
+  const open = !!S.openedAt, len = $('why').value.trim().length;
+  for (const k of ['up', 'hold', 'down']) { $('p-' + k).disabled = !open; $('p-' + k).setAttribute('aria-checked', String(S.pick === k)); }
+  for (const b of $('awards').children) b.setAttribute('aria-pressed', String(S.awards.includes(b.textContent)));
+  const hint = !open ? '영화 보기를 누르면 판정할 수 있습니다.' : !S.pick ? '올림, 보류, 내림 가운데 하나를 골라 주세요.' : len < WHY_MIN ? '이유를 ' + WHY_MIN + '자 이상 적어 주세요. 지금 ' + len + '자입니다.' : '';
+  $('hint').textContent = hint;
+  $('send').disabled = !!hint;
+}
+async function send() {
+  if ($('send').disabled || !S.film) return;
+  $('send').disabled = true;
+  const f = S.film, mine = { id: f.id, v: S.pick, awards: S.awards.slice(), why: $('why').value.trim().slice(0, 200), sec: Math.round((Date.now() - S.openedAt) / 1000) };
+  const r = await run('submit', mine, $('hint'));
+  if (!r) { $('send').disabled = false; return; }
+  S.sum = null; S.film = null; S.openedAt = 0;             // 끝낸 작품은 다시 띄우지 않는다
+  $('s-head').textContent = LEFT[mine.v] + ' 남겼습니다';
+  $('s-film').textContent = both(f);
+  $('s-sub').textContent = r.others.length ? '먼저 본 심사자의 판정입니다. 지금 상태: ' + STATE[r.state] : '첫 판정입니다. 다른 심사자가 한 명 더 봅니다.';
+  const ul = $('s-list');
+  ul.textContent = '';
+  for (const o of r.others) ul.append(quote('다른 심사자', o));
+  ul.hidden = !r.others.length;
+  show('said');
+}
+function quote(who, o) {
+  return el('li', null, el('div', { class: 'who' }, el('span', { class: 'v ' + o.v, text: NAME[o.v] }), el('span', { text: who }), o.awards && o.awards.length ? el('span', { text: o.awards.join(', ') }) : null), el('p', { text: o.why }));
+}
+
+/* ---------- 집계 ---------- */
+const cast = f => f.votes.map(v => v.v);
+function stateOf(f) { return f.held ? 'held' : settled(cast(f), f.chair && f.chair.v); }
+function openTab(t) { S.tab = t; show('sum'); return openSum(); }
+async function openSum(again) {
+  if (S.view !== 'sum') show('sum');
+  if (!S.sum || again) {
+    const r = await run('summary');
+    if (!r) { $('sm-at').textContent = failText(null); return; }
+    S.sum = r;
+    $('v-sum').classList.remove('blank');
+    $('sm-msg').hidden = true;
+    $('sm-at').textContent = new Date().toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' }) + ' 기준';
+    if (!S.dials) { S.dials = true; $('d-people').value = r.plan.people; $('d-min').value = r.plan.avgMin; $('d-day').value = r.plan.perDay; }   // 움직여 둔 값은 그대로 둔다
+  }
+  paintPlan(); paintSum();
+}
+async function settle(f, v) {
+  if (f.chair && f.chair.v === v) return;
+  const msg = $('sm-msg'), r = await run('settle', { id: f.id, v }, msg);
+  if (!r) return;
+  f.chair = { v, who: S.who };
+  S.sum.stats = r.stats;
+  paintSum();
+  msg.textContent = (v === 'pass' ? '본심 후보로' : '내림으로') + ' 옮겼습니다: ' + both(f);
+  msg.hidden = false;
+}
+function watchLine(f) {
+  if (!/^https:\/\//i.test(f.url || '')) return null;
+  return el('p', { class: 'see' }, el('a', { href: f.url, target: '_blank', rel: 'noopener noreferrer', text: '영화 보기' }), f.pw ? el('span', { text: '비밀번호 ' + f.pw }) : null);
+}
+function chairBox(f) {                                      // 세 명이 봐도 반반인 작품에만 나온다
+  if (f.held || decide(cast(f)) !== 'chair') return null;
+  const now = f.chair ? f.chair.v : '';
+  return el('div', { class: 'pickbox' },
+    el('p', { class: 'note', text: now ? f.chair.who + ' 님이 ' + (now === 'pass' ? '본심으로' : '내림으로') + ' 정했습니다. 다른 쪽을 누르면 바뀝니다.' : '세 명이 봐도 반반입니다. 이유를 읽고 정해 주세요.' }),
+    el('div', { class: 'two', role: 'group', 'aria-label': '위원장 결정' }, [['pass', '본심으로'], ['out', '내림으로']].map(([v, t]) => el('button', { type: 'button', class: v, 'aria-pressed': String(now === v), text: t, onclick: () => settle(f, v) }))));
+}
+function daysTo(iso) { return Math.max(0, Math.round((Date.parse(iso) - Date.now()) / 864e5)); }
+function paintPlan() {
+  const p = S.sum.plan, people = Number($('d-people').value), avgMin = Number($('d-min').value), perDay = Number($('d-day').value);
+  const open = daysTo('2027-01-15T23:59:00+09:00'), left = Math.max(1, daysTo('2027-01-16T23:59:00+09:00'));
+  const r = plan({ now: p.now, perDay, daysOpen: open, avgMin, looks: 2, people, daysLeft: left });
+  $('o-people').textContent = people + '명'; $('o-min').textContent = avgMin + '분'; $('o-day').textContent = perDay + '편';
+  $('pl-big').textContent = people + '명이 나눠 보면 한 사람이 하루 ' + hm(r.day) + '씩입니다';
+  $('pl-sub').textContent = '지금 ' + nf(p.now) + '편이고 마감 때 약 ' + nf(r.films) + '편이 됩니다. 한 편을 두 명이 보면 모두 ' + nf(r.hours) + '시간, 한 사람이 ' + hm(Math.round(r.each)) + '입니다. 1월 16일까지 ' + left + '일로 나눴습니다.';
+  $('pl-src').textContent = p.src || '';
+}
+function paintSum() {
+  const s = S.sum, groups = { pass: [], third: [], chair: [], half: [], out: [], held: [], none: [] };
+  for (const f of s.films) groups[stateOf(f)].push(f);
+  const total = s.stats.total, done = s.stats.done, half = s.stats.first - done, none = total - s.stats.first;   // 위원장 판단을 기다리는 작품은 보는 중에 든다
+  $('sm-title').textContent = (BOOT ? '출품작 ' : '예시 작품 ') + nf(total) + '편 가운데 ' + nf(done) + '편이 결정됐습니다';
+  const m = $('sm-meter');
+  m.textContent = '';
+  for (const [c, n] of [['m-done', done], ['m-half', half]]) if (n) m.append(el('i', { class: c, style: 'width:' + (n / total * 100) + '%' }));
+  m.setAttribute('aria-label', '결정 ' + done + '편, 보는 중 ' + half + '편, 아직 ' + none + '편');
+  $('k-done').textContent = '결정 ' + nf(done) + '편'; $('k-half').textContent = '보는 중 ' + nf(half) + '편'; $('k-none').textContent = '아직 ' + nf(none) + '편';
+  const states = $('sm-states'), pickState = k => { S.filter = k; S.cap = 40; $('sm-msg').hidden = true; };
+  states.textContent = '';
+  for (const k of ['pass', 'chair', 'third', 'half', 'out', 'held']) states.append(el('button', { type: 'button', onclick: () => { pickState(k); openTab('films'); } }, el('span', { text: STATE[k] }), el('b', { class: 'num', text: nf(groups[k].length) + '편' })));
+  const bar = $('sm-filter');
+  bar.textContent = '';
+  for (const k of ['pass', 'chair', 'third', 'half', 'out', 'held']) {
+    bar.append(el('button', { type: 'button', 'aria-pressed': String(S.filter === k), text: STATE[k] + ' ' + groups[k].length, onclick: () => { pickState(k); paintSum(); } }));
+  }
+  const score = f => f.votes.reduce((a, v) => a + POINT[v.v], 0) / Math.max(1, f.votes.length);
+  const list = groups[S.filter].slice().sort((a, b) => score(b) - score(a) || b.votes.length - a.votes.length);
+  const box = $('sm-rows');
+  box.textContent = '';
+  if (!list.length) box.append(el('p', { class: 'note', text: S.filter === 'held' ? '링크를 확인할 작품이 없습니다.' : '이 상태의 작품이 없습니다.' }));
+  $('sm-more').hidden = list.length <= S.cap;
+  $('sm-more').textContent = '나머지 ' + nf(list.length - S.cap) + '편 더 보기';
+  for (const f of list.slice(0, S.cap)) {
+    const c = { up: 0, hold: 0, down: 0 }, aw = {};
+    for (const v of f.votes) { c[v.v]++; for (const a of v.awards || []) aw[a] = (aw[a] || 0) + 1; }
+    const cnt = el('div', { class: 'cnt', role: 'img', 'aria-label': '올림 ' + c.up + ', 보류 ' + c.hold + ', 내림 ' + c.down });
+    for (const k of ['up', 'hold', 'down']) cnt.append(el('span', { class: c[k] ? k : 'z', text: String(c[k]) }));
+    const awards = Object.entries(aw).sort((a, b) => b[1] - a[1]).map(([a, n]) => a + (n > 1 ? ' ' + n : '')).join(', ');
+    box.append(el('details', null,
+      el('summary', null, el('span', { class: 't', text: both(f) }), cnt, el('span', { class: 's', text: [f.country, f.run, awards].filter(Boolean).join(' · ') })),
+      watchLine(f),
+      f.votes.length ? el('ul', { class: 'quotes' }, f.votes.map(v => quote(v.who, v))) : el('p', { class: 'note', style: 'padding-bottom:14px', text: '아직 판정이 없습니다.' }),
+      chairBox(f)));
+  }
+  const seen = {};
+  for (const f of s.films) for (const v of f.votes) { const w = seen[v.r] = seen[v.r] || [0, 0]; w[0]++; if (v.v === 'up') w[1]++; }
+  const ul = $('sm-who');
+  ul.textContent = '';
+  for (const j of s.jurors.slice().reverse()) {               // 방금 넣은 사람이 맨 위
+    const w = seen[j.id] || [0, 0];
+    ul.append(el('li', null,
+      el('div', null, el('b', { text: j.name }), j.head ? el('span', { class: 'flag', text: '총괄' }) : null,
+        el('p', { class: 'note num', text: j.off ? '중지' : w[0] ? '본 작품 ' + nf(w[0]) + '편, 올림 ' + Math.round(w[1] / w[0] * 100) + '%' : '아직 본 작품이 없습니다' })),
+      j.off ? null : el('button', { type: 'button', class: 'line', text: '보내기 글 복사', onclick: e => invite(j, e.currentTarget) })));
+  }
+  $('sm-reset').hidden = !!BOOT;
+}
+
+/* ---------- 심사자 ---------- */
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch (e) { /* 막혀 있으면 아래 방법으로 */ }
+  const a = el('textarea', { style: 'position:fixed;left:0;top:0;opacity:0;font-size:16px' });
+  a.value = t; document.body.append(a); a.select(); a.setSelectionRange(0, t.length);
+  let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) { /* 복사하지 못한 것으로 본다 */ }
+  a.remove();
+  return ok;
+}
+async function invite(j, b) {
+  const msg = $('j-msg'), say = t => { msg.textContent = t; msg.hidden = false; };
+  if (!j.link) { say(BOOT ? '심사 주소가 아직 등록되지 않았습니다.' : '미리보기라 링크가 없습니다. 실제 심사실에서는 ' + j.name + ' 님 전용 링크가 든 글이 복사됩니다.'); return; }
+  const ok = await copyText(j.name + ' 님, 제1회 제주AI국제시네마어워즈 예심 심사 링크입니다. ' + j.name + ' 님만 쓰시는 링크이니 다른 분께는 보내지 말아 주세요.\n' + j.link);
+  if (!ok) { say('복사가 막혀 있습니다. 이 주소를 길게 눌러 복사해 주세요: ' + j.link); return; }
+  b.textContent = '복사했습니다';
+  setTimeout(() => { b.textContent = '보내기 글 복사'; }, 2500);
+}
+async function addJuror() {
+  const name = $('j-name').value.replace(/\s+/g, ' ').trim(), msg = $('j-msg');
+  if (!name) { $('j-name').focus(); return; }
+  msg.hidden = true;
+  const r = await run('addJuror', { name, head: $('j-head').checked }, msg);
+  if (!r) return;
+  S.sum.jurors = r.jurors;
+  $('j-name').value = ''; $('j-head').checked = false;
+  $('d-people').value = Math.max(2, r.jurors.filter(j => !j.head && !j.off).length);
+  msg.textContent = name + ' 님을 넣었습니다.'; msg.hidden = false;
+  paintPlan(); paintSum();
+}
+
+/* ---------- 단추 ---------- */
+$('login').addEventListener('submit', e => e.preventDefault());
+$('login-go').addEventListener('click', login);
+$('code').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); login(); } });
+$('tab-judge').addEventListener('click', () => { if (S.view === 'sum') { if (S.film) show('film'); else next(); } });
+for (const t of TABS) $('tab-' + t).addEventListener('click', () => openTab(t));
+$('sm-more').addEventListener('click', () => { S.cap += 40; paintSum(); });
+$('j-add').addEventListener('click', addJuror);
+$('j-name').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); addJuror(); } });
+$('sm-again').addEventListener('click', () => openSum(true));
+$('f-url').addEventListener('click', () => { if ($('f-url').hasAttribute('href') && !S.openedAt) { S.openedAt = Date.now(); paintJudge(); } });
+$('f-copy').addEventListener('click', async () => { $('f-copy').textContent = await copyText($('f-pwv').textContent) ? '복사함' : '직접 복사해 주세요'; });
+for (const k of ['up', 'hold', 'down']) $('p-' + k).addEventListener('click', () => { S.pick = k; paintJudge(); });
+$('why').addEventListener('input', paintJudge);
+$('why').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); send(); } });
+$('send').addEventListener('click', send);
+$('s-next').addEventListener('click', () => next());
+$('n-again').addEventListener('click', () => next());
+$('b-later').addEventListener('click', () => S.film && next(S.film.id));
+for (const [id, kind, ask] of [['b-dead', 'dead', '링크가 안 열린다고 알리기'], ['b-recuse', 'recuse', '이 작품에서 빠지기']]) {
+  const b = $(id), label = b.textContent;
+  b.addEventListener('click', async () => {
+    if (!S.film) return;
+    if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = '한 번 더 누르면: ' + ask; setTimeout(() => { delete b.dataset.sure; b.textContent = label; }, 4000); return; }
+    delete b.dataset.sure; b.textContent = label;
+    const r = await run('flag', { id: S.film.id, kind }, $('hint'));
+    if (r) { S.sum = null; next(); }
+  });
+}
+for (const id of ['d-people', 'd-min', 'd-day']) $(id).addEventListener('input', paintPlan);
+
+
+/* ---------- 시작 ---------- */
+async function start(d) {
+  if (!d || !d.in) return;
+  $('code').value = d.code || '';
+  await login();
+  if (!S.film || S.film.id !== d.film) return;
+  S.openedAt = Number(d.opened) || 0; S.pick = NAME[d.pick] ? d.pick : ''; S.awards = Array.isArray(d.awards) ? d.awards.filter(a => AWARDS.includes(a)) : [];
+  $('why').value = typeof d.why === 'string' ? d.why : '';
+  paintJudge();
+}
+if (BOOT) {
+  $('login-note').textContent = '코드는 조직위원회가 심사자마다 따로 드립니다. 다른 분과 함께 쓰지 말아 주세요.';
+  if (BOOT.code) { $('code').value = BOOT.code; login(); }
+}
+show('login');
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({ in: S.view !== 'login', code: $('code').value, film: S.film ? S.film.id : '', opened: S.openedAt, pick: S.pick, awards: S.awards, why: $('why').value }));
+if (hot && hot.ready) hot.ready(start); else start(hot && hot.data);
+})();
+</script>
+</body>
+</html>
