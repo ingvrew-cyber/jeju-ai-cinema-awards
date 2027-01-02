@@ -418,9 +418,9 @@ async function login() {
   $('login-go').disabled = false;
   if (!r) return;
   S.who = r.name; S.admin = !!r.admin;
-  if (!BOOT || !S.admin) { next(); return; }
-  await openSum();                                         // 총괄은 진행부터 본다. 아직 심사자가 없으면 심사자를 넣는 화면부터
-  if (S.sum && !S.sum.jurors.some(j => !j.head && !j.off)) openTab('people');
+  if (!r.films) { place(r.film); return; }
+  S.tab = r.jurors.some(j => !j.head && !j.off) ? 'prog' : 'people';   // 총괄은 진행부터 본다. 아직 심사자가 없으면 심사자를 넣는 화면부터
+  show('sum'); takeSum(r);
 }
 async function next(skip) {
   const r = await run('next', skip ? { skip } : {}, $('hint'));
@@ -511,18 +511,19 @@ function quote(who, o) {
 const cast = f => f.votes.map(v => v.v);
 function stateOf(f) { return f.held ? 'held' : settled(cast(f), f.chair && f.chair.v); }
 function openTab(t) { S.tab = t; show('sum'); return openSum(); }
+function takeSum(r) {
+  S.sum = r;
+  $('v-sum').classList.remove('blank');
+  $('sm-msg').hidden = true;
+  $('sm-at').textContent = new Date().toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' }) + ' 기준';
+  if (!S.dials) { S.dials = true; $('d-people').value = r.plan.people; $('d-min').value = r.plan.avgMin; $('d-day').value = r.plan.perDay; }   // 움직여 둔 값은 그대로 둔다
+  paintPlan(); paintSum();
+}
 async function openSum(again) {
   if (S.view !== 'sum') show('sum');
-  if (!S.sum || again) {
-    const r = await run('summary');
-    if (!r) { $('sm-at').textContent = failText(null); return; }
-    S.sum = r;
-    $('v-sum').classList.remove('blank');
-    $('sm-msg').hidden = true;
-    $('sm-at').textContent = new Date().toLocaleTimeString('ko-KR', { hour: 'numeric', minute: '2-digit' }) + ' 기준';
-    if (!S.dials) { S.dials = true; $('d-people').value = r.plan.people; $('d-min').value = r.plan.avgMin; $('d-day').value = r.plan.perDay; }   // 움직여 둔 값은 그대로 둔다
-  }
-  paintPlan(); paintSum();
+  if (S.sum && !again) { paintPlan(); paintSum(); return; }
+  const r = await run('summary');
+  if (r) takeSum(r); else $('sm-at').textContent = failText(null);
 }
 async function settle(f, v) {
   if (f.chair && f.chair.v === v) return;
